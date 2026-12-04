@@ -1,0 +1,43 @@
+{
+  "file": "WI007clip.mp3",
+  "unguided_words": 197,
+  "guided_words": 198,
+  "similarity": 0.947,
+  "differences": [
+    {
+      "op": "replace",
+      "unguided": "witched.",
+      "guided": "witched, and"
+    },
+    {
+      "op": "replace",
+      "unguided": "said,",
+      "guided": "said"
+    },
+    {
+      "op": "replace",
+      "unguided": "So",
+      "guided": "So,"
+    },
+    {
+      "op": "replace",
+      "unguided": "said,",
+      "guided": "said"
+    },
+    {
+      "op": "replace",
+      "unguided": "said,",
+      "guided": "said"
+    },
+    {
+      "op": "replace",
+      "unguided": "Yeah.",
+      "guided": "Yeah, either one."
+    },
+    {
+      "op": "replace",
+      "unguided": "north, west, south, east.",
+      "guided": "northwest, southeast."
+    }
+  ]
+}

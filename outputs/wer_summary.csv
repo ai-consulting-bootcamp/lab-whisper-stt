@@ -1,0 +1,5 @@
+set,model,N,WER %,CER %,S,D,I,Ins. %,seconds
+DARE,api,926,11.66,8.11,36,50,22,2.38,18.58
+DARE,local,926,11.23,8.02,40,52,12,1.3,12.65
+LibriSpeech,api,1159,3.11,1.24,30,5,1,0.09,94.55
+LibriSpeech,local,1159,3.54,1.35,33,4,4,0.35,44.53

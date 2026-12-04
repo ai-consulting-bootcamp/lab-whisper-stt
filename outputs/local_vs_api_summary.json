@@ -1,0 +1,18 @@
+{
+  "short_file_seconds": {
+    "api": 4.7,
+    "local": 3.9
+  },
+  "short_file_similarity_api_vs_local": {
+    "naive": 0.644,
+    "robust": 0.862
+  },
+  "chunked_meeting_witch_counts": {
+    "API unguided": 0,
+    "API guided": 2,
+    "Local unguided": 1,
+    "Local guided": 1
+  },
+  "whole_meeting_local_seconds": 29.2,
+  "api_cost_whole_meeting_usd": 0.061
+}
