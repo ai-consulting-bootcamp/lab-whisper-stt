@@ -5,7 +5,7 @@ Workflow: audio file → (chunks) → Whisper API → transcript with timestamps
 
 - Notebook with all code and observations: [whisper_stt.ipynb](./whisper_stt.ipynb)
 - Screenshots of each run: [proof_images/](./proof_images/)
-- Audio source: `NY045.mp3`, "New York: smuggling liquor" from the DARE audio samples: https://dare.wisc.edu/audio/new-york-smuggling-liquor/ (the audio itself is not in git; the page also has the story text that I use as a reference transcript)
+- Audio source: `NY045.mp3`, "New York: smuggling liquor" from the DARE audio samples: https://dare.wisc.edu/audio/new-york-smuggling-liquor/ (the audio itself is not in git; the page also has the story text that I use as a reference transcript, kept only locally in `reference/`, which is in `.gitignore`)
 - Exports: (add links to the `.txt`, `.srt` and `.json` files in `outputs/` when they exist)
 
 ## 1. Lab goal and file changed
@@ -55,6 +55,19 @@ Comparison with the DARE reference text for the same 30 seconds (I ignored capit
 Both versions have the same edit distance, so in this test the prompt changed the style a little and did not improve the accuracy. Whisper writes clean, standard text and leaves out fillers, while the human reference keeps them, so some of the "errors" are a different transcription style and not mistakes. The text ends at "put all" because my slice ends at exactly 30 seconds; the reference continues with "liquor in the walls".
 
 ![Step 5 output: transcript without a prompt](proof_images/step5_unprompted.png)
+
+Run: Step 4 and Step 5 "part 2" and "part 3" code cells in `whisper_stt.ipynb`. I transcribed the full file `audio/NY045.mp3` (204 seconds) twice with `whisper-1`: once with the Step 4 prompt `"Cuba, Prohibition, Atlantic City, goin’, Oh-oh, uh"` and once without a prompt. Each paid call ran once and cost about 2 cents. The texts are saved in [outputs/step4_prompted_full.txt](outputs/step4_prompted_full.txt) and [outputs/step5_unprompted_full.txt](outputs/step5_unprompted_full.txt). Then I compared both texts with the human reference from the DARE page (469 words) with a word edit distance, ignoring capital letters and punctuation. The reference text is only on my computer (`reference/` is in `.gitignore`). The comparison makes no API call.
+
+Result:
+
+| Version | Edits against the reference | Share of 469 words |
+|---|---|---|
+| With prompt (Step 4, full file) | 43 | 9.2% |
+| Without prompt (Step 5, full file) | 56 | 11.9% |
+
+The two Whisper texts differ in 19 places: 12 dialect spellings (`goin’`, `comin’`, `stickin’` and similar), 2 speaker labels ("Q." and "A."), 4 word changes and 1 added "a little". The 12 dialect spellings are probably most of the 13 edits of difference, which means the prompt helped mainly through spelling style and not through better listening (my reading of the 19 places; I did not run a separate count). The prompt did not fix everything: the prompted text has "in the wall" where the reference and the unprompted text have "walls", and both versions still drop the fillers "uh". On the 30-second slice both versions had the same result (7 of 60 words), so the benefit of the prompt only became visible on the longer text. This is one file and one prompt, so it is a small test.
+
+![Step 5 part 3: edit distance of the full texts against the reference](proof_images/step5_full_comparison.png)
 
 
 ## 3. Final output

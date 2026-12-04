@@ -10,3 +10,6 @@ chunks/
 # Python / Jupyter noise
 __pycache__/
 .ipynb_checkpoints/
+
+# Folder for reference materials
+reference/
