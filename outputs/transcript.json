@@ -1,0 +1,405 @@
+{
+  "source_file": "audio/Arthur.mp3",
+  "model": "whisper-1",
+  "prompt_used": "Story of a young rat named Arthur. cold-blooded, coughed, stamping her foot.",
+  "chunk_minutes": 2,
+  "duration_sec": 228.4,
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "text": "The story of Arthur the Rat.",
+      "chunk": 0
+    },
+    {
+      "start": 3.0,
+      "end": 8.0,
+      "text": "Once upon a time, there was a young rat who couldn't make up his mind.",
+      "chunk": 0
+    },
+    {
+      "start": 8.0,
+      "end": 13.0,
+      "text": "Whenever the other rats asked him if he would like to come out hunting with them,",
+      "chunk": 0
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "text": "he would answer in a hoarse voice,",
+      "chunk": 0
+    },
+    {
+      "start": 15.0,
+      "end": 17.0,
+      "text": "I don't know.",
+      "chunk": 0
+    },
+    {
+      "start": 17.0,
+      "end": 21.0,
+      "text": "And when they said, would you rather stay inside,",
+      "chunk": 0
+    },
+    {
+      "start": 21.0,
+      "end": 24.0,
+      "text": "he would say yes or no, either.",
+      "chunk": 0
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "He'd always shake making a choice.",
+      "chunk": 0
+    },
+    {
+      "start": 29.0,
+      "end": 32.0,
+      "text": "One fine day, his aunt Josephine said to him,",
+      "chunk": 0
+    },
+    {
+      "start": 32.0,
+      "end": 37.0,
+      "text": "now look here, no one will ever care for you if you carry on like this.",
+      "chunk": 0
+    },
+    {
+      "start": 37.0,
+      "end": 41.0,
+      "text": "You have no more mind of your own than a greasy old blade of grass.",
+      "chunk": 0
+    },
+    {
+      "start": 41.0,
+      "end": 44.0,
+      "text": "The young rat coughed and looked quiet as usual, but said nothing.",
+      "chunk": 0
+    },
+    {
+      "start": 44.0,
+      "end": 49.0,
+      "text": "Don't you think so, said his aunt, stamping her foot,",
+      "chunk": 0
+    },
+    {
+      "start": 49.0,
+      "end": 54.0,
+      "text": "for she couldn't bear to see the young rat so cold-blooded.",
+      "chunk": 0
+    },
+    {
+      "start": 54.0,
+      "end": 57.0,
+      "text": "I don't know, was all he ever answered.",
+      "chunk": 0
+    },
+    {
+      "start": 57.0,
+      "end": 62.0,
+      "text": "And then he walked off to think for an hour or more,",
+      "chunk": 0
+    },
+    {
+      "start": 62.0,
+      "end": 69.0,
+      "text": "whether he would stay in his hole in the ground or go out into the loft.",
+      "chunk": 0
+    },
+    {
+      "start": 69.0,
+      "end": 73.0,
+      "text": "One night the rats heard a loud noise in the loft.",
+      "chunk": 0
+    },
+    {
+      "start": 73.0,
+      "end": 75.0,
+      "text": "It was a very dreary old place.",
+      "chunk": 0
+    },
+    {
+      "start": 75.0,
+      "end": 80.0,
+      "text": "The roof let the rain come down, come washing in.",
+      "chunk": 0
+    },
+    {
+      "start": 80.0,
+      "end": 83.0,
+      "text": "The beams and the rafters had all rotted through,",
+      "chunk": 0
+    },
+    {
+      "start": 83.0,
+      "end": 86.0,
+      "text": "so the whole thing was quite unsafe.",
+      "chunk": 0
+    },
+    {
+      "start": 86.0,
+      "end": 89.0,
+      "text": "At last, one of the joists gave way,",
+      "chunk": 0
+    },
+    {
+      "start": 89.0,
+      "end": 95.0,
+      "text": "and the beams fell with one edge on the floor.",
+      "chunk": 0
+    },
+    {
+      "start": 95.0,
+      "end": 99.0,
+      "text": "The walls shook, the cupola fell off,",
+      "chunk": 0
+    },
+    {
+      "start": 99.0,
+      "end": 104.0,
+      "text": "and all the rats' hair stood on end with fear and horror.",
+      "chunk": 0
+    },
+    {
+      "start": 104.0,
+      "end": 107.0,
+      "text": "This won't do, city leader.",
+      "chunk": 0
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "text": "We can't stay cooped up here any longer.",
+      "chunk": 0
+    },
+    {
+      "start": 110.0,
+      "end": 113.0,
+      "text": "So they sent out scouts to search for a new home.",
+      "chunk": 0
+    },
+    {
+      "start": 113.0,
+      "end": 115.0,
+      "text": "A little later on that evening,",
+      "chunk": 0
+    },
+    {
+      "start": 115.0,
+      "end": 119.0,
+      "text": "the scouts came back and said they had found an old-fashioned art farm.",
+      "chunk": 0
+    },
+    {
+      "start": 121.0,
+      "end": 123.5,
+      "text": "For there would be room for all of them.",
+      "chunk": 1
+    },
+    {
+      "start": 123.5,
+      "end": 125.0,
+      "text": "The leader gave the order at once.",
+      "chunk": 1
+    },
+    {
+      "start": 125.0,
+      "end": 126.5,
+      "text": "Come, you fallen in.",
+      "chunk": 1
+    },
+    {
+      "start": 126.5,
+      "end": 131.0,
+      "text": "And the rats crawled out of the hole right away and stood on the floor in a long line.",
+      "chunk": 1
+    },
+    {
+      "start": 131.5,
+      "end": 134.5,
+      "text": "Just then the old rat caught sight of young Arthur.",
+      "chunk": 1
+    },
+    {
+      "start": 134.5,
+      "end": 137.0,
+      "text": "That was the name of the shaker.",
+      "chunk": 1
+    },
+    {
+      "start": 137.0,
+      "end": 142.0,
+      "text": "He wasn't in the line, and he wasn't exactly outside it.",
+      "chunk": 1
+    },
+    {
+      "start": 142.0,
+      "end": 144.5,
+      "text": "He stood just by it.",
+      "chunk": 1
+    },
+    {
+      "start": 144.5,
+      "end": 147.0,
+      "text": "Come on, get in line.",
+      "chunk": 1
+    },
+    {
+      "start": 147.0,
+      "end": 150.0,
+      "text": "Growled the old rat coarsely.",
+      "chunk": 1
+    },
+    {
+      "start": 150.0,
+      "end": 152.5,
+      "text": "Of course you're coming too.",
+      "chunk": 1
+    },
+    {
+      "start": 152.5,
+      "end": 156.0,
+      "text": "I don't know, said Arthur calmly.",
+      "chunk": 1
+    },
+    {
+      "start": 156.0,
+      "end": 158.0,
+      "text": "Why, the idea of it.",
+      "chunk": 1
+    },
+    {
+      "start": 158.0,
+      "end": 162.0,
+      "text": "You don't think it's safe here anymore, do you?",
+      "chunk": 1
+    },
+    {
+      "start": 162.0,
+      "end": 165.0,
+      "text": "I'm not certain, said Arthur undaunted.",
+      "chunk": 1
+    },
+    {
+      "start": 165.0,
+      "end": 168.0,
+      "text": "The roof may not fall down yet.",
+      "chunk": 1
+    },
+    {
+      "start": 168.0,
+      "end": 173.0,
+      "text": "Well, said the old rat, you can't wait for us to, for you to join us.",
+      "chunk": 1
+    },
+    {
+      "start": 173.0,
+      "end": 176.0,
+      "text": "Then he turned to the other and shot it right about the face.",
+      "chunk": 1
+    },
+    {
+      "start": 176.0,
+      "end": 177.0,
+      "text": "Marked.",
+      "chunk": 1
+    },
+    {
+      "start": 177.0,
+      "end": 180.0,
+      "text": "And the long line marched out.",
+      "chunk": 1
+    },
+    {
+      "start": 180.0,
+      "end": 183.0,
+      "text": "The barn while the young rat watched him.",
+      "chunk": 1
+    },
+    {
+      "start": 183.0,
+      "end": 185.5,
+      "text": "I think I'll go tomorrow, he said to himself.",
+      "chunk": 1
+    },
+    {
+      "start": 185.5,
+      "end": 188.5,
+      "text": "But then again, perhaps I won't.",
+      "chunk": 1
+    },
+    {
+      "start": 188.5,
+      "end": 190.5,
+      "text": "It's so nice and snug here.",
+      "chunk": 1
+    },
+    {
+      "start": 190.5,
+      "end": 195.5,
+      "text": "I guess I'll go back to my hole under the log for a while.",
+      "chunk": 1
+    },
+    {
+      "start": 195.5,
+      "end": 198.5,
+      "text": "Just to make up my mind.",
+      "chunk": 1
+    },
+    {
+      "start": 198.5,
+      "end": 201.0,
+      "text": "But during the night there was a big crash.",
+      "chunk": 1
+    },
+    {
+      "start": 201.0,
+      "end": 205.0,
+      "text": "Down came beams, rafters, joists, the whole business.",
+      "chunk": 1
+    },
+    {
+      "start": 205.0,
+      "end": 208.0,
+      "text": "Next morning, it was a foggy day.",
+      "chunk": 1
+    },
+    {
+      "start": 208.0,
+      "end": 210.0,
+      "text": "Some men came to look over the damage.",
+      "chunk": 1
+    },
+    {
+      "start": 210.0,
+      "end": 214.0,
+      "text": "It seemed odd to them that the old building was not haunted by rats.",
+      "chunk": 1
+    },
+    {
+      "start": 214.0,
+      "end": 217.0,
+      "text": "But at last one of them happened to move aboard",
+      "chunk": 1
+    },
+    {
+      "start": 217.0,
+      "end": 220.0,
+      "text": "and he caught sight of a young rat, quite dead,",
+      "chunk": 1
+    },
+    {
+      "start": 220.0,
+      "end": 222.0,
+      "text": "half in and half out of his hole.",
+      "chunk": 1
+    },
+    {
+      "start": 222.0,
+      "end": 227.0,
+      "text": "Thus the shirker got his due and there was no mourning for him.",
+      "chunk": 1
+    }
+  ]
+}
