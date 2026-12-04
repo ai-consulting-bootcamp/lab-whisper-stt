@@ -69,6 +69,12 @@ The two Whisper texts differ in 19 places: 12 dialect spellings (`goin’`, `com
 
 ![Step 5 part 3: edit distance of the full texts against the reference](proof_images/step5_full_comparison.png)
 
+Run: Step 6 code cell in `whisper_stt.ipynb`. I cut `audio/NY045.mp3` (203.624 s) into chunks of 60 seconds with a loop over `range(0, len(audio), chunk_ms)`, exported each piece as `chunks/chunk_00.mp3` to `chunk_03.mp3`, and stored the path, the start time and the duration of each chunk in the list `chunks`. The `chunks/` folder is in `.gitignore`. This step makes no API call, so it cost nothing.
+
+Result: the loop made 4 chunks with start times 0.0, 60.0, 120.0 and 180.0 seconds. The first three chunks are 60.0 s long, and the last one is 23.624 s, because 203.624 s is not a multiple of 60 s. The durations add up to the full length (3 x 60 + 23.624 = 203.624 s), so no audio was lost. I store the start time of each chunk because Whisper counts its timestamps from 0 inside each chunk, so in Step 7 I add the start time to get the time in the full recording (5 s inside `chunk_02` is 125 s in the full file). The cuts are made at fixed times and not at pauses, so a cut can fall in the middle of a sentence or a word, as in the 30-second slice of Step 3. Words at the borders may be wrong or missing, and I will check the borders in Step 7.
+
+![Step 6 output: list of the 4 chunks with start times and durations](proof_images/step6_chunking.png)
+
 
 ## 3. Final output
 
