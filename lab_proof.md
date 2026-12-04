@@ -62,10 +62,12 @@ Result:
 
 | Version | Edits against the reference | Share of 469 words |
 |---|---|---|
-| With prompt (Step 4, full file) | 43 | 9.2% |
-| Without prompt (Step 5, full file) | 56 | 11.9% |
+| With prompt (Step 4, full file) | 41 | 8.7% |
+| Without prompt (Step 5, full file) | 52 | 11.1% |
 
-The two Whisper texts differ in 19 places: 12 dialect spellings (`goin’`, `comin’`, `stickin’` and similar), 2 speaker labels ("Q." and "A."), 4 word changes and 1 added "a little". The 12 dialect spellings are probably most of the 13 edits of difference, which means the prompt helped mainly through spelling style and not through better listening (my reading of the 19 places; I did not run a separate count). The prompt did not fix everything: the prompted text has "in the wall" where the reference and the unprompted text have "walls", and both versions still drop the fillers "uh". On the 30-second slice both versions had the same result (7 of 60 words), so the benefit of the prompt only became visible on the longer text. This is one file and one prompt, so it is a small test.
+Correction: my first run gave 43 and 56 edits. My `words` helper removed all digits, so the amount `$50` in the unprompted text counted as a missing "fifty dollars". I now replace `$50` with "fifty dollars" before counting, and the numbers above are from the corrected run.
+
+The two Whisper texts differ in 19 places: 12 dialect spellings (`goin’`, `comin’`, `stickin’` and similar), 2 speaker labels ("Q." and "A."), 4 word changes and 1 added "a little". The 12 dialect spellings are probably most of the 11 edits of difference, which means the prompt helped mainly through spelling style and not through better listening (my reading of the 19 places; I did not run a separate count). The prompt did not fix everything: the prompted text has "in the wall" where the reference and the unprompted text have "walls", and both versions still drop the fillers "uh". On the 30-second slice both versions had the same result (7 of 60 words), so the benefit of the prompt only became visible on the longer text. This is one file and one prompt, so it is a small test.
 
 ![Step 5 part 3: edit distance of the full texts against the reference](proof_images/step5_full_comparison.png)
 
@@ -74,6 +76,16 @@ Run: Step 6 code cell in `whisper_stt.ipynb`. I cut `audio/NY045.mp3` (203.624 s
 Result: the loop made 4 chunks with start times 0.0, 60.0, 120.0 and 180.0 seconds. The first three chunks are 60.0 s long, and the last one is 23.624 s, because 203.624 s is not a multiple of 60 s. The durations add up to the full length (3 x 60 + 23.624 = 203.624 s), so no audio was lost. I store the start time of each chunk because Whisper counts its timestamps from 0 inside each chunk, so in Step 7 I add the start time to get the time in the full recording (5 s inside `chunk_02` is 125 s in the full file). The cuts are made at fixed times and not at pauses, so a cut can fall in the middle of a sentence or a word, as in the 30-second slice of Step 3. Words at the borders may be wrong or missing, and I will check the borders in Step 7.
 
 ![Step 6 output: list of the 4 chunks with start times and durations](proof_images/step6_chunking.png)
+
+Run: Step 7 code cells in `whisper_stt.ipynb`. First I tested one chunk (`chunks[1]`, start time 60 s) with `response_format="verbose_json"` and `timestamp_granularities=["segment"]`, and printed every segment with its time inside the chunk and its time in the full file (chunk time + start time of the chunk). This call cost about 0.6 cents. Then I ran the same code for all 4 chunks (about 2 cents), added the start time of each chunk to every segment, and saved the 30 segments in [outputs/segments.json](outputs/segments.json). I joined the segment texts into one transcript and compared it with the DARE reference (469 words) by word edit distance, with the same helper as in Step 5 (after the `$50` fix). I also printed the segments on both sides of the borders at 60, 120 and 180 s, and I used `difflib` to list where the chunked text differs from the reference. No prompt was used.
+
+Result: the test on `chunks[1]` returned `duration: 60.0` and 9 segments, for example 0.0–10.0 s in the chunk became 60.0–70.0 s in the full file. The full run returned 8 + 9 + 9 + 4 = 30 segments and 438 words (the single-call texts have about 456 and the reference has 469). The last segment ends at 204.02 s, a little after the end of the audio (203.624 s), so the Whisper times are rough (whole seconds) and can run past the chunk end. The chunked text has 67 edits (14.3%), against 52 (11.1%) for the single call without a prompt and 41 (8.7%) with a prompt. So in this test chunking made the result worse by about 3 percentage points. The border output shows why: at 60 s the last segment of chunk 0 ends in the middle of a sentence ("...ripping the wall upon. So, and..."), and the `difflib` list has a cluster of changed words around that place. At 120 s the words before "nervous and upset..." (the reference has "see I was so") are missing. At 180 s my border print was not clear, because the segments came from chunk 2, so I do not use that border as evidence. Not every missing word comes from the borders: Whisper also dropped words inside the chunks (for example "what happened") and most fillers ("uh", "oh"). This is one file, one chunk length and one run.
+
+![Step 7 test: one chunk with segments and timestamps](proof_images/step7_one_chunk.png)
+
+![Step 7: all 4 chunks with offsets, 30 segments](proof_images/step7_all_chunks.png)
+
+![Step 7: edit distance of the chunked text and the segments at the borders](proof_images/step7_borders.png)
 
 
 ## 3. Final output
