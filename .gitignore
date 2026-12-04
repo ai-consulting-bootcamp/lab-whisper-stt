@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Backup notebook
+stt.ipynb
+
+# Audio files
+audio/*.mp3
+audio/chunks/
