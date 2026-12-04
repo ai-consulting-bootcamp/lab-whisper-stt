@@ -1,0 +1,336 @@
+{
+  "metadata": {
+    "source_file": "recordings/Arthur.mp3",
+    "created": "2026-12-04T18:12:52.865927",
+    "duration_seconds": 227.04,
+    "model": "whisper-1",
+    "chunk_duration_seconds": 30,
+    "prompt_used": "'Arthur the Rat'is a short tale devised to obtain phonetic representation from throughout the country of all phonemes in American English. Recordings were made of DARE Informants from all over the United States reading this passage when fieldwork for DARE was done in 1965-70. Following is a merged version of the passage, combining several speakers, each reading a short segment of the passage.",
+    "segment_count": 46
+  },
+  "full_text": "The story of Arthur the Rat. Once upon a time, there was a young rat who couldn't make up his mind. Whenever the other rats asked him if he would like to come out hunting with them, he would answer in a hoarse voice, I don't know. And when they said, would you rather stay inside, he would say yes or no either. He'd always shake making a choice. One fine day... His Aunt Josephine said to him, Now look here, no one will ever care for you if you carry on like this. You have no more mind of your own than a greasy old blade of grass. The young rat coughed and looked quiet as usual, but said nothing. Don't you think so, said his aunt, stamping her foot, for she couldn't bear to see the young rat so cold-blooded. I don't know was all he ever answered. And then he walked off to think. for an hour or more. Rather, he would stay in his hole in the ground or go out into the loft. One night the rats heard a loud noise in the loft. It was a very dreary old place. The roof let the rain come down, come washing in. The beams and the rafters had all rotted through, so the whole thing was quite unsafe. At last, one of the joists gave way. and the beams fell with one edge on the floor. The walls shook. The cupola fell off, and all the rats' hair stooped on end with fear and horror. This won't do, said the leader. We can't stay cooped up here any longer. So they sent out scouts to search for a new home. A little later on that evening, the scouts came back and said they had found an old-fashioned horse farm. where there would be room for all of them. The leader gave the order at once, come you fallen in, and the rats crawled out of the hole right away and stood on the floor in a long line. Just then the old rat caught sight of young Arthur. That was the name of the shaker. He wasn't in the line, and he wasn't exactly outside it. He stood just by it. Come on, get in line, growled the old rat coarsely. Of course you're coming too. I don't know, said Arthur calmly, why the idea of it. You don't think it's safe here anymore, do you? I'm not certain, said Arthur undaunted. The roof may not fall down yet. Well, said the old rat, you can't wait for us to, for you to join us. Then he turned to the other and shouted right about the face, marched. And that long line marched out. born while a young rat watched him. I think I'll go tomorrow, he said to himself, but then again perhaps I won't. It's so nice and snug here, I guess I'll go back to my hole under the log for a while just to make up my mind. But during the night there is a big crash. Down came beams, rafters, joists, the whole business. Next morning, it was a foggy day, some men came to look over the damage. It seemed odd to them that the old building was not haunted by rats. But at last, one of them happened to move aboard, and he caught sight of a young rat, quite dead, half in and half out of his hole. Thus, the shirker got his due, and there was no mourning for him.",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 7.5,
+      "start_formatted": "00:00",
+      "text": "The story of Arthur the Rat. Once upon a time, there was a young rat who couldn't make up his mind."
+    },
+    {
+      "id": 2,
+      "start": 7.5,
+      "end": 13.0,
+      "start_formatted": "00:07",
+      "text": "Whenever the other rats asked him if he would like to come out hunting with them,"
+    },
+    {
+      "id": 3,
+      "start": 13.0,
+      "end": 16.5,
+      "start_formatted": "00:13",
+      "text": "he would answer in a hoarse voice, I don't know."
+    },
+    {
+      "id": 4,
+      "start": 16.5,
+      "end": 24.0,
+      "start_formatted": "00:16",
+      "text": "And when they said, would you rather stay inside, he would say yes or no either."
+    },
+    {
+      "id": 5,
+      "start": 24.0,
+      "end": 28.0,
+      "start_formatted": "00:24",
+      "text": "He'd always shake making a choice."
+    },
+    {
+      "id": 6,
+      "start": 28.0,
+      "end": 30.0,
+      "start_formatted": "00:28",
+      "text": "One fine day..."
+    },
+    {
+      "id": 7,
+      "start": 30.0,
+      "end": 32.0,
+      "start_formatted": "00:30",
+      "text": "His Aunt Josephine said to him,"
+    },
+    {
+      "id": 8,
+      "start": 32.0,
+      "end": 37.0,
+      "start_formatted": "00:32",
+      "text": "Now look here, no one will ever care for you if you carry on like this."
+    },
+    {
+      "id": 9,
+      "start": 37.0,
+      "end": 41.0,
+      "start_formatted": "00:37",
+      "text": "You have no more mind of your own than a greasy old blade of grass."
+    },
+    {
+      "id": 10,
+      "start": 41.0,
+      "end": 44.0,
+      "start_formatted": "00:41",
+      "text": "The young rat coughed and looked quiet as usual, but said nothing."
+    },
+    {
+      "id": 11,
+      "start": 44.0,
+      "end": 49.0,
+      "start_formatted": "00:44",
+      "text": "Don't you think so, said his aunt, stamping her foot,"
+    },
+    {
+      "id": 12,
+      "start": 49.0,
+      "end": 54.0,
+      "start_formatted": "00:49",
+      "text": "for she couldn't bear to see the young rat so cold-blooded."
+    },
+    {
+      "id": 13,
+      "start": 54.0,
+      "end": 58.0,
+      "start_formatted": "00:54",
+      "text": "I don't know was all he ever answered."
+    },
+    {
+      "id": 14,
+      "start": 58.0,
+      "end": 60.0,
+      "start_formatted": "00:58",
+      "text": "And then he walked off to think."
+    },
+    {
+      "id": 15,
+      "start": 60.0,
+      "end": 69.0,
+      "start_formatted": "01:00",
+      "text": "for an hour or more. Rather, he would stay in his hole in the ground or go out into the loft."
+    },
+    {
+      "id": 16,
+      "start": 69.0,
+      "end": 78.0,
+      "start_formatted": "01:09",
+      "text": "One night the rats heard a loud noise in the loft. It was a very dreary old place. The roof let the rain come down,"
+    },
+    {
+      "id": 17,
+      "start": 78.0,
+      "end": 86.0,
+      "start_formatted": "01:18",
+      "text": "come washing in. The beams and the rafters had all rotted through, so the whole thing was quite unsafe."
+    },
+    {
+      "id": 18,
+      "start": 86.0,
+      "end": 90.0,
+      "start_formatted": "01:26",
+      "text": "At last, one of the joists gave way."
+    },
+    {
+      "id": 19,
+      "start": 90.0,
+      "end": 94.0,
+      "start_formatted": "01:30",
+      "text": "and the beams fell with one edge on the floor."
+    },
+    {
+      "id": 20,
+      "start": 96.0,
+      "end": 98.0,
+      "start_formatted": "01:36",
+      "text": "The walls shook."
+    },
+    {
+      "id": 21,
+      "start": 98.0,
+      "end": 100.0,
+      "start_formatted": "01:38",
+      "text": "The cupola fell off,"
+    },
+    {
+      "id": 22,
+      "start": 100.0,
+      "end": 105.0,
+      "start_formatted": "01:40",
+      "text": "and all the rats' hair stooped on end with fear and horror."
+    },
+    {
+      "id": 23,
+      "start": 105.0,
+      "end": 108.0,
+      "start_formatted": "01:45",
+      "text": "This won't do, said the leader."
+    },
+    {
+      "id": 24,
+      "start": 108.0,
+      "end": 111.0,
+      "start_formatted": "01:48",
+      "text": "We can't stay cooped up here any longer."
+    },
+    {
+      "id": 25,
+      "start": 111.0,
+      "end": 114.0,
+      "start_formatted": "01:51",
+      "text": "So they sent out scouts to search for a new home."
+    },
+    {
+      "id": 26,
+      "start": 114.0,
+      "end": 116.0,
+      "start_formatted": "01:54",
+      "text": "A little later on that evening,"
+    },
+    {
+      "id": 27,
+      "start": 116.0,
+      "end": 120.0,
+      "start_formatted": "01:56",
+      "text": "the scouts came back and said they had found an old-fashioned horse farm."
+    },
+    {
+      "id": 28,
+      "start": 120.0,
+      "end": 125.0,
+      "start_formatted": "02:00",
+      "text": "where there would be room for all of them. The leader gave the order at once,"
+    },
+    {
+      "id": 29,
+      "start": 125.0,
+      "end": 131.0,
+      "start_formatted": "02:05",
+      "text": "come you fallen in, and the rats crawled out of the hole right away and stood on the floor in a long line."
+    },
+    {
+      "id": 30,
+      "start": 131.0,
+      "end": 137.0,
+      "start_formatted": "02:11",
+      "text": "Just then the old rat caught sight of young Arthur. That was the name of the shaker."
+    },
+    {
+      "id": 31,
+      "start": 137.0,
+      "end": 144.0,
+      "start_formatted": "02:17",
+      "text": "He wasn't in the line, and he wasn't exactly outside it. He stood just by it."
+    },
+    {
+      "id": 32,
+      "start": 144.0,
+      "end": 150.0,
+      "start_formatted": "02:24",
+      "text": "Come on, get in line, growled the old rat coarsely."
+    },
+    {
+      "id": 33,
+      "start": 150.0,
+      "end": 157.96,
+      "start_formatted": "02:30",
+      "text": "Of course you're coming too. I don't know, said Arthur calmly, why the idea of it."
+    },
+    {
+      "id": 34,
+      "start": 157.96,
+      "end": 164.36,
+      "start_formatted": "02:37",
+      "text": "You don't think it's safe here anymore, do you? I'm not certain, said Arthur"
+    },
+    {
+      "id": 35,
+      "start": 164.36,
+      "end": 170.56,
+      "start_formatted": "02:44",
+      "text": "undaunted. The roof may not fall down yet. Well, said the old rat, you can't wait"
+    },
+    {
+      "id": 36,
+      "start": 170.56,
+      "end": 175.08,
+      "start_formatted": "02:50",
+      "text": "for us to, for you to join us. Then he turned to the other and shouted right"
+    },
+    {
+      "id": 37,
+      "start": 175.08,
+      "end": 180.48,
+      "start_formatted": "02:55",
+      "text": "about the face, marched. And that long line marched out."
+    },
+    {
+      "id": 38,
+      "start": 180.0,
+      "end": 186.24,
+      "start_formatted": "03:00",
+      "text": "born while a young rat watched him. I think I'll go tomorrow, he said to himself, but then again"
+    },
+    {
+      "id": 39,
+      "start": 186.24,
+      "end": 194.56,
+      "start_formatted": "03:06",
+      "text": "perhaps I won't. It's so nice and snug here, I guess I'll go back to my hole under the log for a while"
+    },
+    {
+      "id": 40,
+      "start": 195.36,
+      "end": 202.56,
+      "start_formatted": "03:15",
+      "text": "just to make up my mind. But during the night there is a big crash. Down came beams, rafters,"
+    },
+    {
+      "id": 41,
+      "start": 202.56,
+      "end": 209.36,
+      "start_formatted": "03:22",
+      "text": "joists, the whole business. Next morning, it was a foggy day, some men came to look over the damage."
+    },
+    {
+      "id": 42,
+      "start": 210.0,
+      "end": 214.0,
+      "start_formatted": "03:30",
+      "text": "It seemed odd to them that the old building was not haunted by rats."
+    },
+    {
+      "id": 43,
+      "start": 214.0,
+      "end": 216.8,
+      "start_formatted": "03:34",
+      "text": "But at last, one of them happened to move aboard,"
+    },
+    {
+      "id": 44,
+      "start": 216.8,
+      "end": 219.84,
+      "start_formatted": "03:36",
+      "text": "and he caught sight of a young rat, quite dead,"
+    },
+    {
+      "id": 45,
+      "start": 219.84,
+      "end": 222.24,
+      "start_formatted": "03:39",
+      "text": "half in and half out of his hole."
+    },
+    {
+      "id": 46,
+      "start": 222.24,
+      "end": 227.04,
+      "start_formatted": "03:42",
+      "text": "Thus, the shirker got his due, and there was no mourning for him."
+    }
+  ]
+}
