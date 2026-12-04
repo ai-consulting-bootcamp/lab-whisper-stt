@@ -1,0 +1,12 @@
+# Secrets: never commit API keys
+.env
+.env.*
+*.env
+
+# Large audio files (can be downloaded or recreated)
+audio/
+chunks/
+
+# Python / Jupyter noise
+__pycache__/
+.ipynb_checkpoints/
