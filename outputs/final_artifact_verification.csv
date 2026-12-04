@@ -1,0 +1,28 @@
+Stage,Filename,Exists,Non-empty,Size (KB),Passed
+Step 2 - Audio preparation,audio_visualization.png,True,True,1930.637,True
+Step 3 - Basic transcription,basic_transcription_raw.json,True,True,0.374,True
+Step 3 - Basic transcription,basic_transcription.txt,True,True,0.282,True
+Step 3 - Basic transcription,full_unguided_transcription_raw.json,True,True,2.363,True
+Step 3 - Basic transcription,full_unguided_transcription.txt,True,True,2.27,True
+Step 3 - Basic transcription,basic_transcription_summary.csv,True,True,0.18,True
+Step 4 - Guided transcription,full_guided_transcription_raw.json,True,True,2.359,True
+Step 4 - Guided transcription,full_guided_transcription.txt,True,True,2.266,True
+Step 4 - Guided transcription,contextual_prompt.txt,True,True,0.314,True
+Step 5 - Comparative evaluation,wer_results.csv,True,True,0.295,True
+Step 5 - Comparative evaluation,wer_comparison.csv,True,True,0.167,True
+Step 5 - Comparative evaluation,wer_comparison.png,True,True,92.45,True
+Step 6 - Audio chunking,chunk_metadata.csv,True,True,0.39,True
+Step 6 - Audio chunking,chunk_validation.json,True,True,0.312,True
+Step 7 - Timestamp reconstruction,chunk_transcriptions_raw.json,True,True,114.226,True
+Step 7 - Timestamp reconstruction,combined_chunk_transcription.txt,True,True,2.215,True
+Step 7 - Timestamp reconstruction,segment_timestamps.csv,True,True,3.445,True
+Step 7 - Timestamp reconstruction,word_timestamps.csv,True,True,17.901,True
+Step 7 - Timestamp reconstruction,timestamp_validation.json,True,True,0.549,True
+Step 8 - Multi-format exports,timestamped_transcription.txt,True,True,3.576,True
+Step 8 - Multi-format exports,timestamped_transcription.srt,True,True,3.328,True
+Step 8 - Multi-format exports,timestamped_transcription.json,True,True,132.847,True
+Step 8 - Multi-format exports,export_summary.csv,True,True,0.278,True
+Step 8 - Multi-format exports,export_validation.json,True,True,0.593,True
+Additional audio test,arthur_transcription_raw.json,True,True,3.023,True
+Additional audio test,arthur_transcription.txt,True,True,2.93,True
+Additional audio test,multiple_audio_test_summary.csv,True,True,0.372,True

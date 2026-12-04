@@ -1,0 +1,4365 @@
+{
+    "metadata": {
+        "source_audio": "NY045.mp3",
+        "source_url": "https://dare.wisc.edu/audio/new-york-smuggling-liquor/",
+        "model": "whisper-1",
+        "language": "en",
+        "approach": "chunked_unguided",
+        "duration_seconds": 203.624,
+        "chunk_count": 4,
+        "segment_count": 33,
+        "timestamped_word_count": 450
+    },
+    "transcription": "Oh, going to Cuba. I went to Cuba on Prohibition time too, and I bought a lot of fancy bottles, like one drink in for souvenirs for all my friends. Well, Atlantic City, the ship was stopped. It was all in the newspapers about it too. The crew had ripped the walls and put all liquor in the walls. So we all had to get up at three o'clock in the morning. And, oh, it was a scream. The men were coming down in their pajamas and bathrobes, and they had bottles sticking all out all over. And anyone could see they had the bottles. And, oh, the captain says, get rid of that stuff. They're searching the boats. They're downstairs ripping the wall apart. So... They looked us all over for liquor and for bringing things in from Cuba, and the girl in front of me, she had a bottle she was bringing in from her mother-in-law, and they found that bottle in her bag, so they found her $50 and threw it over the side of the boat. So then I got panicky, because I had about six little bottles, and I thought, I'll have to stay on boat and wash the dishes. I spent all my money down there, and I was coming home broke. So the doctors are not allowed to touch the women, they send you down to the matron. So when he went to examine me, he said, you're a very sick woman, you'd better go down to the matron. nervous and upset that my pulse was going so fast and I couldn't talk and I was holding my coat around my stomach see so they wouldn't and I guess he thought I was pregnant see because the bottles all start to move to the front so he says oh like a sick woman you better go down to the matron and all I kept thinking about was oh they ever find those bottles I'll have to stay on ship a month to pay up for if you could they find you $50 a bottle I think I had eight and I was broke because I went down there a month and I spent my money so what happened and she didn't examine me she said what's the matter I said I'm so nervous I said don't doctors they're fooling around I said my friend in front they threw the bottle overboard and I got all nervous and upset and she says well I'll give you a pill and you calm down but I would never bring liquor in again after that I wouldn't go through that again for no souvenirs",
+    "segments": [
+        {
+            "segment_id": 1,
+            "chunk_id": 1,
+            "start_seconds": 0.0,
+            "end_seconds": 13.72,
+            "start_timestamp": "00:00:00.000",
+            "end_timestamp": "00:00:13.720",
+            "text": "Oh, going to Cuba. I went to Cuba on Prohibition time too, and I bought a lot of fancy bottles,"
+        },
+        {
+            "segment_id": 2,
+            "chunk_id": 1,
+            "start_seconds": 14.18,
+            "end_seconds": 18.32,
+            "start_timestamp": "00:00:14.180",
+            "end_timestamp": "00:00:18.320",
+            "text": "like one drink in for souvenirs for all my friends."
+        },
+        {
+            "segment_id": 3,
+            "chunk_id": 1,
+            "start_seconds": 19.78,
+            "end_seconds": 25.54,
+            "start_timestamp": "00:00:19.780",
+            "end_timestamp": "00:00:25.540",
+            "text": "Well, Atlantic City, the ship was stopped. It was all in the newspapers about it too."
+        },
+        {
+            "segment_id": 4,
+            "chunk_id": 1,
+            "start_seconds": 25.54,
+            "end_seconds": 31.3,
+            "start_timestamp": "00:00:25.540",
+            "end_timestamp": "00:00:31.300",
+            "text": "The crew had ripped the walls and put all liquor in the walls."
+        },
+        {
+            "segment_id": 5,
+            "chunk_id": 1,
+            "start_seconds": 32.26,
+            "end_seconds": 35.88,
+            "start_timestamp": "00:00:32.260",
+            "end_timestamp": "00:00:35.880",
+            "text": "So we all had to get up at three o'clock in the morning."
+        },
+        {
+            "segment_id": 6,
+            "chunk_id": 1,
+            "start_seconds": 37.04,
+            "end_seconds": 41.54,
+            "start_timestamp": "00:00:37.040",
+            "end_timestamp": "00:00:41.540",
+            "text": "And, oh, it was a scream. The men were coming down in their pajamas and bathrobes,"
+        },
+        {
+            "segment_id": 7,
+            "chunk_id": 1,
+            "start_seconds": 42.28,
+            "end_seconds": 44.3,
+            "start_timestamp": "00:00:42.280",
+            "end_timestamp": "00:00:44.300",
+            "text": "and they had bottles sticking all out all over."
+        },
+        {
+            "segment_id": 8,
+            "chunk_id": 1,
+            "start_seconds": 44.8,
+            "end_seconds": 47.16,
+            "start_timestamp": "00:00:44.800",
+            "end_timestamp": "00:00:47.160",
+            "text": "And anyone could see they had the bottles."
+        },
+        {
+            "segment_id": 9,
+            "chunk_id": 1,
+            "start_seconds": 48.92,
+            "end_seconds": 52.06,
+            "start_timestamp": "00:00:48.920",
+            "end_timestamp": "00:00:52.060",
+            "text": "And, oh, the captain says, get rid of that stuff."
+        },
+        {
+            "segment_id": 10,
+            "chunk_id": 1,
+            "start_seconds": 52.06,
+            "end_seconds": 56.16,
+            "start_timestamp": "00:00:52.060",
+            "end_timestamp": "00:00:56.160",
+            "text": "They're searching the boats. They're downstairs ripping the wall apart."
+        },
+        {
+            "segment_id": 11,
+            "chunk_id": 1,
+            "start_seconds": 58.42,
+            "end_seconds": 59.26,
+            "start_timestamp": "00:00:58.420",
+            "end_timestamp": "00:00:59.260",
+            "text": "So..."
+        },
+        {
+            "segment_id": 12,
+            "chunk_id": 2,
+            "start_seconds": 60.88,
+            "end_seconds": 72.76,
+            "start_timestamp": "00:01:00.880",
+            "end_timestamp": "00:01:12.760",
+            "text": "They looked us all over for liquor and for bringing things in from Cuba, and the girl"
+        },
+        {
+            "segment_id": 13,
+            "chunk_id": 2,
+            "start_seconds": 72.76,
+            "end_seconds": 77.48,
+            "start_timestamp": "00:01:12.760",
+            "end_timestamp": "00:01:17.480",
+            "text": "in front of me, she had a bottle she was bringing in from her mother-in-law, and they found"
+        },
+        {
+            "segment_id": 14,
+            "chunk_id": 2,
+            "start_seconds": 77.52,
+            "end_seconds": 84.76,
+            "start_timestamp": "00:01:17.520",
+            "end_timestamp": "00:01:24.760",
+            "text": "that bottle in her bag, so they found her $50 and threw it over the side of the boat."
+        },
+        {
+            "segment_id": 15,
+            "chunk_id": 2,
+            "start_seconds": 85.8,
+            "end_seconds": 95.68,
+            "start_timestamp": "00:01:25.800",
+            "end_timestamp": "00:01:35.680",
+            "text": "So then I got panicky, because I had about six little bottles, and I thought, I'll have"
+        },
+        {
+            "segment_id": 16,
+            "chunk_id": 2,
+            "start_seconds": 95.68,
+            "end_seconds": 97.96,
+            "start_timestamp": "00:01:35.680",
+            "end_timestamp": "00:01:37.960",
+            "text": "to stay on boat and wash the dishes."
+        },
+        {
+            "segment_id": 17,
+            "chunk_id": 2,
+            "start_seconds": 98.1,
+            "end_seconds": 102.04,
+            "start_timestamp": "00:01:38.100",
+            "end_timestamp": "00:01:42.040",
+            "text": "I spent all my money down there, and I was coming home broke."
+        },
+        {
+            "segment_id": 18,
+            "chunk_id": 2,
+            "start_seconds": 103.68,
+            "end_seconds": 108.64,
+            "start_timestamp": "00:01:43.680",
+            "end_timestamp": "00:01:48.640",
+            "text": "So the doctors are not allowed to touch the women, they send you down to the matron."
+        },
+        {
+            "segment_id": 19,
+            "chunk_id": 2,
+            "start_seconds": 110.04,
+            "end_seconds": 118.4,
+            "start_timestamp": "00:01:50.040",
+            "end_timestamp": "00:01:58.400",
+            "text": "So when he went to examine me, he said, you're a very sick woman, you'd better go down to"
+        },
+        {
+            "segment_id": 20,
+            "chunk_id": 2,
+            "start_seconds": 118.4,
+            "end_seconds": 118.94,
+            "start_timestamp": "00:01:58.400",
+            "end_timestamp": "00:01:58.940",
+            "text": "the matron."
+        },
+        {
+            "segment_id": 21,
+            "chunk_id": 3,
+            "start_seconds": 120.0,
+            "end_seconds": 129.8,
+            "start_timestamp": "00:02:00.000",
+            "end_timestamp": "00:02:09.800",
+            "text": "nervous and upset that my pulse was going so fast and I couldn't talk and I"
+        },
+        {
+            "segment_id": 22,
+            "chunk_id": 3,
+            "start_seconds": 129.8,
+            "end_seconds": 134.96,
+            "start_timestamp": "00:02:09.800",
+            "end_timestamp": "00:02:14.960",
+            "text": "was holding my coat around my stomach see so they wouldn't and I guess he"
+        },
+        {
+            "segment_id": 23,
+            "chunk_id": 3,
+            "start_seconds": 134.96,
+            "end_seconds": 140.88,
+            "start_timestamp": "00:02:14.960",
+            "end_timestamp": "00:02:20.880",
+            "text": "thought I was pregnant see because the bottles all start to move to the front"
+        },
+        {
+            "segment_id": 24,
+            "chunk_id": 3,
+            "start_seconds": 143.04,
+            "end_seconds": 147.86,
+            "start_timestamp": "00:02:23.040",
+            "end_timestamp": "00:02:27.860",
+            "text": "so he says oh like a sick woman you better go down to the matron and all I"
+        },
+        {
+            "segment_id": 25,
+            "chunk_id": 3,
+            "start_seconds": 147.86,
+            "end_seconds": 153.02,
+            "start_timestamp": "00:02:27.860",
+            "end_timestamp": "00:02:33.020",
+            "text": "kept thinking about was oh they ever find those bottles I'll have to stay on"
+        },
+        {
+            "segment_id": 26,
+            "chunk_id": 3,
+            "start_seconds": 153.02,
+            "end_seconds": 159.52,
+            "start_timestamp": "00:02:33.020",
+            "end_timestamp": "00:02:39.520",
+            "text": "ship a month to pay up for if you could they find you $50 a bottle I think I had"
+        },
+        {
+            "segment_id": 27,
+            "chunk_id": 3,
+            "start_seconds": 159.52,
+            "end_seconds": 162.58,
+            "start_timestamp": "00:02:39.520",
+            "end_timestamp": "00:02:42.580",
+            "text": "eight and I was broke because I"
+        },
+        {
+            "segment_id": 28,
+            "chunk_id": 3,
+            "start_seconds": 162.58,
+            "end_seconds": 174.62,
+            "start_timestamp": "00:02:42.580",
+            "end_timestamp": "00:02:54.620",
+            "text": "went down there a month and I spent my money so what happened and she didn't"
+        },
+        {
+            "segment_id": 29,
+            "chunk_id": 3,
+            "start_seconds": 174.62,
+            "end_seconds": 179.98,
+            "start_timestamp": "00:02:54.620",
+            "end_timestamp": "00:02:59.980",
+            "text": "examine me she said what's the matter I said I'm so nervous I said don't"
+        },
+        {
+            "segment_id": 30,
+            "chunk_id": 4,
+            "start_seconds": 180.0,
+            "end_seconds": 185.94,
+            "start_timestamp": "00:03:00.000",
+            "end_timestamp": "00:03:05.940",
+            "text": "doctors they're fooling around I said my friend in front they threw the bottle"
+        },
+        {
+            "segment_id": 31,
+            "chunk_id": 4,
+            "start_seconds": 185.98,
+            "end_seconds": 191.88,
+            "start_timestamp": "00:03:05.980",
+            "end_timestamp": "00:03:11.880",
+            "text": "overboard and I got all nervous and upset and she says well I'll give you a"
+        },
+        {
+            "segment_id": 32,
+            "chunk_id": 4,
+            "start_seconds": 191.88,
+            "end_seconds": 199.38,
+            "start_timestamp": "00:03:11.880",
+            "end_timestamp": "00:03:19.380",
+            "text": "pill and you calm down but I would never bring liquor in again after that I"
+        },
+        {
+            "segment_id": 33,
+            "chunk_id": 4,
+            "start_seconds": 199.38,
+            "end_seconds": 202.14,
+            "start_timestamp": "00:03:19.380",
+            "end_timestamp": "00:03:22.140",
+            "text": "wouldn't go through that again for no souvenirs"
+        }
+    ],
+    "words": [
+        {
+            "word_id": 1,
+            "chunk_id": 1,
+            "start_seconds": 0.0,
+            "end_seconds": 1.34,
+            "start_timestamp": "00:00:00.000",
+            "end_timestamp": "00:00:01.340",
+            "word": "Oh"
+        },
+        {
+            "word_id": 2,
+            "chunk_id": 1,
+            "start_seconds": 2.66,
+            "end_seconds": 3.34,
+            "start_timestamp": "00:00:02.660",
+            "end_timestamp": "00:00:03.340",
+            "word": "going"
+        },
+        {
+            "word_id": 3,
+            "chunk_id": 1,
+            "start_seconds": 3.34,
+            "end_seconds": 4.06,
+            "start_timestamp": "00:00:03.340",
+            "end_timestamp": "00:00:04.060",
+            "word": "to"
+        },
+        {
+            "word_id": 4,
+            "chunk_id": 1,
+            "start_seconds": 4.06,
+            "end_seconds": 4.06,
+            "start_timestamp": "00:00:04.060",
+            "end_timestamp": "00:00:04.060",
+            "word": "Cuba"
+        },
+        {
+            "word_id": 5,
+            "chunk_id": 1,
+            "start_seconds": 4.66,
+            "end_seconds": 5.02,
+            "start_timestamp": "00:00:04.660",
+            "end_timestamp": "00:00:05.020",
+            "word": "I"
+        },
+        {
+            "word_id": 6,
+            "chunk_id": 1,
+            "start_seconds": 5.02,
+            "end_seconds": 5.26,
+            "start_timestamp": "00:00:05.020",
+            "end_timestamp": "00:00:05.260",
+            "word": "went"
+        },
+        {
+            "word_id": 7,
+            "chunk_id": 1,
+            "start_seconds": 5.26,
+            "end_seconds": 6.22,
+            "start_timestamp": "00:00:05.260",
+            "end_timestamp": "00:00:06.220",
+            "word": "to"
+        },
+        {
+            "word_id": 8,
+            "chunk_id": 1,
+            "start_seconds": 6.22,
+            "end_seconds": 6.22,
+            "start_timestamp": "00:00:06.220",
+            "end_timestamp": "00:00:06.220",
+            "word": "Cuba"
+        },
+        {
+            "word_id": 9,
+            "chunk_id": 1,
+            "start_seconds": 6.22,
+            "end_seconds": 7.56,
+            "start_timestamp": "00:00:06.220",
+            "end_timestamp": "00:00:07.560",
+            "word": "on"
+        },
+        {
+            "word_id": 10,
+            "chunk_id": 1,
+            "start_seconds": 7.56,
+            "end_seconds": 7.66,
+            "start_timestamp": "00:00:07.560",
+            "end_timestamp": "00:00:07.660",
+            "word": "Prohibition"
+        },
+        {
+            "word_id": 11,
+            "chunk_id": 1,
+            "start_seconds": 7.66,
+            "end_seconds": 8.18,
+            "start_timestamp": "00:00:07.660",
+            "end_timestamp": "00:00:08.180",
+            "word": "time"
+        },
+        {
+            "word_id": 12,
+            "chunk_id": 1,
+            "start_seconds": 8.18,
+            "end_seconds": 8.92,
+            "start_timestamp": "00:00:08.180",
+            "end_timestamp": "00:00:08.920",
+            "word": "too"
+        },
+        {
+            "word_id": 13,
+            "chunk_id": 1,
+            "start_seconds": 9.08,
+            "end_seconds": 10.78,
+            "start_timestamp": "00:00:09.080",
+            "end_timestamp": "00:00:10.780",
+            "word": "and"
+        },
+        {
+            "word_id": 14,
+            "chunk_id": 1,
+            "start_seconds": 10.78,
+            "end_seconds": 12.06,
+            "start_timestamp": "00:00:10.780",
+            "end_timestamp": "00:00:12.060",
+            "word": "I"
+        },
+        {
+            "word_id": 15,
+            "chunk_id": 1,
+            "start_seconds": 12.06,
+            "end_seconds": 12.14,
+            "start_timestamp": "00:00:12.060",
+            "end_timestamp": "00:00:12.140",
+            "word": "bought"
+        },
+        {
+            "word_id": 16,
+            "chunk_id": 1,
+            "start_seconds": 12.14,
+            "end_seconds": 12.32,
+            "start_timestamp": "00:00:12.140",
+            "end_timestamp": "00:00:12.320",
+            "word": "a"
+        },
+        {
+            "word_id": 17,
+            "chunk_id": 1,
+            "start_seconds": 12.32,
+            "end_seconds": 12.5,
+            "start_timestamp": "00:00:12.320",
+            "end_timestamp": "00:00:12.500",
+            "word": "lot"
+        },
+        {
+            "word_id": 18,
+            "chunk_id": 1,
+            "start_seconds": 12.5,
+            "end_seconds": 13.26,
+            "start_timestamp": "00:00:12.500",
+            "end_timestamp": "00:00:13.260",
+            "word": "of"
+        },
+        {
+            "word_id": 19,
+            "chunk_id": 1,
+            "start_seconds": 13.26,
+            "end_seconds": 13.26,
+            "start_timestamp": "00:00:13.260",
+            "end_timestamp": "00:00:13.260",
+            "word": "fancy"
+        },
+        {
+            "word_id": 20,
+            "chunk_id": 1,
+            "start_seconds": 13.26,
+            "end_seconds": 13.72,
+            "start_timestamp": "00:00:13.260",
+            "end_timestamp": "00:00:13.720",
+            "word": "bottles"
+        },
+        {
+            "word_id": 21,
+            "chunk_id": 1,
+            "start_seconds": 14.18,
+            "end_seconds": 14.96,
+            "start_timestamp": "00:00:14.180",
+            "end_timestamp": "00:00:14.960",
+            "word": "like"
+        },
+        {
+            "word_id": 22,
+            "chunk_id": 1,
+            "start_seconds": 14.96,
+            "end_seconds": 15.26,
+            "start_timestamp": "00:00:14.960",
+            "end_timestamp": "00:00:15.260",
+            "word": "one"
+        },
+        {
+            "word_id": 23,
+            "chunk_id": 1,
+            "start_seconds": 15.26,
+            "end_seconds": 15.68,
+            "start_timestamp": "00:00:15.260",
+            "end_timestamp": "00:00:15.680",
+            "word": "drink"
+        },
+        {
+            "word_id": 24,
+            "chunk_id": 1,
+            "start_seconds": 15.68,
+            "end_seconds": 15.96,
+            "start_timestamp": "00:00:15.680",
+            "end_timestamp": "00:00:15.960",
+            "word": "in"
+        },
+        {
+            "word_id": 25,
+            "chunk_id": 1,
+            "start_seconds": 15.96,
+            "end_seconds": 16.26,
+            "start_timestamp": "00:00:15.960",
+            "end_timestamp": "00:00:16.260",
+            "word": "for"
+        },
+        {
+            "word_id": 26,
+            "chunk_id": 1,
+            "start_seconds": 16.26,
+            "end_seconds": 16.78,
+            "start_timestamp": "00:00:16.260",
+            "end_timestamp": "00:00:16.780",
+            "word": "souvenirs"
+        },
+        {
+            "word_id": 27,
+            "chunk_id": 1,
+            "start_seconds": 16.78,
+            "end_seconds": 17.44,
+            "start_timestamp": "00:00:16.780",
+            "end_timestamp": "00:00:17.440",
+            "word": "for"
+        },
+        {
+            "word_id": 28,
+            "chunk_id": 1,
+            "start_seconds": 17.44,
+            "end_seconds": 17.66,
+            "start_timestamp": "00:00:17.440",
+            "end_timestamp": "00:00:17.660",
+            "word": "all"
+        },
+        {
+            "word_id": 29,
+            "chunk_id": 1,
+            "start_seconds": 17.66,
+            "end_seconds": 17.88,
+            "start_timestamp": "00:00:17.660",
+            "end_timestamp": "00:00:17.880",
+            "word": "my"
+        },
+        {
+            "word_id": 30,
+            "chunk_id": 1,
+            "start_seconds": 17.88,
+            "end_seconds": 18.32,
+            "start_timestamp": "00:00:17.880",
+            "end_timestamp": "00:00:18.320",
+            "word": "friends"
+        },
+        {
+            "word_id": 31,
+            "chunk_id": 1,
+            "start_seconds": 19.78,
+            "end_seconds": 20.56,
+            "start_timestamp": "00:00:19.780",
+            "end_timestamp": "00:00:20.560",
+            "word": "Well"
+        },
+        {
+            "word_id": 32,
+            "chunk_id": 1,
+            "start_seconds": 20.6,
+            "end_seconds": 20.96,
+            "start_timestamp": "00:00:20.600",
+            "end_timestamp": "00:00:20.960",
+            "word": "Atlantic"
+        },
+        {
+            "word_id": 33,
+            "chunk_id": 1,
+            "start_seconds": 20.96,
+            "end_seconds": 21.3,
+            "start_timestamp": "00:00:20.960",
+            "end_timestamp": "00:00:21.300",
+            "word": "City"
+        },
+        {
+            "word_id": 34,
+            "chunk_id": 1,
+            "start_seconds": 21.42,
+            "end_seconds": 21.64,
+            "start_timestamp": "00:00:21.420",
+            "end_timestamp": "00:00:21.640",
+            "word": "the"
+        },
+        {
+            "word_id": 35,
+            "chunk_id": 1,
+            "start_seconds": 21.64,
+            "end_seconds": 21.8,
+            "start_timestamp": "00:00:21.640",
+            "end_timestamp": "00:00:21.800",
+            "word": "ship"
+        },
+        {
+            "word_id": 36,
+            "chunk_id": 1,
+            "start_seconds": 21.8,
+            "end_seconds": 22.26,
+            "start_timestamp": "00:00:21.800",
+            "end_timestamp": "00:00:22.260",
+            "word": "was"
+        },
+        {
+            "word_id": 37,
+            "chunk_id": 1,
+            "start_seconds": 22.26,
+            "end_seconds": 22.68,
+            "start_timestamp": "00:00:22.260",
+            "end_timestamp": "00:00:22.680",
+            "word": "stopped"
+        },
+        {
+            "word_id": 38,
+            "chunk_id": 1,
+            "start_seconds": 22.84,
+            "end_seconds": 23.2,
+            "start_timestamp": "00:00:22.840",
+            "end_timestamp": "00:00:23.200",
+            "word": "It"
+        },
+        {
+            "word_id": 39,
+            "chunk_id": 1,
+            "start_seconds": 23.2,
+            "end_seconds": 23.24,
+            "start_timestamp": "00:00:23.200",
+            "end_timestamp": "00:00:23.240",
+            "word": "was"
+        },
+        {
+            "word_id": 40,
+            "chunk_id": 1,
+            "start_seconds": 23.24,
+            "end_seconds": 23.56,
+            "start_timestamp": "00:00:23.240",
+            "end_timestamp": "00:00:23.560",
+            "word": "all"
+        },
+        {
+            "word_id": 41,
+            "chunk_id": 1,
+            "start_seconds": 23.56,
+            "end_seconds": 23.7,
+            "start_timestamp": "00:00:23.560",
+            "end_timestamp": "00:00:23.700",
+            "word": "in"
+        },
+        {
+            "word_id": 42,
+            "chunk_id": 1,
+            "start_seconds": 23.7,
+            "end_seconds": 24.1,
+            "start_timestamp": "00:00:23.700",
+            "end_timestamp": "00:00:24.100",
+            "word": "the"
+        },
+        {
+            "word_id": 43,
+            "chunk_id": 1,
+            "start_seconds": 24.1,
+            "end_seconds": 24.44,
+            "start_timestamp": "00:00:24.100",
+            "end_timestamp": "00:00:24.440",
+            "word": "newspapers"
+        },
+        {
+            "word_id": 44,
+            "chunk_id": 1,
+            "start_seconds": 24.44,
+            "end_seconds": 24.98,
+            "start_timestamp": "00:00:24.440",
+            "end_timestamp": "00:00:24.980",
+            "word": "about"
+        },
+        {
+            "word_id": 45,
+            "chunk_id": 1,
+            "start_seconds": 24.98,
+            "end_seconds": 25.42,
+            "start_timestamp": "00:00:24.980",
+            "end_timestamp": "00:00:25.420",
+            "word": "it"
+        },
+        {
+            "word_id": 46,
+            "chunk_id": 1,
+            "start_seconds": 25.42,
+            "end_seconds": 25.54,
+            "start_timestamp": "00:00:25.420",
+            "end_timestamp": "00:00:25.540",
+            "word": "too"
+        },
+        {
+            "word_id": 47,
+            "chunk_id": 1,
+            "start_seconds": 25.54,
+            "end_seconds": 26.44,
+            "start_timestamp": "00:00:25.540",
+            "end_timestamp": "00:00:26.440",
+            "word": "The"
+        },
+        {
+            "word_id": 48,
+            "chunk_id": 1,
+            "start_seconds": 26.44,
+            "end_seconds": 27.0,
+            "start_timestamp": "00:00:26.440",
+            "end_timestamp": "00:00:27.000",
+            "word": "crew"
+        },
+        {
+            "word_id": 49,
+            "chunk_id": 1,
+            "start_seconds": 27.0,
+            "end_seconds": 27.74,
+            "start_timestamp": "00:00:27.000",
+            "end_timestamp": "00:00:27.740",
+            "word": "had"
+        },
+        {
+            "word_id": 50,
+            "chunk_id": 1,
+            "start_seconds": 27.74,
+            "end_seconds": 28.8,
+            "start_timestamp": "00:00:27.740",
+            "end_timestamp": "00:00:28.800",
+            "word": "ripped"
+        },
+        {
+            "word_id": 51,
+            "chunk_id": 1,
+            "start_seconds": 28.8,
+            "end_seconds": 29.56,
+            "start_timestamp": "00:00:28.800",
+            "end_timestamp": "00:00:29.560",
+            "word": "the"
+        },
+        {
+            "word_id": 52,
+            "chunk_id": 1,
+            "start_seconds": 29.56,
+            "end_seconds": 29.56,
+            "start_timestamp": "00:00:29.560",
+            "end_timestamp": "00:00:29.560",
+            "word": "walls"
+        },
+        {
+            "word_id": 53,
+            "chunk_id": 1,
+            "start_seconds": 29.56,
+            "end_seconds": 29.8,
+            "start_timestamp": "00:00:29.560",
+            "end_timestamp": "00:00:29.800",
+            "word": "and"
+        },
+        {
+            "word_id": 54,
+            "chunk_id": 1,
+            "start_seconds": 29.8,
+            "end_seconds": 29.94,
+            "start_timestamp": "00:00:29.800",
+            "end_timestamp": "00:00:29.940",
+            "word": "put"
+        },
+        {
+            "word_id": 55,
+            "chunk_id": 1,
+            "start_seconds": 29.94,
+            "end_seconds": 30.34,
+            "start_timestamp": "00:00:29.940",
+            "end_timestamp": "00:00:30.340",
+            "word": "all"
+        },
+        {
+            "word_id": 56,
+            "chunk_id": 1,
+            "start_seconds": 30.34,
+            "end_seconds": 30.42,
+            "start_timestamp": "00:00:30.340",
+            "end_timestamp": "00:00:30.420",
+            "word": "liquor"
+        },
+        {
+            "word_id": 57,
+            "chunk_id": 1,
+            "start_seconds": 30.42,
+            "end_seconds": 30.64,
+            "start_timestamp": "00:00:30.420",
+            "end_timestamp": "00:00:30.640",
+            "word": "in"
+        },
+        {
+            "word_id": 58,
+            "chunk_id": 1,
+            "start_seconds": 30.64,
+            "end_seconds": 30.86,
+            "start_timestamp": "00:00:30.640",
+            "end_timestamp": "00:00:30.860",
+            "word": "the"
+        },
+        {
+            "word_id": 59,
+            "chunk_id": 1,
+            "start_seconds": 30.86,
+            "end_seconds": 31.3,
+            "start_timestamp": "00:00:30.860",
+            "end_timestamp": "00:00:31.300",
+            "word": "walls"
+        },
+        {
+            "word_id": 60,
+            "chunk_id": 1,
+            "start_seconds": 32.26,
+            "end_seconds": 32.54,
+            "start_timestamp": "00:00:32.260",
+            "end_timestamp": "00:00:32.540",
+            "word": "So"
+        },
+        {
+            "word_id": 61,
+            "chunk_id": 1,
+            "start_seconds": 32.54,
+            "end_seconds": 32.72,
+            "start_timestamp": "00:00:32.540",
+            "end_timestamp": "00:00:32.720",
+            "word": "we"
+        },
+        {
+            "word_id": 62,
+            "chunk_id": 1,
+            "start_seconds": 32.72,
+            "end_seconds": 33.0,
+            "start_timestamp": "00:00:32.720",
+            "end_timestamp": "00:00:33.000",
+            "word": "all"
+        },
+        {
+            "word_id": 63,
+            "chunk_id": 1,
+            "start_seconds": 33.0,
+            "end_seconds": 33.1,
+            "start_timestamp": "00:00:33.000",
+            "end_timestamp": "00:00:33.100",
+            "word": "had"
+        },
+        {
+            "word_id": 64,
+            "chunk_id": 1,
+            "start_seconds": 33.1,
+            "end_seconds": 33.26,
+            "start_timestamp": "00:00:33.100",
+            "end_timestamp": "00:00:33.260",
+            "word": "to"
+        },
+        {
+            "word_id": 65,
+            "chunk_id": 1,
+            "start_seconds": 33.26,
+            "end_seconds": 33.5,
+            "start_timestamp": "00:00:33.260",
+            "end_timestamp": "00:00:33.500",
+            "word": "get"
+        },
+        {
+            "word_id": 66,
+            "chunk_id": 1,
+            "start_seconds": 33.5,
+            "end_seconds": 33.82,
+            "start_timestamp": "00:00:33.500",
+            "end_timestamp": "00:00:33.820",
+            "word": "up"
+        },
+        {
+            "word_id": 67,
+            "chunk_id": 1,
+            "start_seconds": 33.82,
+            "end_seconds": 34.44,
+            "start_timestamp": "00:00:33.820",
+            "end_timestamp": "00:00:34.440",
+            "word": "at"
+        },
+        {
+            "word_id": 68,
+            "chunk_id": 1,
+            "start_seconds": 34.44,
+            "end_seconds": 34.72,
+            "start_timestamp": "00:00:34.440",
+            "end_timestamp": "00:00:34.720",
+            "word": "three"
+        },
+        {
+            "word_id": 69,
+            "chunk_id": 1,
+            "start_seconds": 34.72,
+            "end_seconds": 35.04,
+            "start_timestamp": "00:00:34.720",
+            "end_timestamp": "00:00:35.040",
+            "word": "o"
+        },
+        {
+            "word_id": 70,
+            "chunk_id": 1,
+            "start_seconds": 35.04,
+            "end_seconds": 35.04,
+            "start_timestamp": "00:00:35.040",
+            "end_timestamp": "00:00:35.040",
+            "word": "clock"
+        },
+        {
+            "word_id": 71,
+            "chunk_id": 1,
+            "start_seconds": 35.04,
+            "end_seconds": 35.18,
+            "start_timestamp": "00:00:35.040",
+            "end_timestamp": "00:00:35.180",
+            "word": "in"
+        },
+        {
+            "word_id": 72,
+            "chunk_id": 1,
+            "start_seconds": 35.18,
+            "end_seconds": 35.88,
+            "start_timestamp": "00:00:35.180",
+            "end_timestamp": "00:00:35.880",
+            "word": "the"
+        },
+        {
+            "word_id": 73,
+            "chunk_id": 1,
+            "start_seconds": 35.88,
+            "end_seconds": 35.88,
+            "start_timestamp": "00:00:35.880",
+            "end_timestamp": "00:00:35.880",
+            "word": "morning"
+        },
+        {
+            "word_id": 74,
+            "chunk_id": 1,
+            "start_seconds": 37.04,
+            "end_seconds": 37.12,
+            "start_timestamp": "00:00:37.040",
+            "end_timestamp": "00:00:37.120",
+            "word": "And"
+        },
+        {
+            "word_id": 75,
+            "chunk_id": 1,
+            "start_seconds": 37.5,
+            "end_seconds": 37.5,
+            "start_timestamp": "00:00:37.500",
+            "end_timestamp": "00:00:37.500",
+            "word": "oh"
+        },
+        {
+            "word_id": 76,
+            "chunk_id": 1,
+            "start_seconds": 37.5,
+            "end_seconds": 37.66,
+            "start_timestamp": "00:00:37.500",
+            "end_timestamp": "00:00:37.660",
+            "word": "it"
+        },
+        {
+            "word_id": 77,
+            "chunk_id": 1,
+            "start_seconds": 37.66,
+            "end_seconds": 37.8,
+            "start_timestamp": "00:00:37.660",
+            "end_timestamp": "00:00:37.800",
+            "word": "was"
+        },
+        {
+            "word_id": 78,
+            "chunk_id": 1,
+            "start_seconds": 37.8,
+            "end_seconds": 38.2,
+            "start_timestamp": "00:00:37.800",
+            "end_timestamp": "00:00:38.200",
+            "word": "a"
+        },
+        {
+            "word_id": 79,
+            "chunk_id": 1,
+            "start_seconds": 38.2,
+            "end_seconds": 38.52,
+            "start_timestamp": "00:00:38.200",
+            "end_timestamp": "00:00:38.520",
+            "word": "scream"
+        },
+        {
+            "word_id": 80,
+            "chunk_id": 1,
+            "start_seconds": 38.68,
+            "end_seconds": 38.88,
+            "start_timestamp": "00:00:38.680",
+            "end_timestamp": "00:00:38.880",
+            "word": "The"
+        },
+        {
+            "word_id": 81,
+            "chunk_id": 1,
+            "start_seconds": 38.88,
+            "end_seconds": 38.96,
+            "start_timestamp": "00:00:38.880",
+            "end_timestamp": "00:00:38.960",
+            "word": "men"
+        },
+        {
+            "word_id": 82,
+            "chunk_id": 1,
+            "start_seconds": 38.96,
+            "end_seconds": 39.48,
+            "start_timestamp": "00:00:38.960",
+            "end_timestamp": "00:00:39.480",
+            "word": "were"
+        },
+        {
+            "word_id": 83,
+            "chunk_id": 1,
+            "start_seconds": 39.48,
+            "end_seconds": 40.14,
+            "start_timestamp": "00:00:39.480",
+            "end_timestamp": "00:00:40.140",
+            "word": "coming"
+        },
+        {
+            "word_id": 84,
+            "chunk_id": 1,
+            "start_seconds": 40.14,
+            "end_seconds": 40.46,
+            "start_timestamp": "00:00:40.140",
+            "end_timestamp": "00:00:40.460",
+            "word": "down"
+        },
+        {
+            "word_id": 85,
+            "chunk_id": 1,
+            "start_seconds": 40.46,
+            "end_seconds": 40.56,
+            "start_timestamp": "00:00:40.460",
+            "end_timestamp": "00:00:40.560",
+            "word": "in"
+        },
+        {
+            "word_id": 86,
+            "chunk_id": 1,
+            "start_seconds": 40.56,
+            "end_seconds": 40.84,
+            "start_timestamp": "00:00:40.560",
+            "end_timestamp": "00:00:40.840",
+            "word": "their"
+        },
+        {
+            "word_id": 87,
+            "chunk_id": 1,
+            "start_seconds": 40.84,
+            "end_seconds": 41.2,
+            "start_timestamp": "00:00:40.840",
+            "end_timestamp": "00:00:41.200",
+            "word": "pajamas"
+        },
+        {
+            "word_id": 88,
+            "chunk_id": 1,
+            "start_seconds": 41.2,
+            "end_seconds": 41.46,
+            "start_timestamp": "00:00:41.200",
+            "end_timestamp": "00:00:41.460",
+            "word": "and"
+        },
+        {
+            "word_id": 89,
+            "chunk_id": 1,
+            "start_seconds": 41.46,
+            "end_seconds": 41.74,
+            "start_timestamp": "00:00:41.460",
+            "end_timestamp": "00:00:41.740",
+            "word": "bathrobes"
+        },
+        {
+            "word_id": 90,
+            "chunk_id": 1,
+            "start_seconds": 42.28,
+            "end_seconds": 42.32,
+            "start_timestamp": "00:00:42.280",
+            "end_timestamp": "00:00:42.320",
+            "word": "and"
+        },
+        {
+            "word_id": 91,
+            "chunk_id": 1,
+            "start_seconds": 42.32,
+            "end_seconds": 42.46,
+            "start_timestamp": "00:00:42.320",
+            "end_timestamp": "00:00:42.460",
+            "word": "they"
+        },
+        {
+            "word_id": 92,
+            "chunk_id": 1,
+            "start_seconds": 42.46,
+            "end_seconds": 42.72,
+            "start_timestamp": "00:00:42.460",
+            "end_timestamp": "00:00:42.720",
+            "word": "had"
+        },
+        {
+            "word_id": 93,
+            "chunk_id": 1,
+            "start_seconds": 42.72,
+            "end_seconds": 42.98,
+            "start_timestamp": "00:00:42.720",
+            "end_timestamp": "00:00:42.980",
+            "word": "bottles"
+        },
+        {
+            "word_id": 94,
+            "chunk_id": 1,
+            "start_seconds": 42.98,
+            "end_seconds": 43.32,
+            "start_timestamp": "00:00:42.980",
+            "end_timestamp": "00:00:43.320",
+            "word": "sticking"
+        },
+        {
+            "word_id": 95,
+            "chunk_id": 1,
+            "start_seconds": 43.32,
+            "end_seconds": 43.66,
+            "start_timestamp": "00:00:43.320",
+            "end_timestamp": "00:00:43.660",
+            "word": "all"
+        },
+        {
+            "word_id": 96,
+            "chunk_id": 1,
+            "start_seconds": 43.66,
+            "end_seconds": 43.9,
+            "start_timestamp": "00:00:43.660",
+            "end_timestamp": "00:00:43.900",
+            "word": "out"
+        },
+        {
+            "word_id": 97,
+            "chunk_id": 1,
+            "start_seconds": 43.9,
+            "end_seconds": 44.18,
+            "start_timestamp": "00:00:43.900",
+            "end_timestamp": "00:00:44.180",
+            "word": "all"
+        },
+        {
+            "word_id": 98,
+            "chunk_id": 1,
+            "start_seconds": 44.18,
+            "end_seconds": 44.3,
+            "start_timestamp": "00:00:44.180",
+            "end_timestamp": "00:00:44.300",
+            "word": "over"
+        },
+        {
+            "word_id": 99,
+            "chunk_id": 1,
+            "start_seconds": 44.8,
+            "end_seconds": 45.36,
+            "start_timestamp": "00:00:44.800",
+            "end_timestamp": "00:00:45.360",
+            "word": "And"
+        },
+        {
+            "word_id": 100,
+            "chunk_id": 1,
+            "start_seconds": 45.36,
+            "end_seconds": 45.56,
+            "start_timestamp": "00:00:45.360",
+            "end_timestamp": "00:00:45.560",
+            "word": "anyone"
+        },
+        {
+            "word_id": 101,
+            "chunk_id": 1,
+            "start_seconds": 45.56,
+            "end_seconds": 45.86,
+            "start_timestamp": "00:00:45.560",
+            "end_timestamp": "00:00:45.860",
+            "word": "could"
+        },
+        {
+            "word_id": 102,
+            "chunk_id": 1,
+            "start_seconds": 45.86,
+            "end_seconds": 46.1,
+            "start_timestamp": "00:00:45.860",
+            "end_timestamp": "00:00:46.100",
+            "word": "see"
+        },
+        {
+            "word_id": 103,
+            "chunk_id": 1,
+            "start_seconds": 46.1,
+            "end_seconds": 46.32,
+            "start_timestamp": "00:00:46.100",
+            "end_timestamp": "00:00:46.320",
+            "word": "they"
+        },
+        {
+            "word_id": 104,
+            "chunk_id": 1,
+            "start_seconds": 46.32,
+            "end_seconds": 46.5,
+            "start_timestamp": "00:00:46.320",
+            "end_timestamp": "00:00:46.500",
+            "word": "had"
+        },
+        {
+            "word_id": 105,
+            "chunk_id": 1,
+            "start_seconds": 46.5,
+            "end_seconds": 47.16,
+            "start_timestamp": "00:00:46.500",
+            "end_timestamp": "00:00:47.160",
+            "word": "the"
+        },
+        {
+            "word_id": 106,
+            "chunk_id": 1,
+            "start_seconds": 47.16,
+            "end_seconds": 47.16,
+            "start_timestamp": "00:00:47.160",
+            "end_timestamp": "00:00:47.160",
+            "word": "bottles"
+        },
+        {
+            "word_id": 107,
+            "chunk_id": 1,
+            "start_seconds": 48.92,
+            "end_seconds": 49.48,
+            "start_timestamp": "00:00:48.920",
+            "end_timestamp": "00:00:49.480",
+            "word": "And"
+        },
+        {
+            "word_id": 108,
+            "chunk_id": 1,
+            "start_seconds": 49.48,
+            "end_seconds": 50.04,
+            "start_timestamp": "00:00:49.480",
+            "end_timestamp": "00:00:50.040",
+            "word": "oh"
+        },
+        {
+            "word_id": 109,
+            "chunk_id": 1,
+            "start_seconds": 50.04,
+            "end_seconds": 50.66,
+            "start_timestamp": "00:00:50.040",
+            "end_timestamp": "00:00:50.660",
+            "word": "the"
+        },
+        {
+            "word_id": 110,
+            "chunk_id": 1,
+            "start_seconds": 50.66,
+            "end_seconds": 50.66,
+            "start_timestamp": "00:00:50.660",
+            "end_timestamp": "00:00:50.660",
+            "word": "captain"
+        },
+        {
+            "word_id": 111,
+            "chunk_id": 1,
+            "start_seconds": 50.66,
+            "end_seconds": 50.96,
+            "start_timestamp": "00:00:50.660",
+            "end_timestamp": "00:00:50.960",
+            "word": "says"
+        },
+        {
+            "word_id": 112,
+            "chunk_id": 1,
+            "start_seconds": 51.02,
+            "end_seconds": 51.1,
+            "start_timestamp": "00:00:51.020",
+            "end_timestamp": "00:00:51.100",
+            "word": "get"
+        },
+        {
+            "word_id": 113,
+            "chunk_id": 1,
+            "start_seconds": 51.1,
+            "end_seconds": 51.36,
+            "start_timestamp": "00:00:51.100",
+            "end_timestamp": "00:00:51.360",
+            "word": "rid"
+        },
+        {
+            "word_id": 114,
+            "chunk_id": 1,
+            "start_seconds": 51.36,
+            "end_seconds": 51.48,
+            "start_timestamp": "00:00:51.360",
+            "end_timestamp": "00:00:51.480",
+            "word": "of"
+        },
+        {
+            "word_id": 115,
+            "chunk_id": 1,
+            "start_seconds": 51.48,
+            "end_seconds": 51.86,
+            "start_timestamp": "00:00:51.480",
+            "end_timestamp": "00:00:51.860",
+            "word": "that"
+        },
+        {
+            "word_id": 116,
+            "chunk_id": 1,
+            "start_seconds": 51.86,
+            "end_seconds": 52.06,
+            "start_timestamp": "00:00:51.860",
+            "end_timestamp": "00:00:52.060",
+            "word": "stuff"
+        },
+        {
+            "word_id": 117,
+            "chunk_id": 1,
+            "start_seconds": 52.06,
+            "end_seconds": 52.58,
+            "start_timestamp": "00:00:52.060",
+            "end_timestamp": "00:00:52.580",
+            "word": "They're"
+        },
+        {
+            "word_id": 118,
+            "chunk_id": 1,
+            "start_seconds": 52.58,
+            "end_seconds": 52.66,
+            "start_timestamp": "00:00:52.580",
+            "end_timestamp": "00:00:52.660",
+            "word": "searching"
+        },
+        {
+            "word_id": 119,
+            "chunk_id": 1,
+            "start_seconds": 52.66,
+            "end_seconds": 53.08,
+            "start_timestamp": "00:00:52.660",
+            "end_timestamp": "00:00:53.080",
+            "word": "the"
+        },
+        {
+            "word_id": 120,
+            "chunk_id": 1,
+            "start_seconds": 53.08,
+            "end_seconds": 53.2,
+            "start_timestamp": "00:00:53.080",
+            "end_timestamp": "00:00:53.200",
+            "word": "boats"
+        },
+        {
+            "word_id": 121,
+            "chunk_id": 1,
+            "start_seconds": 53.32,
+            "end_seconds": 53.72,
+            "start_timestamp": "00:00:53.320",
+            "end_timestamp": "00:00:53.720",
+            "word": "They're"
+        },
+        {
+            "word_id": 122,
+            "chunk_id": 1,
+            "start_seconds": 53.72,
+            "end_seconds": 54.16,
+            "start_timestamp": "00:00:53.720",
+            "end_timestamp": "00:00:54.160",
+            "word": "downstairs"
+        },
+        {
+            "word_id": 123,
+            "chunk_id": 1,
+            "start_seconds": 54.16,
+            "end_seconds": 54.46,
+            "start_timestamp": "00:00:54.160",
+            "end_timestamp": "00:00:54.460",
+            "word": "ripping"
+        },
+        {
+            "word_id": 124,
+            "chunk_id": 1,
+            "start_seconds": 54.46,
+            "end_seconds": 55.24,
+            "start_timestamp": "00:00:54.460",
+            "end_timestamp": "00:00:55.240",
+            "word": "the"
+        },
+        {
+            "word_id": 125,
+            "chunk_id": 1,
+            "start_seconds": 55.24,
+            "end_seconds": 55.58,
+            "start_timestamp": "00:00:55.240",
+            "end_timestamp": "00:00:55.580",
+            "word": "wall"
+        },
+        {
+            "word_id": 126,
+            "chunk_id": 1,
+            "start_seconds": 55.58,
+            "end_seconds": 56.16,
+            "start_timestamp": "00:00:55.580",
+            "end_timestamp": "00:00:56.160",
+            "word": "apart"
+        },
+        {
+            "word_id": 127,
+            "chunk_id": 1,
+            "start_seconds": 58.42,
+            "end_seconds": 59.26,
+            "start_timestamp": "00:00:58.420",
+            "end_timestamp": "00:00:59.260",
+            "word": "So"
+        },
+        {
+            "word_id": 128,
+            "chunk_id": 2,
+            "start_seconds": 60.88,
+            "end_seconds": 61.48,
+            "start_timestamp": "00:01:00.880",
+            "end_timestamp": "00:01:01.480",
+            "word": "They"
+        },
+        {
+            "word_id": 129,
+            "chunk_id": 2,
+            "start_seconds": 61.48,
+            "end_seconds": 62.08,
+            "start_timestamp": "00:01:01.480",
+            "end_timestamp": "00:01:02.080",
+            "word": "looked"
+        },
+        {
+            "word_id": 130,
+            "chunk_id": 2,
+            "start_seconds": 62.08,
+            "end_seconds": 62.42,
+            "start_timestamp": "00:01:02.080",
+            "end_timestamp": "00:01:02.420",
+            "word": "us"
+        },
+        {
+            "word_id": 131,
+            "chunk_id": 2,
+            "start_seconds": 62.42,
+            "end_seconds": 62.64,
+            "start_timestamp": "00:01:02.420",
+            "end_timestamp": "00:01:02.640",
+            "word": "all"
+        },
+        {
+            "word_id": 132,
+            "chunk_id": 2,
+            "start_seconds": 62.64,
+            "end_seconds": 63.1,
+            "start_timestamp": "00:01:02.640",
+            "end_timestamp": "00:01:03.100",
+            "word": "over"
+        },
+        {
+            "word_id": 133,
+            "chunk_id": 2,
+            "start_seconds": 63.1,
+            "end_seconds": 65.5,
+            "start_timestamp": "00:01:03.100",
+            "end_timestamp": "00:01:05.500",
+            "word": "for"
+        },
+        {
+            "word_id": 134,
+            "chunk_id": 2,
+            "start_seconds": 65.5,
+            "end_seconds": 65.8,
+            "start_timestamp": "00:01:05.500",
+            "end_timestamp": "00:01:05.800",
+            "word": "liquor"
+        },
+        {
+            "word_id": 135,
+            "chunk_id": 2,
+            "start_seconds": 65.8,
+            "end_seconds": 66.22,
+            "start_timestamp": "00:01:05.800",
+            "end_timestamp": "00:01:06.220",
+            "word": "and"
+        },
+        {
+            "word_id": 136,
+            "chunk_id": 2,
+            "start_seconds": 66.22,
+            "end_seconds": 68.32,
+            "start_timestamp": "00:01:06.220",
+            "end_timestamp": "00:01:08.320",
+            "word": "for"
+        },
+        {
+            "word_id": 137,
+            "chunk_id": 2,
+            "start_seconds": 68.32,
+            "end_seconds": 68.32,
+            "start_timestamp": "00:01:08.320",
+            "end_timestamp": "00:01:08.320",
+            "word": "bringing"
+        },
+        {
+            "word_id": 138,
+            "chunk_id": 2,
+            "start_seconds": 68.32,
+            "end_seconds": 68.74,
+            "start_timestamp": "00:01:08.320",
+            "end_timestamp": "00:01:08.740",
+            "word": "things"
+        },
+        {
+            "word_id": 139,
+            "chunk_id": 2,
+            "start_seconds": 68.74,
+            "end_seconds": 69.04,
+            "start_timestamp": "00:01:08.740",
+            "end_timestamp": "00:01:09.040",
+            "word": "in"
+        },
+        {
+            "word_id": 140,
+            "chunk_id": 2,
+            "start_seconds": 69.04,
+            "end_seconds": 69.74,
+            "start_timestamp": "00:01:09.040",
+            "end_timestamp": "00:01:09.740",
+            "word": "from"
+        },
+        {
+            "word_id": 141,
+            "chunk_id": 2,
+            "start_seconds": 69.74,
+            "end_seconds": 69.74,
+            "start_timestamp": "00:01:09.740",
+            "end_timestamp": "00:01:09.740",
+            "word": "Cuba"
+        },
+        {
+            "word_id": 142,
+            "chunk_id": 2,
+            "start_seconds": 69.9,
+            "end_seconds": 71.64,
+            "start_timestamp": "00:01:09.900",
+            "end_timestamp": "00:01:11.640",
+            "word": "and"
+        },
+        {
+            "word_id": 143,
+            "chunk_id": 2,
+            "start_seconds": 71.64,
+            "end_seconds": 72.76,
+            "start_timestamp": "00:01:11.640",
+            "end_timestamp": "00:01:12.760",
+            "word": "the"
+        },
+        {
+            "word_id": 144,
+            "chunk_id": 2,
+            "start_seconds": 72.76,
+            "end_seconds": 72.76,
+            "start_timestamp": "00:01:12.760",
+            "end_timestamp": "00:01:12.760",
+            "word": "girl"
+        },
+        {
+            "word_id": 145,
+            "chunk_id": 2,
+            "start_seconds": 72.76,
+            "end_seconds": 73.26,
+            "start_timestamp": "00:01:12.760",
+            "end_timestamp": "00:01:13.260",
+            "word": "in"
+        },
+        {
+            "word_id": 146,
+            "chunk_id": 2,
+            "start_seconds": 73.26,
+            "end_seconds": 73.26,
+            "start_timestamp": "00:01:13.260",
+            "end_timestamp": "00:01:13.260",
+            "word": "front"
+        },
+        {
+            "word_id": 147,
+            "chunk_id": 2,
+            "start_seconds": 73.26,
+            "end_seconds": 73.44,
+            "start_timestamp": "00:01:13.260",
+            "end_timestamp": "00:01:13.440",
+            "word": "of"
+        },
+        {
+            "word_id": 148,
+            "chunk_id": 2,
+            "start_seconds": 73.44,
+            "end_seconds": 73.66,
+            "start_timestamp": "00:01:13.440",
+            "end_timestamp": "00:01:13.660",
+            "word": "me"
+        },
+        {
+            "word_id": 149,
+            "chunk_id": 2,
+            "start_seconds": 73.7,
+            "end_seconds": 73.86,
+            "start_timestamp": "00:01:13.700",
+            "end_timestamp": "00:01:13.860",
+            "word": "she"
+        },
+        {
+            "word_id": 150,
+            "chunk_id": 2,
+            "start_seconds": 73.86,
+            "end_seconds": 74.04,
+            "start_timestamp": "00:01:13.860",
+            "end_timestamp": "00:01:14.040",
+            "word": "had"
+        },
+        {
+            "word_id": 151,
+            "chunk_id": 2,
+            "start_seconds": 74.04,
+            "end_seconds": 74.34,
+            "start_timestamp": "00:01:14.040",
+            "end_timestamp": "00:01:14.340",
+            "word": "a"
+        },
+        {
+            "word_id": 152,
+            "chunk_id": 2,
+            "start_seconds": 74.34,
+            "end_seconds": 74.54,
+            "start_timestamp": "00:01:14.340",
+            "end_timestamp": "00:01:14.540",
+            "word": "bottle"
+        },
+        {
+            "word_id": 153,
+            "chunk_id": 2,
+            "start_seconds": 74.54,
+            "end_seconds": 74.8,
+            "start_timestamp": "00:01:14.540",
+            "end_timestamp": "00:01:14.800",
+            "word": "she"
+        },
+        {
+            "word_id": 154,
+            "chunk_id": 2,
+            "start_seconds": 74.8,
+            "end_seconds": 75.12,
+            "start_timestamp": "00:01:14.800",
+            "end_timestamp": "00:01:15.120",
+            "word": "was"
+        },
+        {
+            "word_id": 155,
+            "chunk_id": 2,
+            "start_seconds": 75.12,
+            "end_seconds": 75.12,
+            "start_timestamp": "00:01:15.120",
+            "end_timestamp": "00:01:15.120",
+            "word": "bringing"
+        },
+        {
+            "word_id": 156,
+            "chunk_id": 2,
+            "start_seconds": 75.12,
+            "end_seconds": 75.44,
+            "start_timestamp": "00:01:15.120",
+            "end_timestamp": "00:01:15.440",
+            "word": "in"
+        },
+        {
+            "word_id": 157,
+            "chunk_id": 2,
+            "start_seconds": 75.44,
+            "end_seconds": 75.56,
+            "start_timestamp": "00:01:15.440",
+            "end_timestamp": "00:01:15.560",
+            "word": "from"
+        },
+        {
+            "word_id": 158,
+            "chunk_id": 2,
+            "start_seconds": 75.56,
+            "end_seconds": 75.96,
+            "start_timestamp": "00:01:15.560",
+            "end_timestamp": "00:01:15.960",
+            "word": "her"
+        },
+        {
+            "word_id": 159,
+            "chunk_id": 2,
+            "start_seconds": 75.96,
+            "end_seconds": 76.2,
+            "start_timestamp": "00:01:15.960",
+            "end_timestamp": "00:01:16.200",
+            "word": "mother"
+        },
+        {
+            "word_id": 160,
+            "chunk_id": 2,
+            "start_seconds": 76.2,
+            "end_seconds": 76.46,
+            "start_timestamp": "00:01:16.200",
+            "end_timestamp": "00:01:16.460",
+            "word": "in"
+        },
+        {
+            "word_id": 161,
+            "chunk_id": 2,
+            "start_seconds": 76.46,
+            "end_seconds": 76.46,
+            "start_timestamp": "00:01:16.460",
+            "end_timestamp": "00:01:16.460",
+            "word": "law"
+        },
+        {
+            "word_id": 162,
+            "chunk_id": 2,
+            "start_seconds": 76.62,
+            "end_seconds": 76.9,
+            "start_timestamp": "00:01:16.620",
+            "end_timestamp": "00:01:16.900",
+            "word": "and"
+        },
+        {
+            "word_id": 163,
+            "chunk_id": 2,
+            "start_seconds": 76.9,
+            "end_seconds": 77.24,
+            "start_timestamp": "00:01:16.900",
+            "end_timestamp": "00:01:17.240",
+            "word": "they"
+        },
+        {
+            "word_id": 164,
+            "chunk_id": 2,
+            "start_seconds": 77.24,
+            "end_seconds": 77.48,
+            "start_timestamp": "00:01:17.240",
+            "end_timestamp": "00:01:17.480",
+            "word": "found"
+        },
+        {
+            "word_id": 165,
+            "chunk_id": 2,
+            "start_seconds": 77.52,
+            "end_seconds": 78.12,
+            "start_timestamp": "00:01:17.520",
+            "end_timestamp": "00:01:18.120",
+            "word": "that"
+        },
+        {
+            "word_id": 166,
+            "chunk_id": 2,
+            "start_seconds": 78.12,
+            "end_seconds": 78.12,
+            "start_timestamp": "00:01:18.120",
+            "end_timestamp": "00:01:18.120",
+            "word": "bottle"
+        },
+        {
+            "word_id": 167,
+            "chunk_id": 2,
+            "start_seconds": 78.12,
+            "end_seconds": 78.38,
+            "start_timestamp": "00:01:18.120",
+            "end_timestamp": "00:01:18.380",
+            "word": "in"
+        },
+        {
+            "word_id": 168,
+            "chunk_id": 2,
+            "start_seconds": 78.38,
+            "end_seconds": 78.6,
+            "start_timestamp": "00:01:18.380",
+            "end_timestamp": "00:01:18.600",
+            "word": "her"
+        },
+        {
+            "word_id": 169,
+            "chunk_id": 2,
+            "start_seconds": 78.6,
+            "end_seconds": 79.18,
+            "start_timestamp": "00:01:18.600",
+            "end_timestamp": "00:01:19.180",
+            "word": "bag"
+        },
+        {
+            "word_id": 170,
+            "chunk_id": 2,
+            "start_seconds": 79.62,
+            "end_seconds": 80.54,
+            "start_timestamp": "00:01:19.620",
+            "end_timestamp": "00:01:20.540",
+            "word": "so"
+        },
+        {
+            "word_id": 171,
+            "chunk_id": 2,
+            "start_seconds": 80.54,
+            "end_seconds": 81.22,
+            "start_timestamp": "00:01:20.540",
+            "end_timestamp": "00:01:21.220",
+            "word": "they"
+        },
+        {
+            "word_id": 172,
+            "chunk_id": 2,
+            "start_seconds": 81.22,
+            "end_seconds": 81.68,
+            "start_timestamp": "00:01:21.220",
+            "end_timestamp": "00:01:21.680",
+            "word": "found"
+        },
+        {
+            "word_id": 173,
+            "chunk_id": 2,
+            "start_seconds": 81.68,
+            "end_seconds": 81.92,
+            "start_timestamp": "00:01:21.680",
+            "end_timestamp": "00:01:21.920",
+            "word": "her"
+        },
+        {
+            "word_id": 174,
+            "chunk_id": 2,
+            "start_seconds": 81.92,
+            "end_seconds": 82.26,
+            "start_timestamp": "00:01:21.920",
+            "end_timestamp": "00:01:22.260",
+            "word": "50"
+        },
+        {
+            "word_id": 175,
+            "chunk_id": 2,
+            "start_seconds": 82.26,
+            "end_seconds": 83.12,
+            "start_timestamp": "00:01:22.260",
+            "end_timestamp": "00:01:23.120",
+            "word": "and"
+        },
+        {
+            "word_id": 176,
+            "chunk_id": 2,
+            "start_seconds": 83.12,
+            "end_seconds": 83.3,
+            "start_timestamp": "00:01:23.120",
+            "end_timestamp": "00:01:23.300",
+            "word": "threw"
+        },
+        {
+            "word_id": 177,
+            "chunk_id": 2,
+            "start_seconds": 83.3,
+            "end_seconds": 83.5,
+            "start_timestamp": "00:01:23.300",
+            "end_timestamp": "00:01:23.500",
+            "word": "it"
+        },
+        {
+            "word_id": 178,
+            "chunk_id": 2,
+            "start_seconds": 83.5,
+            "end_seconds": 83.64,
+            "start_timestamp": "00:01:23.500",
+            "end_timestamp": "00:01:23.640",
+            "word": "over"
+        },
+        {
+            "word_id": 179,
+            "chunk_id": 2,
+            "start_seconds": 83.64,
+            "end_seconds": 83.88,
+            "start_timestamp": "00:01:23.640",
+            "end_timestamp": "00:01:23.880",
+            "word": "the"
+        },
+        {
+            "word_id": 180,
+            "chunk_id": 2,
+            "start_seconds": 83.88,
+            "end_seconds": 84.14,
+            "start_timestamp": "00:01:23.880",
+            "end_timestamp": "00:01:24.140",
+            "word": "side"
+        },
+        {
+            "word_id": 181,
+            "chunk_id": 2,
+            "start_seconds": 84.14,
+            "end_seconds": 84.36,
+            "start_timestamp": "00:01:24.140",
+            "end_timestamp": "00:01:24.360",
+            "word": "of"
+        },
+        {
+            "word_id": 182,
+            "chunk_id": 2,
+            "start_seconds": 84.36,
+            "end_seconds": 84.64,
+            "start_timestamp": "00:01:24.360",
+            "end_timestamp": "00:01:24.640",
+            "word": "the"
+        },
+        {
+            "word_id": 183,
+            "chunk_id": 2,
+            "start_seconds": 84.64,
+            "end_seconds": 84.76,
+            "start_timestamp": "00:01:24.640",
+            "end_timestamp": "00:01:24.760",
+            "word": "boat"
+        },
+        {
+            "word_id": 184,
+            "chunk_id": 2,
+            "start_seconds": 85.8,
+            "end_seconds": 86.36,
+            "start_timestamp": "00:01:25.800",
+            "end_timestamp": "00:01:26.360",
+            "word": "So"
+        },
+        {
+            "word_id": 185,
+            "chunk_id": 2,
+            "start_seconds": 86.36,
+            "end_seconds": 86.82,
+            "start_timestamp": "00:01:26.360",
+            "end_timestamp": "00:01:26.820",
+            "word": "then"
+        },
+        {
+            "word_id": 186,
+            "chunk_id": 2,
+            "start_seconds": 86.82,
+            "end_seconds": 87.88,
+            "start_timestamp": "00:01:26.820",
+            "end_timestamp": "00:01:27.880",
+            "word": "I"
+        },
+        {
+            "word_id": 187,
+            "chunk_id": 2,
+            "start_seconds": 87.88,
+            "end_seconds": 89.06,
+            "start_timestamp": "00:01:27.880",
+            "end_timestamp": "00:01:29.060",
+            "word": "got"
+        },
+        {
+            "word_id": 188,
+            "chunk_id": 2,
+            "start_seconds": 89.06,
+            "end_seconds": 89.64,
+            "start_timestamp": "00:01:29.060",
+            "end_timestamp": "00:01:29.640",
+            "word": "panicky"
+        },
+        {
+            "word_id": 189,
+            "chunk_id": 2,
+            "start_seconds": 89.86,
+            "end_seconds": 91.02,
+            "start_timestamp": "00:01:29.860",
+            "end_timestamp": "00:01:31.020",
+            "word": "because"
+        },
+        {
+            "word_id": 190,
+            "chunk_id": 2,
+            "start_seconds": 91.02,
+            "end_seconds": 91.3,
+            "start_timestamp": "00:01:31.020",
+            "end_timestamp": "00:01:31.300",
+            "word": "I"
+        },
+        {
+            "word_id": 191,
+            "chunk_id": 2,
+            "start_seconds": 91.3,
+            "end_seconds": 91.54,
+            "start_timestamp": "00:01:31.300",
+            "end_timestamp": "00:01:31.540",
+            "word": "had"
+        },
+        {
+            "word_id": 192,
+            "chunk_id": 2,
+            "start_seconds": 91.54,
+            "end_seconds": 92.12,
+            "start_timestamp": "00:01:31.540",
+            "end_timestamp": "00:01:32.120",
+            "word": "about"
+        },
+        {
+            "word_id": 193,
+            "chunk_id": 2,
+            "start_seconds": 92.12,
+            "end_seconds": 92.5,
+            "start_timestamp": "00:01:32.120",
+            "end_timestamp": "00:01:32.500",
+            "word": "six"
+        },
+        {
+            "word_id": 194,
+            "chunk_id": 2,
+            "start_seconds": 92.5,
+            "end_seconds": 93.16,
+            "start_timestamp": "00:01:32.500",
+            "end_timestamp": "00:01:33.160",
+            "word": "little"
+        },
+        {
+            "word_id": 195,
+            "chunk_id": 2,
+            "start_seconds": 93.16,
+            "end_seconds": 93.42,
+            "start_timestamp": "00:01:33.160",
+            "end_timestamp": "00:01:33.420",
+            "word": "bottles"
+        },
+        {
+            "word_id": 196,
+            "chunk_id": 2,
+            "start_seconds": 93.74,
+            "end_seconds": 94.44,
+            "start_timestamp": "00:01:33.740",
+            "end_timestamp": "00:01:34.440",
+            "word": "and"
+        },
+        {
+            "word_id": 197,
+            "chunk_id": 2,
+            "start_seconds": 94.44,
+            "end_seconds": 94.72,
+            "start_timestamp": "00:01:34.440",
+            "end_timestamp": "00:01:34.720",
+            "word": "I"
+        },
+        {
+            "word_id": 198,
+            "chunk_id": 2,
+            "start_seconds": 94.72,
+            "end_seconds": 95.1,
+            "start_timestamp": "00:01:34.720",
+            "end_timestamp": "00:01:35.100",
+            "word": "thought"
+        },
+        {
+            "word_id": 199,
+            "chunk_id": 2,
+            "start_seconds": 95.2,
+            "end_seconds": 95.42,
+            "start_timestamp": "00:01:35.200",
+            "end_timestamp": "00:01:35.420",
+            "word": "I'll"
+        },
+        {
+            "word_id": 200,
+            "chunk_id": 2,
+            "start_seconds": 95.42,
+            "end_seconds": 95.68,
+            "start_timestamp": "00:01:35.420",
+            "end_timestamp": "00:01:35.680",
+            "word": "have"
+        },
+        {
+            "word_id": 201,
+            "chunk_id": 2,
+            "start_seconds": 95.68,
+            "end_seconds": 95.92,
+            "start_timestamp": "00:01:35.680",
+            "end_timestamp": "00:01:35.920",
+            "word": "to"
+        },
+        {
+            "word_id": 202,
+            "chunk_id": 2,
+            "start_seconds": 95.92,
+            "end_seconds": 96.08,
+            "start_timestamp": "00:01:35.920",
+            "end_timestamp": "00:01:36.080",
+            "word": "stay"
+        },
+        {
+            "word_id": 203,
+            "chunk_id": 2,
+            "start_seconds": 96.08,
+            "end_seconds": 96.4,
+            "start_timestamp": "00:01:36.080",
+            "end_timestamp": "00:01:36.400",
+            "word": "on"
+        },
+        {
+            "word_id": 204,
+            "chunk_id": 2,
+            "start_seconds": 96.4,
+            "end_seconds": 96.68,
+            "start_timestamp": "00:01:36.400",
+            "end_timestamp": "00:01:36.680",
+            "word": "boat"
+        },
+        {
+            "word_id": 205,
+            "chunk_id": 2,
+            "start_seconds": 96.68,
+            "end_seconds": 97.26,
+            "start_timestamp": "00:01:36.680",
+            "end_timestamp": "00:01:37.260",
+            "word": "and"
+        },
+        {
+            "word_id": 206,
+            "chunk_id": 2,
+            "start_seconds": 97.26,
+            "end_seconds": 97.28,
+            "start_timestamp": "00:01:37.260",
+            "end_timestamp": "00:01:37.280",
+            "word": "wash"
+        },
+        {
+            "word_id": 207,
+            "chunk_id": 2,
+            "start_seconds": 97.28,
+            "end_seconds": 97.96,
+            "start_timestamp": "00:01:37.280",
+            "end_timestamp": "00:01:37.960",
+            "word": "the"
+        },
+        {
+            "word_id": 208,
+            "chunk_id": 2,
+            "start_seconds": 97.96,
+            "end_seconds": 97.96,
+            "start_timestamp": "00:01:37.960",
+            "end_timestamp": "00:01:37.960",
+            "word": "dishes"
+        },
+        {
+            "word_id": 209,
+            "chunk_id": 2,
+            "start_seconds": 98.1,
+            "end_seconds": 98.5,
+            "start_timestamp": "00:01:38.100",
+            "end_timestamp": "00:01:38.500",
+            "word": "I"
+        },
+        {
+            "word_id": 210,
+            "chunk_id": 2,
+            "start_seconds": 98.5,
+            "end_seconds": 98.62,
+            "start_timestamp": "00:01:38.500",
+            "end_timestamp": "00:01:38.620",
+            "word": "spent"
+        },
+        {
+            "word_id": 211,
+            "chunk_id": 2,
+            "start_seconds": 98.62,
+            "end_seconds": 98.84,
+            "start_timestamp": "00:01:38.620",
+            "end_timestamp": "00:01:38.840",
+            "word": "all"
+        },
+        {
+            "word_id": 212,
+            "chunk_id": 2,
+            "start_seconds": 98.84,
+            "end_seconds": 99.06,
+            "start_timestamp": "00:01:38.840",
+            "end_timestamp": "00:01:39.060",
+            "word": "my"
+        },
+        {
+            "word_id": 213,
+            "chunk_id": 2,
+            "start_seconds": 99.06,
+            "end_seconds": 99.28,
+            "start_timestamp": "00:01:39.060",
+            "end_timestamp": "00:01:39.280",
+            "word": "money"
+        },
+        {
+            "word_id": 214,
+            "chunk_id": 2,
+            "start_seconds": 99.28,
+            "end_seconds": 99.72,
+            "start_timestamp": "00:01:39.280",
+            "end_timestamp": "00:01:39.720",
+            "word": "down"
+        },
+        {
+            "word_id": 215,
+            "chunk_id": 2,
+            "start_seconds": 99.72,
+            "end_seconds": 100.4,
+            "start_timestamp": "00:01:39.720",
+            "end_timestamp": "00:01:40.400",
+            "word": "there"
+        },
+        {
+            "word_id": 216,
+            "chunk_id": 2,
+            "start_seconds": 100.46,
+            "end_seconds": 100.88,
+            "start_timestamp": "00:01:40.460",
+            "end_timestamp": "00:01:40.880",
+            "word": "and"
+        },
+        {
+            "word_id": 217,
+            "chunk_id": 2,
+            "start_seconds": 100.88,
+            "end_seconds": 100.88,
+            "start_timestamp": "00:01:40.880",
+            "end_timestamp": "00:01:40.880",
+            "word": "I"
+        },
+        {
+            "word_id": 218,
+            "chunk_id": 2,
+            "start_seconds": 100.88,
+            "end_seconds": 100.96,
+            "start_timestamp": "00:01:40.880",
+            "end_timestamp": "00:01:40.960",
+            "word": "was"
+        },
+        {
+            "word_id": 219,
+            "chunk_id": 2,
+            "start_seconds": 100.96,
+            "end_seconds": 101.28,
+            "start_timestamp": "00:01:40.960",
+            "end_timestamp": "00:01:41.280",
+            "word": "coming"
+        },
+        {
+            "word_id": 220,
+            "chunk_id": 2,
+            "start_seconds": 101.28,
+            "end_seconds": 101.64,
+            "start_timestamp": "00:01:41.280",
+            "end_timestamp": "00:01:41.640",
+            "word": "home"
+        },
+        {
+            "word_id": 221,
+            "chunk_id": 2,
+            "start_seconds": 101.64,
+            "end_seconds": 102.04,
+            "start_timestamp": "00:01:41.640",
+            "end_timestamp": "00:01:42.040",
+            "word": "broke"
+        },
+        {
+            "word_id": 222,
+            "chunk_id": 2,
+            "start_seconds": 103.68,
+            "end_seconds": 104.24,
+            "start_timestamp": "00:01:43.680",
+            "end_timestamp": "00:01:44.240",
+            "word": "So"
+        },
+        {
+            "word_id": 223,
+            "chunk_id": 2,
+            "start_seconds": 104.24,
+            "end_seconds": 104.8,
+            "start_timestamp": "00:01:44.240",
+            "end_timestamp": "00:01:44.800",
+            "word": "the"
+        },
+        {
+            "word_id": 224,
+            "chunk_id": 2,
+            "start_seconds": 104.8,
+            "end_seconds": 105.2,
+            "start_timestamp": "00:01:44.800",
+            "end_timestamp": "00:01:45.200",
+            "word": "doctors"
+        },
+        {
+            "word_id": 225,
+            "chunk_id": 2,
+            "start_seconds": 105.2,
+            "end_seconds": 105.4,
+            "start_timestamp": "00:01:45.200",
+            "end_timestamp": "00:01:45.400",
+            "word": "are"
+        },
+        {
+            "word_id": 226,
+            "chunk_id": 2,
+            "start_seconds": 105.4,
+            "end_seconds": 105.68,
+            "start_timestamp": "00:01:45.400",
+            "end_timestamp": "00:01:45.680",
+            "word": "not"
+        },
+        {
+            "word_id": 227,
+            "chunk_id": 2,
+            "start_seconds": 105.68,
+            "end_seconds": 105.86,
+            "start_timestamp": "00:01:45.680",
+            "end_timestamp": "00:01:45.860",
+            "word": "allowed"
+        },
+        {
+            "word_id": 228,
+            "chunk_id": 2,
+            "start_seconds": 105.86,
+            "end_seconds": 106.34,
+            "start_timestamp": "00:01:45.860",
+            "end_timestamp": "00:01:46.340",
+            "word": "to"
+        },
+        {
+            "word_id": 229,
+            "chunk_id": 2,
+            "start_seconds": 106.34,
+            "end_seconds": 106.36,
+            "start_timestamp": "00:01:46.340",
+            "end_timestamp": "00:01:46.360",
+            "word": "touch"
+        },
+        {
+            "word_id": 230,
+            "chunk_id": 2,
+            "start_seconds": 106.36,
+            "end_seconds": 106.66,
+            "start_timestamp": "00:01:46.360",
+            "end_timestamp": "00:01:46.660",
+            "word": "the"
+        },
+        {
+            "word_id": 231,
+            "chunk_id": 2,
+            "start_seconds": 106.66,
+            "end_seconds": 106.9,
+            "start_timestamp": "00:01:46.660",
+            "end_timestamp": "00:01:46.900",
+            "word": "women"
+        },
+        {
+            "word_id": 232,
+            "chunk_id": 2,
+            "start_seconds": 106.94,
+            "end_seconds": 107.22,
+            "start_timestamp": "00:01:46.940",
+            "end_timestamp": "00:01:47.220",
+            "word": "they"
+        },
+        {
+            "word_id": 233,
+            "chunk_id": 2,
+            "start_seconds": 107.22,
+            "end_seconds": 107.42,
+            "start_timestamp": "00:01:47.220",
+            "end_timestamp": "00:01:47.420",
+            "word": "send"
+        },
+        {
+            "word_id": 234,
+            "chunk_id": 2,
+            "start_seconds": 107.42,
+            "end_seconds": 107.6,
+            "start_timestamp": "00:01:47.420",
+            "end_timestamp": "00:01:47.600",
+            "word": "you"
+        },
+        {
+            "word_id": 235,
+            "chunk_id": 2,
+            "start_seconds": 107.6,
+            "end_seconds": 107.84,
+            "start_timestamp": "00:01:47.600",
+            "end_timestamp": "00:01:47.840",
+            "word": "down"
+        },
+        {
+            "word_id": 236,
+            "chunk_id": 2,
+            "start_seconds": 107.84,
+            "end_seconds": 108.02,
+            "start_timestamp": "00:01:47.840",
+            "end_timestamp": "00:01:48.020",
+            "word": "to"
+        },
+        {
+            "word_id": 237,
+            "chunk_id": 2,
+            "start_seconds": 108.02,
+            "end_seconds": 108.46,
+            "start_timestamp": "00:01:48.020",
+            "end_timestamp": "00:01:48.460",
+            "word": "the"
+        },
+        {
+            "word_id": 238,
+            "chunk_id": 2,
+            "start_seconds": 108.46,
+            "end_seconds": 108.64,
+            "start_timestamp": "00:01:48.460",
+            "end_timestamp": "00:01:48.640",
+            "word": "matron"
+        },
+        {
+            "word_id": 239,
+            "chunk_id": 2,
+            "start_seconds": 110.04,
+            "end_seconds": 110.52,
+            "start_timestamp": "00:01:50.040",
+            "end_timestamp": "00:01:50.520",
+            "word": "So"
+        },
+        {
+            "word_id": 240,
+            "chunk_id": 2,
+            "start_seconds": 110.52,
+            "end_seconds": 111.0,
+            "start_timestamp": "00:01:50.520",
+            "end_timestamp": "00:01:51.000",
+            "word": "when"
+        },
+        {
+            "word_id": 241,
+            "chunk_id": 2,
+            "start_seconds": 111.0,
+            "end_seconds": 111.16,
+            "start_timestamp": "00:01:51.000",
+            "end_timestamp": "00:01:51.160",
+            "word": "he"
+        },
+        {
+            "word_id": 242,
+            "chunk_id": 2,
+            "start_seconds": 111.16,
+            "end_seconds": 111.44,
+            "start_timestamp": "00:01:51.160",
+            "end_timestamp": "00:01:51.440",
+            "word": "went"
+        },
+        {
+            "word_id": 243,
+            "chunk_id": 2,
+            "start_seconds": 111.44,
+            "end_seconds": 112.08,
+            "start_timestamp": "00:01:51.440",
+            "end_timestamp": "00:01:52.080",
+            "word": "to"
+        },
+        {
+            "word_id": 244,
+            "chunk_id": 2,
+            "start_seconds": 112.08,
+            "end_seconds": 112.08,
+            "start_timestamp": "00:01:52.080",
+            "end_timestamp": "00:01:52.080",
+            "word": "examine"
+        },
+        {
+            "word_id": 245,
+            "chunk_id": 2,
+            "start_seconds": 112.08,
+            "end_seconds": 112.68,
+            "start_timestamp": "00:01:52.080",
+            "end_timestamp": "00:01:52.680",
+            "word": "me"
+        },
+        {
+            "word_id": 246,
+            "chunk_id": 2,
+            "start_seconds": 113.98,
+            "end_seconds": 114.22,
+            "start_timestamp": "00:01:53.980",
+            "end_timestamp": "00:01:54.220",
+            "word": "he"
+        },
+        {
+            "word_id": 247,
+            "chunk_id": 2,
+            "start_seconds": 114.22,
+            "end_seconds": 114.7,
+            "start_timestamp": "00:01:54.220",
+            "end_timestamp": "00:01:54.700",
+            "word": "said"
+        },
+        {
+            "word_id": 248,
+            "chunk_id": 2,
+            "start_seconds": 114.8,
+            "end_seconds": 116.6,
+            "start_timestamp": "00:01:54.800",
+            "end_timestamp": "00:01:56.600",
+            "word": "you're"
+        },
+        {
+            "word_id": 249,
+            "chunk_id": 2,
+            "start_seconds": 116.6,
+            "end_seconds": 116.72,
+            "start_timestamp": "00:01:56.600",
+            "end_timestamp": "00:01:56.720",
+            "word": "a"
+        },
+        {
+            "word_id": 250,
+            "chunk_id": 2,
+            "start_seconds": 116.72,
+            "end_seconds": 117.16,
+            "start_timestamp": "00:01:56.720",
+            "end_timestamp": "00:01:57.160",
+            "word": "very"
+        },
+        {
+            "word_id": 251,
+            "chunk_id": 2,
+            "start_seconds": 117.16,
+            "end_seconds": 117.26,
+            "start_timestamp": "00:01:57.160",
+            "end_timestamp": "00:01:57.260",
+            "word": "sick"
+        },
+        {
+            "word_id": 252,
+            "chunk_id": 2,
+            "start_seconds": 117.26,
+            "end_seconds": 117.48,
+            "start_timestamp": "00:01:57.260",
+            "end_timestamp": "00:01:57.480",
+            "word": "woman"
+        },
+        {
+            "word_id": 253,
+            "chunk_id": 2,
+            "start_seconds": 117.56,
+            "end_seconds": 117.78,
+            "start_timestamp": "00:01:57.560",
+            "end_timestamp": "00:01:57.780",
+            "word": "you'd"
+        },
+        {
+            "word_id": 254,
+            "chunk_id": 2,
+            "start_seconds": 117.78,
+            "end_seconds": 117.86,
+            "start_timestamp": "00:01:57.780",
+            "end_timestamp": "00:01:57.860",
+            "word": "better"
+        },
+        {
+            "word_id": 255,
+            "chunk_id": 2,
+            "start_seconds": 117.86,
+            "end_seconds": 118.04,
+            "start_timestamp": "00:01:57.860",
+            "end_timestamp": "00:01:58.040",
+            "word": "go"
+        },
+        {
+            "word_id": 256,
+            "chunk_id": 2,
+            "start_seconds": 118.04,
+            "end_seconds": 118.28,
+            "start_timestamp": "00:01:58.040",
+            "end_timestamp": "00:01:58.280",
+            "word": "down"
+        },
+        {
+            "word_id": 257,
+            "chunk_id": 2,
+            "start_seconds": 118.28,
+            "end_seconds": 118.4,
+            "start_timestamp": "00:01:58.280",
+            "end_timestamp": "00:01:58.400",
+            "word": "to"
+        },
+        {
+            "word_id": 258,
+            "chunk_id": 2,
+            "start_seconds": 118.4,
+            "end_seconds": 118.6,
+            "start_timestamp": "00:01:58.400",
+            "end_timestamp": "00:01:58.600",
+            "word": "the"
+        },
+        {
+            "word_id": 259,
+            "chunk_id": 2,
+            "start_seconds": 118.6,
+            "end_seconds": 118.94,
+            "start_timestamp": "00:01:58.600",
+            "end_timestamp": "00:01:58.940",
+            "word": "matron"
+        },
+        {
+            "word_id": 260,
+            "chunk_id": 3,
+            "start_seconds": 120.0,
+            "end_seconds": 120.46,
+            "start_timestamp": "00:02:00.000",
+            "end_timestamp": "00:02:00.460",
+            "word": "nervous"
+        },
+        {
+            "word_id": 261,
+            "chunk_id": 3,
+            "start_seconds": 120.46,
+            "end_seconds": 121.12,
+            "start_timestamp": "00:02:00.460",
+            "end_timestamp": "00:02:01.120",
+            "word": "and"
+        },
+        {
+            "word_id": 262,
+            "chunk_id": 3,
+            "start_seconds": 121.12,
+            "end_seconds": 121.12,
+            "start_timestamp": "00:02:01.120",
+            "end_timestamp": "00:02:01.120",
+            "word": "upset"
+        },
+        {
+            "word_id": 263,
+            "chunk_id": 3,
+            "start_seconds": 121.12,
+            "end_seconds": 121.4,
+            "start_timestamp": "00:02:01.120",
+            "end_timestamp": "00:02:01.400",
+            "word": "that"
+        },
+        {
+            "word_id": 264,
+            "chunk_id": 3,
+            "start_seconds": 121.4,
+            "end_seconds": 122.02,
+            "start_timestamp": "00:02:01.400",
+            "end_timestamp": "00:02:02.020",
+            "word": "my"
+        },
+        {
+            "word_id": 265,
+            "chunk_id": 3,
+            "start_seconds": 122.02,
+            "end_seconds": 122.02,
+            "start_timestamp": "00:02:02.020",
+            "end_timestamp": "00:02:02.020",
+            "word": "pulse"
+        },
+        {
+            "word_id": 266,
+            "chunk_id": 3,
+            "start_seconds": 122.02,
+            "end_seconds": 122.3,
+            "start_timestamp": "00:02:02.020",
+            "end_timestamp": "00:02:02.300",
+            "word": "was"
+        },
+        {
+            "word_id": 267,
+            "chunk_id": 3,
+            "start_seconds": 122.3,
+            "end_seconds": 122.64,
+            "start_timestamp": "00:02:02.300",
+            "end_timestamp": "00:02:02.640",
+            "word": "going"
+        },
+        {
+            "word_id": 268,
+            "chunk_id": 3,
+            "start_seconds": 122.64,
+            "end_seconds": 123.1,
+            "start_timestamp": "00:02:02.640",
+            "end_timestamp": "00:02:03.100",
+            "word": "so"
+        },
+        {
+            "word_id": 269,
+            "chunk_id": 3,
+            "start_seconds": 123.1,
+            "end_seconds": 123.66,
+            "start_timestamp": "00:02:03.100",
+            "end_timestamp": "00:02:03.660",
+            "word": "fast"
+        },
+        {
+            "word_id": 270,
+            "chunk_id": 3,
+            "start_seconds": 123.66,
+            "end_seconds": 125.38,
+            "start_timestamp": "00:02:03.660",
+            "end_timestamp": "00:02:05.380",
+            "word": "and"
+        },
+        {
+            "word_id": 271,
+            "chunk_id": 3,
+            "start_seconds": 125.38,
+            "end_seconds": 126.3,
+            "start_timestamp": "00:02:05.380",
+            "end_timestamp": "00:02:06.300",
+            "word": "I"
+        },
+        {
+            "word_id": 272,
+            "chunk_id": 3,
+            "start_seconds": 126.3,
+            "end_seconds": 126.5,
+            "start_timestamp": "00:02:06.300",
+            "end_timestamp": "00:02:06.500",
+            "word": "couldn't"
+        },
+        {
+            "word_id": 273,
+            "chunk_id": 3,
+            "start_seconds": 126.5,
+            "end_seconds": 127.18,
+            "start_timestamp": "00:02:06.500",
+            "end_timestamp": "00:02:07.180",
+            "word": "talk"
+        },
+        {
+            "word_id": 274,
+            "chunk_id": 3,
+            "start_seconds": 127.18,
+            "end_seconds": 129.58,
+            "start_timestamp": "00:02:07.180",
+            "end_timestamp": "00:02:09.580",
+            "word": "and"
+        },
+        {
+            "word_id": 275,
+            "chunk_id": 3,
+            "start_seconds": 129.58,
+            "end_seconds": 129.8,
+            "start_timestamp": "00:02:09.580",
+            "end_timestamp": "00:02:09.800",
+            "word": "I"
+        },
+        {
+            "word_id": 276,
+            "chunk_id": 3,
+            "start_seconds": 129.8,
+            "end_seconds": 130.04,
+            "start_timestamp": "00:02:09.800",
+            "end_timestamp": "00:02:10.040",
+            "word": "was"
+        },
+        {
+            "word_id": 277,
+            "chunk_id": 3,
+            "start_seconds": 130.04,
+            "end_seconds": 130.4,
+            "start_timestamp": "00:02:10.040",
+            "end_timestamp": "00:02:10.400",
+            "word": "holding"
+        },
+        {
+            "word_id": 278,
+            "chunk_id": 3,
+            "start_seconds": 130.4,
+            "end_seconds": 130.78,
+            "start_timestamp": "00:02:10.400",
+            "end_timestamp": "00:02:10.780",
+            "word": "my"
+        },
+        {
+            "word_id": 279,
+            "chunk_id": 3,
+            "start_seconds": 130.78,
+            "end_seconds": 131.06,
+            "start_timestamp": "00:02:10.780",
+            "end_timestamp": "00:02:11.060",
+            "word": "coat"
+        },
+        {
+            "word_id": 280,
+            "chunk_id": 3,
+            "start_seconds": 131.06,
+            "end_seconds": 131.56,
+            "start_timestamp": "00:02:11.060",
+            "end_timestamp": "00:02:11.560",
+            "word": "around"
+        },
+        {
+            "word_id": 281,
+            "chunk_id": 3,
+            "start_seconds": 131.56,
+            "end_seconds": 132.38,
+            "start_timestamp": "00:02:11.560",
+            "end_timestamp": "00:02:12.380",
+            "word": "my"
+        },
+        {
+            "word_id": 282,
+            "chunk_id": 3,
+            "start_seconds": 132.38,
+            "end_seconds": 132.38,
+            "start_timestamp": "00:02:12.380",
+            "end_timestamp": "00:02:12.380",
+            "word": "stomach"
+        },
+        {
+            "word_id": 283,
+            "chunk_id": 3,
+            "start_seconds": 132.38,
+            "end_seconds": 132.84,
+            "start_timestamp": "00:02:12.380",
+            "end_timestamp": "00:02:12.840",
+            "word": "see"
+        },
+        {
+            "word_id": 284,
+            "chunk_id": 3,
+            "start_seconds": 132.84,
+            "end_seconds": 133.18,
+            "start_timestamp": "00:02:12.840",
+            "end_timestamp": "00:02:13.180",
+            "word": "so"
+        },
+        {
+            "word_id": 285,
+            "chunk_id": 3,
+            "start_seconds": 133.18,
+            "end_seconds": 133.6,
+            "start_timestamp": "00:02:13.180",
+            "end_timestamp": "00:02:13.600",
+            "word": "they"
+        },
+        {
+            "word_id": 286,
+            "chunk_id": 3,
+            "start_seconds": 133.6,
+            "end_seconds": 133.86,
+            "start_timestamp": "00:02:13.600",
+            "end_timestamp": "00:02:13.860",
+            "word": "wouldn't"
+        },
+        {
+            "word_id": 287,
+            "chunk_id": 3,
+            "start_seconds": 133.86,
+            "end_seconds": 134.36,
+            "start_timestamp": "00:02:13.860",
+            "end_timestamp": "00:02:14.360",
+            "word": "and"
+        },
+        {
+            "word_id": 288,
+            "chunk_id": 3,
+            "start_seconds": 134.36,
+            "end_seconds": 134.58,
+            "start_timestamp": "00:02:14.360",
+            "end_timestamp": "00:02:14.580",
+            "word": "I"
+        },
+        {
+            "word_id": 289,
+            "chunk_id": 3,
+            "start_seconds": 134.58,
+            "end_seconds": 134.74,
+            "start_timestamp": "00:02:14.580",
+            "end_timestamp": "00:02:14.740",
+            "word": "guess"
+        },
+        {
+            "word_id": 290,
+            "chunk_id": 3,
+            "start_seconds": 134.74,
+            "end_seconds": 134.96,
+            "start_timestamp": "00:02:14.740",
+            "end_timestamp": "00:02:14.960",
+            "word": "he"
+        },
+        {
+            "word_id": 291,
+            "chunk_id": 3,
+            "start_seconds": 134.96,
+            "end_seconds": 135.14,
+            "start_timestamp": "00:02:14.960",
+            "end_timestamp": "00:02:15.140",
+            "word": "thought"
+        },
+        {
+            "word_id": 292,
+            "chunk_id": 3,
+            "start_seconds": 135.14,
+            "end_seconds": 135.3,
+            "start_timestamp": "00:02:15.140",
+            "end_timestamp": "00:02:15.300",
+            "word": "I"
+        },
+        {
+            "word_id": 293,
+            "chunk_id": 3,
+            "start_seconds": 135.3,
+            "end_seconds": 135.54,
+            "start_timestamp": "00:02:15.300",
+            "end_timestamp": "00:02:15.540",
+            "word": "was"
+        },
+        {
+            "word_id": 294,
+            "chunk_id": 3,
+            "start_seconds": 135.54,
+            "end_seconds": 135.96,
+            "start_timestamp": "00:02:15.540",
+            "end_timestamp": "00:02:15.960",
+            "word": "pregnant"
+        },
+        {
+            "word_id": 295,
+            "chunk_id": 3,
+            "start_seconds": 135.96,
+            "end_seconds": 136.86,
+            "start_timestamp": "00:02:15.960",
+            "end_timestamp": "00:02:16.860",
+            "word": "see"
+        },
+        {
+            "word_id": 296,
+            "chunk_id": 3,
+            "start_seconds": 136.86,
+            "end_seconds": 137.58,
+            "start_timestamp": "00:02:16.860",
+            "end_timestamp": "00:02:17.580",
+            "word": "because"
+        },
+        {
+            "word_id": 297,
+            "chunk_id": 3,
+            "start_seconds": 137.58,
+            "end_seconds": 138.04,
+            "start_timestamp": "00:02:17.580",
+            "end_timestamp": "00:02:18.040",
+            "word": "the"
+        },
+        {
+            "word_id": 298,
+            "chunk_id": 3,
+            "start_seconds": 138.04,
+            "end_seconds": 138.26,
+            "start_timestamp": "00:02:18.040",
+            "end_timestamp": "00:02:18.260",
+            "word": "bottles"
+        },
+        {
+            "word_id": 299,
+            "chunk_id": 3,
+            "start_seconds": 138.26,
+            "end_seconds": 139.08,
+            "start_timestamp": "00:02:18.260",
+            "end_timestamp": "00:02:19.080",
+            "word": "all"
+        },
+        {
+            "word_id": 300,
+            "chunk_id": 3,
+            "start_seconds": 139.08,
+            "end_seconds": 139.34,
+            "start_timestamp": "00:02:19.080",
+            "end_timestamp": "00:02:19.340",
+            "word": "start"
+        },
+        {
+            "word_id": 301,
+            "chunk_id": 3,
+            "start_seconds": 139.34,
+            "end_seconds": 139.6,
+            "start_timestamp": "00:02:19.340",
+            "end_timestamp": "00:02:19.600",
+            "word": "to"
+        },
+        {
+            "word_id": 302,
+            "chunk_id": 3,
+            "start_seconds": 139.6,
+            "end_seconds": 139.76,
+            "start_timestamp": "00:02:19.600",
+            "end_timestamp": "00:02:19.760",
+            "word": "move"
+        },
+        {
+            "word_id": 303,
+            "chunk_id": 3,
+            "start_seconds": 139.76,
+            "end_seconds": 139.96,
+            "start_timestamp": "00:02:19.760",
+            "end_timestamp": "00:02:19.960",
+            "word": "to"
+        },
+        {
+            "word_id": 304,
+            "chunk_id": 3,
+            "start_seconds": 139.96,
+            "end_seconds": 140.24,
+            "start_timestamp": "00:02:19.960",
+            "end_timestamp": "00:02:20.240",
+            "word": "the"
+        },
+        {
+            "word_id": 305,
+            "chunk_id": 3,
+            "start_seconds": 140.24,
+            "end_seconds": 140.88,
+            "start_timestamp": "00:02:20.240",
+            "end_timestamp": "00:02:20.880",
+            "word": "front"
+        },
+        {
+            "word_id": 306,
+            "chunk_id": 3,
+            "start_seconds": 143.04,
+            "end_seconds": 143.6,
+            "start_timestamp": "00:02:23.040",
+            "end_timestamp": "00:02:23.600",
+            "word": "so"
+        },
+        {
+            "word_id": 307,
+            "chunk_id": 3,
+            "start_seconds": 143.6,
+            "end_seconds": 143.82,
+            "start_timestamp": "00:02:23.600",
+            "end_timestamp": "00:02:23.820",
+            "word": "he"
+        },
+        {
+            "word_id": 308,
+            "chunk_id": 3,
+            "start_seconds": 143.82,
+            "end_seconds": 144.0,
+            "start_timestamp": "00:02:23.820",
+            "end_timestamp": "00:02:24.000",
+            "word": "says"
+        },
+        {
+            "word_id": 309,
+            "chunk_id": 3,
+            "start_seconds": 144.0,
+            "end_seconds": 144.3,
+            "start_timestamp": "00:02:24.000",
+            "end_timestamp": "00:02:24.300",
+            "word": "oh"
+        },
+        {
+            "word_id": 310,
+            "chunk_id": 3,
+            "start_seconds": 144.3,
+            "end_seconds": 144.98,
+            "start_timestamp": "00:02:24.300",
+            "end_timestamp": "00:02:24.980",
+            "word": "like"
+        },
+        {
+            "word_id": 311,
+            "chunk_id": 3,
+            "start_seconds": 144.98,
+            "end_seconds": 145.2,
+            "start_timestamp": "00:02:24.980",
+            "end_timestamp": "00:02:25.200",
+            "word": "a"
+        },
+        {
+            "word_id": 312,
+            "chunk_id": 3,
+            "start_seconds": 145.2,
+            "end_seconds": 145.4,
+            "start_timestamp": "00:02:25.200",
+            "end_timestamp": "00:02:25.400",
+            "word": "sick"
+        },
+        {
+            "word_id": 313,
+            "chunk_id": 3,
+            "start_seconds": 145.4,
+            "end_seconds": 145.58,
+            "start_timestamp": "00:02:25.400",
+            "end_timestamp": "00:02:25.580",
+            "word": "woman"
+        },
+        {
+            "word_id": 314,
+            "chunk_id": 3,
+            "start_seconds": 145.58,
+            "end_seconds": 145.82,
+            "start_timestamp": "00:02:25.580",
+            "end_timestamp": "00:02:25.820",
+            "word": "you"
+        },
+        {
+            "word_id": 315,
+            "chunk_id": 3,
+            "start_seconds": 145.82,
+            "end_seconds": 145.88,
+            "start_timestamp": "00:02:25.820",
+            "end_timestamp": "00:02:25.880",
+            "word": "better"
+        },
+        {
+            "word_id": 316,
+            "chunk_id": 3,
+            "start_seconds": 145.88,
+            "end_seconds": 146.08,
+            "start_timestamp": "00:02:25.880",
+            "end_timestamp": "00:02:26.080",
+            "word": "go"
+        },
+        {
+            "word_id": 317,
+            "chunk_id": 3,
+            "start_seconds": 146.08,
+            "end_seconds": 146.3,
+            "start_timestamp": "00:02:26.080",
+            "end_timestamp": "00:02:26.300",
+            "word": "down"
+        },
+        {
+            "word_id": 318,
+            "chunk_id": 3,
+            "start_seconds": 146.3,
+            "end_seconds": 146.42,
+            "start_timestamp": "00:02:26.300",
+            "end_timestamp": "00:02:26.420",
+            "word": "to"
+        },
+        {
+            "word_id": 319,
+            "chunk_id": 3,
+            "start_seconds": 146.42,
+            "end_seconds": 146.8,
+            "start_timestamp": "00:02:26.420",
+            "end_timestamp": "00:02:26.800",
+            "word": "the"
+        },
+        {
+            "word_id": 320,
+            "chunk_id": 3,
+            "start_seconds": 146.8,
+            "end_seconds": 146.88,
+            "start_timestamp": "00:02:26.800",
+            "end_timestamp": "00:02:26.880",
+            "word": "matron"
+        },
+        {
+            "word_id": 321,
+            "chunk_id": 3,
+            "start_seconds": 146.88,
+            "end_seconds": 147.48,
+            "start_timestamp": "00:02:26.880",
+            "end_timestamp": "00:02:27.480",
+            "word": "and"
+        },
+        {
+            "word_id": 322,
+            "chunk_id": 3,
+            "start_seconds": 147.48,
+            "end_seconds": 147.7,
+            "start_timestamp": "00:02:27.480",
+            "end_timestamp": "00:02:27.700",
+            "word": "all"
+        },
+        {
+            "word_id": 323,
+            "chunk_id": 3,
+            "start_seconds": 147.7,
+            "end_seconds": 147.86,
+            "start_timestamp": "00:02:27.700",
+            "end_timestamp": "00:02:27.860",
+            "word": "I"
+        },
+        {
+            "word_id": 324,
+            "chunk_id": 3,
+            "start_seconds": 147.86,
+            "end_seconds": 147.98,
+            "start_timestamp": "00:02:27.860",
+            "end_timestamp": "00:02:27.980",
+            "word": "kept"
+        },
+        {
+            "word_id": 325,
+            "chunk_id": 3,
+            "start_seconds": 147.98,
+            "end_seconds": 148.3,
+            "start_timestamp": "00:02:27.980",
+            "end_timestamp": "00:02:28.300",
+            "word": "thinking"
+        },
+        {
+            "word_id": 326,
+            "chunk_id": 3,
+            "start_seconds": 148.3,
+            "end_seconds": 148.72,
+            "start_timestamp": "00:02:28.300",
+            "end_timestamp": "00:02:28.720",
+            "word": "about"
+        },
+        {
+            "word_id": 327,
+            "chunk_id": 3,
+            "start_seconds": 148.72,
+            "end_seconds": 149.24,
+            "start_timestamp": "00:02:28.720",
+            "end_timestamp": "00:02:29.240",
+            "word": "was"
+        },
+        {
+            "word_id": 328,
+            "chunk_id": 3,
+            "start_seconds": 149.24,
+            "end_seconds": 149.84,
+            "start_timestamp": "00:02:29.240",
+            "end_timestamp": "00:02:29.840",
+            "word": "oh"
+        },
+        {
+            "word_id": 329,
+            "chunk_id": 3,
+            "start_seconds": 149.84,
+            "end_seconds": 150.04,
+            "start_timestamp": "00:02:29.840",
+            "end_timestamp": "00:02:30.040",
+            "word": "they"
+        },
+        {
+            "word_id": 330,
+            "chunk_id": 3,
+            "start_seconds": 150.04,
+            "end_seconds": 150.38,
+            "start_timestamp": "00:02:30.040",
+            "end_timestamp": "00:02:30.380",
+            "word": "ever"
+        },
+        {
+            "word_id": 331,
+            "chunk_id": 3,
+            "start_seconds": 150.38,
+            "end_seconds": 150.62,
+            "start_timestamp": "00:02:30.380",
+            "end_timestamp": "00:02:30.620",
+            "word": "find"
+        },
+        {
+            "word_id": 332,
+            "chunk_id": 3,
+            "start_seconds": 150.62,
+            "end_seconds": 151.42,
+            "start_timestamp": "00:02:30.620",
+            "end_timestamp": "00:02:31.420",
+            "word": "those"
+        },
+        {
+            "word_id": 333,
+            "chunk_id": 3,
+            "start_seconds": 151.42,
+            "end_seconds": 151.42,
+            "start_timestamp": "00:02:31.420",
+            "end_timestamp": "00:02:31.420",
+            "word": "bottles"
+        },
+        {
+            "word_id": 334,
+            "chunk_id": 3,
+            "start_seconds": 151.42,
+            "end_seconds": 152.26,
+            "start_timestamp": "00:02:31.420",
+            "end_timestamp": "00:02:32.260",
+            "word": "I'll"
+        },
+        {
+            "word_id": 335,
+            "chunk_id": 3,
+            "start_seconds": 152.26,
+            "end_seconds": 152.4,
+            "start_timestamp": "00:02:32.260",
+            "end_timestamp": "00:02:32.400",
+            "word": "have"
+        },
+        {
+            "word_id": 336,
+            "chunk_id": 3,
+            "start_seconds": 152.4,
+            "end_seconds": 152.72,
+            "start_timestamp": "00:02:32.400",
+            "end_timestamp": "00:02:32.720",
+            "word": "to"
+        },
+        {
+            "word_id": 337,
+            "chunk_id": 3,
+            "start_seconds": 152.72,
+            "end_seconds": 152.74,
+            "start_timestamp": "00:02:32.720",
+            "end_timestamp": "00:02:32.740",
+            "word": "stay"
+        },
+        {
+            "word_id": 338,
+            "chunk_id": 3,
+            "start_seconds": 152.74,
+            "end_seconds": 153.02,
+            "start_timestamp": "00:02:32.740",
+            "end_timestamp": "00:02:33.020",
+            "word": "on"
+        },
+        {
+            "word_id": 339,
+            "chunk_id": 3,
+            "start_seconds": 153.02,
+            "end_seconds": 153.22,
+            "start_timestamp": "00:02:33.020",
+            "end_timestamp": "00:02:33.220",
+            "word": "ship"
+        },
+        {
+            "word_id": 340,
+            "chunk_id": 3,
+            "start_seconds": 153.22,
+            "end_seconds": 153.7,
+            "start_timestamp": "00:02:33.220",
+            "end_timestamp": "00:02:33.700",
+            "word": "a"
+        },
+        {
+            "word_id": 341,
+            "chunk_id": 3,
+            "start_seconds": 153.7,
+            "end_seconds": 153.7,
+            "start_timestamp": "00:02:33.700",
+            "end_timestamp": "00:02:33.700",
+            "word": "month"
+        },
+        {
+            "word_id": 342,
+            "chunk_id": 3,
+            "start_seconds": 153.7,
+            "end_seconds": 153.96,
+            "start_timestamp": "00:02:33.700",
+            "end_timestamp": "00:02:33.960",
+            "word": "to"
+        },
+        {
+            "word_id": 343,
+            "chunk_id": 3,
+            "start_seconds": 153.96,
+            "end_seconds": 154.1,
+            "start_timestamp": "00:02:33.960",
+            "end_timestamp": "00:02:34.100",
+            "word": "pay"
+        },
+        {
+            "word_id": 344,
+            "chunk_id": 3,
+            "start_seconds": 154.1,
+            "end_seconds": 154.42,
+            "start_timestamp": "00:02:34.100",
+            "end_timestamp": "00:02:34.420",
+            "word": "up"
+        },
+        {
+            "word_id": 345,
+            "chunk_id": 3,
+            "start_seconds": 154.42,
+            "end_seconds": 154.86,
+            "start_timestamp": "00:02:34.420",
+            "end_timestamp": "00:02:34.860",
+            "word": "for"
+        },
+        {
+            "word_id": 346,
+            "chunk_id": 3,
+            "start_seconds": 154.86,
+            "end_seconds": 155.24,
+            "start_timestamp": "00:02:34.860",
+            "end_timestamp": "00:02:35.240",
+            "word": "if"
+        },
+        {
+            "word_id": 347,
+            "chunk_id": 3,
+            "start_seconds": 155.24,
+            "end_seconds": 155.48,
+            "start_timestamp": "00:02:35.240",
+            "end_timestamp": "00:02:35.480",
+            "word": "you"
+        },
+        {
+            "word_id": 348,
+            "chunk_id": 3,
+            "start_seconds": 155.48,
+            "end_seconds": 155.64,
+            "start_timestamp": "00:02:35.480",
+            "end_timestamp": "00:02:35.640",
+            "word": "could"
+        },
+        {
+            "word_id": 349,
+            "chunk_id": 3,
+            "start_seconds": 155.64,
+            "end_seconds": 155.9,
+            "start_timestamp": "00:02:35.640",
+            "end_timestamp": "00:02:35.900",
+            "word": "they"
+        },
+        {
+            "word_id": 350,
+            "chunk_id": 3,
+            "start_seconds": 155.9,
+            "end_seconds": 156.18,
+            "start_timestamp": "00:02:35.900",
+            "end_timestamp": "00:02:36.180",
+            "word": "find"
+        },
+        {
+            "word_id": 351,
+            "chunk_id": 3,
+            "start_seconds": 156.18,
+            "end_seconds": 156.34,
+            "start_timestamp": "00:02:36.180",
+            "end_timestamp": "00:02:36.340",
+            "word": "you"
+        },
+        {
+            "word_id": 352,
+            "chunk_id": 3,
+            "start_seconds": 156.34,
+            "end_seconds": 156.64,
+            "start_timestamp": "00:02:36.340",
+            "end_timestamp": "00:02:36.640",
+            "word": "50"
+        },
+        {
+            "word_id": 353,
+            "chunk_id": 3,
+            "start_seconds": 156.64,
+            "end_seconds": 157.5,
+            "start_timestamp": "00:02:36.640",
+            "end_timestamp": "00:02:37.500",
+            "word": "a"
+        },
+        {
+            "word_id": 354,
+            "chunk_id": 3,
+            "start_seconds": 157.5,
+            "end_seconds": 157.5,
+            "start_timestamp": "00:02:37.500",
+            "end_timestamp": "00:02:37.500",
+            "word": "bottle"
+        },
+        {
+            "word_id": 355,
+            "chunk_id": 3,
+            "start_seconds": 157.5,
+            "end_seconds": 158.98,
+            "start_timestamp": "00:02:37.500",
+            "end_timestamp": "00:02:38.980",
+            "word": "I"
+        },
+        {
+            "word_id": 356,
+            "chunk_id": 3,
+            "start_seconds": 158.98,
+            "end_seconds": 159.14,
+            "start_timestamp": "00:02:38.980",
+            "end_timestamp": "00:02:39.140",
+            "word": "think"
+        },
+        {
+            "word_id": 357,
+            "chunk_id": 3,
+            "start_seconds": 159.14,
+            "end_seconds": 159.38,
+            "start_timestamp": "00:02:39.140",
+            "end_timestamp": "00:02:39.380",
+            "word": "I"
+        },
+        {
+            "word_id": 358,
+            "chunk_id": 3,
+            "start_seconds": 159.38,
+            "end_seconds": 159.52,
+            "start_timestamp": "00:02:39.380",
+            "end_timestamp": "00:02:39.520",
+            "word": "had"
+        },
+        {
+            "word_id": 359,
+            "chunk_id": 3,
+            "start_seconds": 159.52,
+            "end_seconds": 159.86,
+            "start_timestamp": "00:02:39.520",
+            "end_timestamp": "00:02:39.860",
+            "word": "eight"
+        },
+        {
+            "word_id": 360,
+            "chunk_id": 3,
+            "start_seconds": 159.86,
+            "end_seconds": 160.66,
+            "start_timestamp": "00:02:39.860",
+            "end_timestamp": "00:02:40.660",
+            "word": "and"
+        },
+        {
+            "word_id": 361,
+            "chunk_id": 3,
+            "start_seconds": 160.66,
+            "end_seconds": 160.8,
+            "start_timestamp": "00:02:40.660",
+            "end_timestamp": "00:02:40.800",
+            "word": "I"
+        },
+        {
+            "word_id": 362,
+            "chunk_id": 3,
+            "start_seconds": 160.8,
+            "end_seconds": 161.04,
+            "start_timestamp": "00:02:40.800",
+            "end_timestamp": "00:02:41.040",
+            "word": "was"
+        },
+        {
+            "word_id": 363,
+            "chunk_id": 3,
+            "start_seconds": 161.04,
+            "end_seconds": 161.34,
+            "start_timestamp": "00:02:41.040",
+            "end_timestamp": "00:02:41.340",
+            "word": "broke"
+        },
+        {
+            "word_id": 364,
+            "chunk_id": 3,
+            "start_seconds": 161.34,
+            "end_seconds": 161.76,
+            "start_timestamp": "00:02:41.340",
+            "end_timestamp": "00:02:41.760",
+            "word": "because"
+        },
+        {
+            "word_id": 365,
+            "chunk_id": 3,
+            "start_seconds": 161.76,
+            "end_seconds": 162.58,
+            "start_timestamp": "00:02:41.760",
+            "end_timestamp": "00:02:42.580",
+            "word": "I"
+        },
+        {
+            "word_id": 366,
+            "chunk_id": 3,
+            "start_seconds": 162.58,
+            "end_seconds": 163.32,
+            "start_timestamp": "00:02:42.580",
+            "end_timestamp": "00:02:43.320",
+            "word": "went"
+        },
+        {
+            "word_id": 367,
+            "chunk_id": 3,
+            "start_seconds": 163.32,
+            "end_seconds": 163.8,
+            "start_timestamp": "00:02:43.320",
+            "end_timestamp": "00:02:43.800",
+            "word": "down"
+        },
+        {
+            "word_id": 368,
+            "chunk_id": 3,
+            "start_seconds": 163.8,
+            "end_seconds": 164.1,
+            "start_timestamp": "00:02:43.800",
+            "end_timestamp": "00:02:44.100",
+            "word": "there"
+        },
+        {
+            "word_id": 369,
+            "chunk_id": 3,
+            "start_seconds": 164.1,
+            "end_seconds": 164.5,
+            "start_timestamp": "00:02:44.100",
+            "end_timestamp": "00:02:44.500",
+            "word": "a"
+        },
+        {
+            "word_id": 370,
+            "chunk_id": 3,
+            "start_seconds": 164.5,
+            "end_seconds": 164.54,
+            "start_timestamp": "00:02:44.500",
+            "end_timestamp": "00:02:44.540",
+            "word": "month"
+        },
+        {
+            "word_id": 371,
+            "chunk_id": 3,
+            "start_seconds": 164.54,
+            "end_seconds": 164.7,
+            "start_timestamp": "00:02:44.540",
+            "end_timestamp": "00:02:44.700",
+            "word": "and"
+        },
+        {
+            "word_id": 372,
+            "chunk_id": 3,
+            "start_seconds": 164.7,
+            "end_seconds": 165.0,
+            "start_timestamp": "00:02:44.700",
+            "end_timestamp": "00:02:45.000",
+            "word": "I"
+        },
+        {
+            "word_id": 373,
+            "chunk_id": 3,
+            "start_seconds": 165.0,
+            "end_seconds": 165.1,
+            "start_timestamp": "00:02:45.000",
+            "end_timestamp": "00:02:45.100",
+            "word": "spent"
+        },
+        {
+            "word_id": 374,
+            "chunk_id": 3,
+            "start_seconds": 165.1,
+            "end_seconds": 165.36,
+            "start_timestamp": "00:02:45.100",
+            "end_timestamp": "00:02:45.360",
+            "word": "my"
+        },
+        {
+            "word_id": 375,
+            "chunk_id": 3,
+            "start_seconds": 165.36,
+            "end_seconds": 165.74,
+            "start_timestamp": "00:02:45.360",
+            "end_timestamp": "00:02:45.740",
+            "word": "money"
+        },
+        {
+            "word_id": 376,
+            "chunk_id": 3,
+            "start_seconds": 165.74,
+            "end_seconds": 167.0,
+            "start_timestamp": "00:02:45.740",
+            "end_timestamp": "00:02:47.000",
+            "word": "so"
+        },
+        {
+            "word_id": 377,
+            "chunk_id": 3,
+            "start_seconds": 167.0,
+            "end_seconds": 170.5,
+            "start_timestamp": "00:02:47.000",
+            "end_timestamp": "00:02:50.500",
+            "word": "what"
+        },
+        {
+            "word_id": 378,
+            "chunk_id": 3,
+            "start_seconds": 170.5,
+            "end_seconds": 170.92,
+            "start_timestamp": "00:02:50.500",
+            "end_timestamp": "00:02:50.920",
+            "word": "happened"
+        },
+        {
+            "word_id": 379,
+            "chunk_id": 3,
+            "start_seconds": 170.92,
+            "end_seconds": 172.54,
+            "start_timestamp": "00:02:50.920",
+            "end_timestamp": "00:02:52.540",
+            "word": "and"
+        },
+        {
+            "word_id": 380,
+            "chunk_id": 3,
+            "start_seconds": 172.54,
+            "end_seconds": 174.18,
+            "start_timestamp": "00:02:52.540",
+            "end_timestamp": "00:02:54.180",
+            "word": "she"
+        },
+        {
+            "word_id": 381,
+            "chunk_id": 3,
+            "start_seconds": 174.18,
+            "end_seconds": 174.62,
+            "start_timestamp": "00:02:54.180",
+            "end_timestamp": "00:02:54.620",
+            "word": "didn't"
+        },
+        {
+            "word_id": 382,
+            "chunk_id": 3,
+            "start_seconds": 174.62,
+            "end_seconds": 175.18,
+            "start_timestamp": "00:02:54.620",
+            "end_timestamp": "00:02:55.180",
+            "word": "examine"
+        },
+        {
+            "word_id": 383,
+            "chunk_id": 3,
+            "start_seconds": 175.18,
+            "end_seconds": 175.7,
+            "start_timestamp": "00:02:55.180",
+            "end_timestamp": "00:02:55.700",
+            "word": "me"
+        },
+        {
+            "word_id": 384,
+            "chunk_id": 3,
+            "start_seconds": 175.7,
+            "end_seconds": 176.74,
+            "start_timestamp": "00:02:55.700",
+            "end_timestamp": "00:02:56.740",
+            "word": "she"
+        },
+        {
+            "word_id": 385,
+            "chunk_id": 3,
+            "start_seconds": 176.74,
+            "end_seconds": 177.3,
+            "start_timestamp": "00:02:56.740",
+            "end_timestamp": "00:02:57.300",
+            "word": "said"
+        },
+        {
+            "word_id": 386,
+            "chunk_id": 3,
+            "start_seconds": 177.3,
+            "end_seconds": 178.08,
+            "start_timestamp": "00:02:57.300",
+            "end_timestamp": "00:02:58.080",
+            "word": "what's"
+        },
+        {
+            "word_id": 387,
+            "chunk_id": 3,
+            "start_seconds": 178.08,
+            "end_seconds": 178.14,
+            "start_timestamp": "00:02:58.080",
+            "end_timestamp": "00:02:58.140",
+            "word": "the"
+        },
+        {
+            "word_id": 388,
+            "chunk_id": 3,
+            "start_seconds": 178.14,
+            "end_seconds": 178.3,
+            "start_timestamp": "00:02:58.140",
+            "end_timestamp": "00:02:58.300",
+            "word": "matter"
+        },
+        {
+            "word_id": 389,
+            "chunk_id": 3,
+            "start_seconds": 178.3,
+            "end_seconds": 178.62,
+            "start_timestamp": "00:02:58.300",
+            "end_timestamp": "00:02:58.620",
+            "word": "I"
+        },
+        {
+            "word_id": 390,
+            "chunk_id": 3,
+            "start_seconds": 178.62,
+            "end_seconds": 178.74,
+            "start_timestamp": "00:02:58.620",
+            "end_timestamp": "00:02:58.740",
+            "word": "said"
+        },
+        {
+            "word_id": 391,
+            "chunk_id": 3,
+            "start_seconds": 178.74,
+            "end_seconds": 178.9,
+            "start_timestamp": "00:02:58.740",
+            "end_timestamp": "00:02:58.900",
+            "word": "I'm"
+        },
+        {
+            "word_id": 392,
+            "chunk_id": 3,
+            "start_seconds": 178.9,
+            "end_seconds": 179.24,
+            "start_timestamp": "00:02:58.900",
+            "end_timestamp": "00:02:59.240",
+            "word": "so"
+        },
+        {
+            "word_id": 393,
+            "chunk_id": 3,
+            "start_seconds": 179.24,
+            "end_seconds": 179.52,
+            "start_timestamp": "00:02:59.240",
+            "end_timestamp": "00:02:59.520",
+            "word": "nervous"
+        },
+        {
+            "word_id": 394,
+            "chunk_id": 3,
+            "start_seconds": 179.52,
+            "end_seconds": 179.84,
+            "start_timestamp": "00:02:59.520",
+            "end_timestamp": "00:02:59.840",
+            "word": "I"
+        },
+        {
+            "word_id": 395,
+            "chunk_id": 3,
+            "start_seconds": 179.84,
+            "end_seconds": 179.94,
+            "start_timestamp": "00:02:59.840",
+            "end_timestamp": "00:02:59.940",
+            "word": "said"
+        },
+        {
+            "word_id": 396,
+            "chunk_id": 3,
+            "start_seconds": 179.94,
+            "end_seconds": 179.98,
+            "start_timestamp": "00:02:59.940",
+            "end_timestamp": "00:02:59.980",
+            "word": "don't"
+        },
+        {
+            "word_id": 397,
+            "chunk_id": 4,
+            "start_seconds": 180.0,
+            "end_seconds": 180.98,
+            "start_timestamp": "00:03:00.000",
+            "end_timestamp": "00:03:00.980",
+            "word": "doctors"
+        },
+        {
+            "word_id": 398,
+            "chunk_id": 4,
+            "start_seconds": 180.98,
+            "end_seconds": 181.68,
+            "start_timestamp": "00:03:00.980",
+            "end_timestamp": "00:03:01.680",
+            "word": "they're"
+        },
+        {
+            "word_id": 399,
+            "chunk_id": 4,
+            "start_seconds": 181.68,
+            "end_seconds": 181.86,
+            "start_timestamp": "00:03:01.680",
+            "end_timestamp": "00:03:01.860",
+            "word": "fooling"
+        },
+        {
+            "word_id": 400,
+            "chunk_id": 4,
+            "start_seconds": 181.86,
+            "end_seconds": 182.18,
+            "start_timestamp": "00:03:01.860",
+            "end_timestamp": "00:03:02.180",
+            "word": "around"
+        },
+        {
+            "word_id": 401,
+            "chunk_id": 4,
+            "start_seconds": 182.18,
+            "end_seconds": 182.46,
+            "start_timestamp": "00:03:02.180",
+            "end_timestamp": "00:03:02.460",
+            "word": "I"
+        },
+        {
+            "word_id": 402,
+            "chunk_id": 4,
+            "start_seconds": 182.46,
+            "end_seconds": 182.7,
+            "start_timestamp": "00:03:02.460",
+            "end_timestamp": "00:03:02.700",
+            "word": "said"
+        },
+        {
+            "word_id": 403,
+            "chunk_id": 4,
+            "start_seconds": 182.7,
+            "end_seconds": 183.3,
+            "start_timestamp": "00:03:02.700",
+            "end_timestamp": "00:03:03.300",
+            "word": "my"
+        },
+        {
+            "word_id": 404,
+            "chunk_id": 4,
+            "start_seconds": 183.3,
+            "end_seconds": 183.74,
+            "start_timestamp": "00:03:03.300",
+            "end_timestamp": "00:03:03.740",
+            "word": "friend"
+        },
+        {
+            "word_id": 405,
+            "chunk_id": 4,
+            "start_seconds": 183.74,
+            "end_seconds": 184.12,
+            "start_timestamp": "00:03:03.740",
+            "end_timestamp": "00:03:04.120",
+            "word": "in"
+        },
+        {
+            "word_id": 406,
+            "chunk_id": 4,
+            "start_seconds": 184.12,
+            "end_seconds": 184.34,
+            "start_timestamp": "00:03:04.120",
+            "end_timestamp": "00:03:04.340",
+            "word": "front"
+        },
+        {
+            "word_id": 407,
+            "chunk_id": 4,
+            "start_seconds": 184.34,
+            "end_seconds": 185.26,
+            "start_timestamp": "00:03:04.340",
+            "end_timestamp": "00:03:05.260",
+            "word": "they"
+        },
+        {
+            "word_id": 408,
+            "chunk_id": 4,
+            "start_seconds": 185.26,
+            "end_seconds": 185.4,
+            "start_timestamp": "00:03:05.260",
+            "end_timestamp": "00:03:05.400",
+            "word": "threw"
+        },
+        {
+            "word_id": 409,
+            "chunk_id": 4,
+            "start_seconds": 185.4,
+            "end_seconds": 185.94,
+            "start_timestamp": "00:03:05.400",
+            "end_timestamp": "00:03:05.940",
+            "word": "the"
+        },
+        {
+            "word_id": 410,
+            "chunk_id": 4,
+            "start_seconds": 185.94,
+            "end_seconds": 185.94,
+            "start_timestamp": "00:03:05.940",
+            "end_timestamp": "00:03:05.940",
+            "word": "bottle"
+        },
+        {
+            "word_id": 411,
+            "chunk_id": 4,
+            "start_seconds": 185.98,
+            "end_seconds": 186.58,
+            "start_timestamp": "00:03:05.980",
+            "end_timestamp": "00:03:06.580",
+            "word": "overboard"
+        },
+        {
+            "word_id": 412,
+            "chunk_id": 4,
+            "start_seconds": 186.58,
+            "end_seconds": 186.82,
+            "start_timestamp": "00:03:06.580",
+            "end_timestamp": "00:03:06.820",
+            "word": "and"
+        },
+        {
+            "word_id": 413,
+            "chunk_id": 4,
+            "start_seconds": 186.82,
+            "end_seconds": 186.96,
+            "start_timestamp": "00:03:06.820",
+            "end_timestamp": "00:03:06.960",
+            "word": "I"
+        },
+        {
+            "word_id": 414,
+            "chunk_id": 4,
+            "start_seconds": 186.96,
+            "end_seconds": 187.1,
+            "start_timestamp": "00:03:06.960",
+            "end_timestamp": "00:03:07.100",
+            "word": "got"
+        },
+        {
+            "word_id": 415,
+            "chunk_id": 4,
+            "start_seconds": 187.1,
+            "end_seconds": 187.42,
+            "start_timestamp": "00:03:07.100",
+            "end_timestamp": "00:03:07.420",
+            "word": "all"
+        },
+        {
+            "word_id": 416,
+            "chunk_id": 4,
+            "start_seconds": 187.42,
+            "end_seconds": 187.7,
+            "start_timestamp": "00:03:07.420",
+            "end_timestamp": "00:03:07.700",
+            "word": "nervous"
+        },
+        {
+            "word_id": 417,
+            "chunk_id": 4,
+            "start_seconds": 187.7,
+            "end_seconds": 188.44,
+            "start_timestamp": "00:03:07.700",
+            "end_timestamp": "00:03:08.440",
+            "word": "and"
+        },
+        {
+            "word_id": 418,
+            "chunk_id": 4,
+            "start_seconds": 188.44,
+            "end_seconds": 188.44,
+            "start_timestamp": "00:03:08.440",
+            "end_timestamp": "00:03:08.440",
+            "word": "upset"
+        },
+        {
+            "word_id": 419,
+            "chunk_id": 4,
+            "start_seconds": 188.44,
+            "end_seconds": 189.74,
+            "start_timestamp": "00:03:08.440",
+            "end_timestamp": "00:03:09.740",
+            "word": "and"
+        },
+        {
+            "word_id": 420,
+            "chunk_id": 4,
+            "start_seconds": 189.74,
+            "end_seconds": 190.04,
+            "start_timestamp": "00:03:09.740",
+            "end_timestamp": "00:03:10.040",
+            "word": "she"
+        },
+        {
+            "word_id": 421,
+            "chunk_id": 4,
+            "start_seconds": 190.04,
+            "end_seconds": 190.26,
+            "start_timestamp": "00:03:10.040",
+            "end_timestamp": "00:03:10.260",
+            "word": "says"
+        },
+        {
+            "word_id": 422,
+            "chunk_id": 4,
+            "start_seconds": 190.26,
+            "end_seconds": 190.58,
+            "start_timestamp": "00:03:10.260",
+            "end_timestamp": "00:03:10.580",
+            "word": "well"
+        },
+        {
+            "word_id": 423,
+            "chunk_id": 4,
+            "start_seconds": 190.58,
+            "end_seconds": 191.16,
+            "start_timestamp": "00:03:10.580",
+            "end_timestamp": "00:03:11.160",
+            "word": "I'll"
+        },
+        {
+            "word_id": 424,
+            "chunk_id": 4,
+            "start_seconds": 191.16,
+            "end_seconds": 191.32,
+            "start_timestamp": "00:03:11.160",
+            "end_timestamp": "00:03:11.320",
+            "word": "give"
+        },
+        {
+            "word_id": 425,
+            "chunk_id": 4,
+            "start_seconds": 191.32,
+            "end_seconds": 191.46,
+            "start_timestamp": "00:03:11.320",
+            "end_timestamp": "00:03:11.460",
+            "word": "you"
+        },
+        {
+            "word_id": 426,
+            "chunk_id": 4,
+            "start_seconds": 191.46,
+            "end_seconds": 191.88,
+            "start_timestamp": "00:03:11.460",
+            "end_timestamp": "00:03:11.880",
+            "word": "a"
+        },
+        {
+            "word_id": 427,
+            "chunk_id": 4,
+            "start_seconds": 191.88,
+            "end_seconds": 191.88,
+            "start_timestamp": "00:03:11.880",
+            "end_timestamp": "00:03:11.880",
+            "word": "pill"
+        },
+        {
+            "word_id": 428,
+            "chunk_id": 4,
+            "start_seconds": 191.88,
+            "end_seconds": 192.12,
+            "start_timestamp": "00:03:11.880",
+            "end_timestamp": "00:03:12.120",
+            "word": "and"
+        },
+        {
+            "word_id": 429,
+            "chunk_id": 4,
+            "start_seconds": 192.12,
+            "end_seconds": 192.34,
+            "start_timestamp": "00:03:12.120",
+            "end_timestamp": "00:03:12.340",
+            "word": "you"
+        },
+        {
+            "word_id": 430,
+            "chunk_id": 4,
+            "start_seconds": 192.34,
+            "end_seconds": 192.66,
+            "start_timestamp": "00:03:12.340",
+            "end_timestamp": "00:03:12.660",
+            "word": "calm"
+        },
+        {
+            "word_id": 431,
+            "chunk_id": 4,
+            "start_seconds": 192.66,
+            "end_seconds": 193.28,
+            "start_timestamp": "00:03:12.660",
+            "end_timestamp": "00:03:13.280",
+            "word": "down"
+        },
+        {
+            "word_id": 432,
+            "chunk_id": 4,
+            "start_seconds": 193.28,
+            "end_seconds": 196.78,
+            "start_timestamp": "00:03:13.280",
+            "end_timestamp": "00:03:16.780",
+            "word": "but"
+        },
+        {
+            "word_id": 433,
+            "chunk_id": 4,
+            "start_seconds": 196.78,
+            "end_seconds": 196.86,
+            "start_timestamp": "00:03:16.780",
+            "end_timestamp": "00:03:16.860",
+            "word": "I"
+        },
+        {
+            "word_id": 434,
+            "chunk_id": 4,
+            "start_seconds": 196.86,
+            "end_seconds": 197.06,
+            "start_timestamp": "00:03:16.860",
+            "end_timestamp": "00:03:17.060",
+            "word": "would"
+        },
+        {
+            "word_id": 435,
+            "chunk_id": 4,
+            "start_seconds": 197.06,
+            "end_seconds": 197.24,
+            "start_timestamp": "00:03:17.060",
+            "end_timestamp": "00:03:17.240",
+            "word": "never"
+        },
+        {
+            "word_id": 436,
+            "chunk_id": 4,
+            "start_seconds": 197.24,
+            "end_seconds": 197.56,
+            "start_timestamp": "00:03:17.240",
+            "end_timestamp": "00:03:17.560",
+            "word": "bring"
+        },
+        {
+            "word_id": 437,
+            "chunk_id": 4,
+            "start_seconds": 197.56,
+            "end_seconds": 197.84,
+            "start_timestamp": "00:03:17.560",
+            "end_timestamp": "00:03:17.840",
+            "word": "liquor"
+        },
+        {
+            "word_id": 438,
+            "chunk_id": 4,
+            "start_seconds": 197.84,
+            "end_seconds": 198.1,
+            "start_timestamp": "00:03:17.840",
+            "end_timestamp": "00:03:18.100",
+            "word": "in"
+        },
+        {
+            "word_id": 439,
+            "chunk_id": 4,
+            "start_seconds": 198.1,
+            "end_seconds": 198.36,
+            "start_timestamp": "00:03:18.100",
+            "end_timestamp": "00:03:18.360",
+            "word": "again"
+        },
+        {
+            "word_id": 440,
+            "chunk_id": 4,
+            "start_seconds": 198.36,
+            "end_seconds": 198.72,
+            "start_timestamp": "00:03:18.360",
+            "end_timestamp": "00:03:18.720",
+            "word": "after"
+        },
+        {
+            "word_id": 441,
+            "chunk_id": 4,
+            "start_seconds": 198.72,
+            "end_seconds": 199.16,
+            "start_timestamp": "00:03:18.720",
+            "end_timestamp": "00:03:19.160",
+            "word": "that"
+        },
+        {
+            "word_id": 442,
+            "chunk_id": 4,
+            "start_seconds": 199.16,
+            "end_seconds": 199.38,
+            "start_timestamp": "00:03:19.160",
+            "end_timestamp": "00:03:19.380",
+            "word": "I"
+        },
+        {
+            "word_id": 443,
+            "chunk_id": 4,
+            "start_seconds": 199.38,
+            "end_seconds": 199.52,
+            "start_timestamp": "00:03:19.380",
+            "end_timestamp": "00:03:19.520",
+            "word": "wouldn't"
+        },
+        {
+            "word_id": 444,
+            "chunk_id": 4,
+            "start_seconds": 199.52,
+            "end_seconds": 199.78,
+            "start_timestamp": "00:03:19.520",
+            "end_timestamp": "00:03:19.780",
+            "word": "go"
+        },
+        {
+            "word_id": 445,
+            "chunk_id": 4,
+            "start_seconds": 199.78,
+            "end_seconds": 199.94,
+            "start_timestamp": "00:03:19.780",
+            "end_timestamp": "00:03:19.940",
+            "word": "through"
+        },
+        {
+            "word_id": 446,
+            "chunk_id": 4,
+            "start_seconds": 199.94,
+            "end_seconds": 200.24,
+            "start_timestamp": "00:03:19.940",
+            "end_timestamp": "00:03:20.240",
+            "word": "that"
+        },
+        {
+            "word_id": 447,
+            "chunk_id": 4,
+            "start_seconds": 200.24,
+            "end_seconds": 200.64,
+            "start_timestamp": "00:03:20.240",
+            "end_timestamp": "00:03:20.640",
+            "word": "again"
+        },
+        {
+            "word_id": 448,
+            "chunk_id": 4,
+            "start_seconds": 200.64,
+            "end_seconds": 201.18,
+            "start_timestamp": "00:03:20.640",
+            "end_timestamp": "00:03:21.180",
+            "word": "for"
+        },
+        {
+            "word_id": 449,
+            "chunk_id": 4,
+            "start_seconds": 201.18,
+            "end_seconds": 201.46,
+            "start_timestamp": "00:03:21.180",
+            "end_timestamp": "00:03:21.460",
+            "word": "no"
+        },
+        {
+            "word_id": 450,
+            "chunk_id": 4,
+            "start_seconds": 201.46,
+            "end_seconds": 202.14,
+            "start_timestamp": "00:03:21.460",
+            "end_timestamp": "00:03:22.140",
+            "word": "souvenirs"
+        }
+    ]
+}

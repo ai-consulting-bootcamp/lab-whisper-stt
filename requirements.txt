@@ -1,0 +1,9 @@
+openai==3.63.0
+pydub==0.25.1
+python-dotenv==1.2.4
+numpy==2.4.6
+pandas==3.1.0
+matplotlib==3.11.2
+librosa==0.11.0
+jiwer==4.0.0
+ipykernel==7.3.0

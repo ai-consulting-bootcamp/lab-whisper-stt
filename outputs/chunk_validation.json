@@ -1,0 +1,10 @@
+{
+    "Expected chunk count": true,
+    "All chunk files exist": true,
+    "All chunks readable": true,
+    "Combined duration matches original": true,
+    "Continuous chunk boundaries": true,
+    "All chunks below 25 MB": true,
+    "Audio properties preserved": true,
+    "Complete recording boundaries": true
+}

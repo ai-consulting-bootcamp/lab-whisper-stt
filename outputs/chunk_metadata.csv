@@ -1,0 +1,5 @@
+Chunk,Filename,File path,Start (s),End (s),Duration (s),File size (MB)
+1,NY045_chunk_01.wav,audio/chunks/NY045_chunk_01.wav,0.0,60.0,60.0,10.584044
+2,NY045_chunk_02.wav,audio/chunks/NY045_chunk_02.wav,60.0,120.0,60.0,10.584044
+3,NY045_chunk_03.wav,audio/chunks/NY045_chunk_03.wav,120.0,180.0,60.0,10.584044
+4,NY045_chunk_04.wav,audio/chunks/NY045_chunk_04.wav,180.0,203.624,23.624,4.167316

@@ -1,0 +1,4 @@
+Format,Filename,File size (KB),Timestamped segments,Purpose
+TXT,timestamped_transcription.txt,3.576,33,Human-readable transcription
+SRT,timestamped_transcription.srt,3.328,33,Subtitle integration
+JSON,timestamped_transcription.json,132.847,33,Downstream application integration

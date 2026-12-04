@@ -1,0 +1,3344 @@
+[
+    {
+        "chunk": 1,
+        "offset_seconds": 0.0,
+        "response": {
+            "duration": 60.0,
+            "language": "english",
+            "text": "Oh, going to Cuba. I went to Cuba on Prohibition time too, and I bought a lot of fancy bottles, like one drink in for souvenirs for all my friends. Well, Atlantic City, the ship was stopped. It was all in the newspapers about it too. The crew had ripped the walls and put all liquor in the walls. So we all had to get up at three o'clock in the morning. And, oh, it was a scream. The men were coming down in their pajamas and bathrobes, and they had bottles sticking all out all over. And anyone could see they had the bottles. And, oh, the captain says, get rid of that stuff. They're searching the boats. They're downstairs ripping the wall apart. So...",
+            "segments": [
+                {
+                    "id": 0,
+                    "avg_logprob": -0.34188568592071533,
+                    "compression_ratio": 1.395209550857544,
+                    "end": 13.720000267028809,
+                    "no_speech_prob": 0.0222677830606699,
+                    "seek": 0,
+                    "start": 0.0,
+                    "temperature": 0.0,
+                    "text": " Oh, going to Cuba. I went to Cuba on Prohibition time too, and I bought a lot of fancy bottles,",
+                    "tokens": [
+                        50364,
+                        876,
+                        11,
+                        516,
+                        281,
+                        20604,
+                        13,
+                        286,
+                        1437,
+                        281,
+                        20604,
+                        322,
+                        1705,
+                        5455,
+                        849,
+                        565,
+                        886,
+                        11,
+                        293,
+                        286,
+                        4243,
+                        257,
+                        688,
+                        295,
+                        10247,
+                        15923,
+                        11,
+                        51064
+                    ]
+                },
+                {
+                    "id": 1,
+                    "avg_logprob": -0.34188568592071533,
+                    "compression_ratio": 1.395209550857544,
+                    "end": 18.31999969482422,
+                    "no_speech_prob": 0.0222677830606699,
+                    "seek": 0,
+                    "start": 14.180000305175781,
+                    "temperature": 0.0,
+                    "text": " like one drink in for souvenirs for all my friends.",
+                    "tokens": [
+                        51064,
+                        411,
+                        472,
+                        2822,
+                        294,
+                        337,
+                        46509,
+                        12983,
+                        337,
+                        439,
+                        452,
+                        1855,
+                        13,
+                        51314
+                    ]
+                },
+                {
+                    "id": 2,
+                    "avg_logprob": -0.34188568592071533,
+                    "compression_ratio": 1.395209550857544,
+                    "end": 25.540000915527344,
+                    "no_speech_prob": 0.0222677830606699,
+                    "seek": 0,
+                    "start": 19.780000686645508,
+                    "temperature": 0.0,
+                    "text": " Well, Atlantic City, the ship was stopped. It was all in the newspapers about it too.",
+                    "tokens": [
+                        51314,
+                        1042,
+                        11,
+                        20233,
+                        4392,
+                        11,
+                        264,
+                        5374,
+                        390,
+                        5936,
+                        13,
+                        467,
+                        390,
+                        439,
+                        294,
+                        264,
+                        20781,
+                        466,
+                        309,
+                        886,
+                        13,
+                        51664
+                    ]
+                },
+                {
+                    "id": 3,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 31.299999237060547,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 25.540000915527344,
+                    "temperature": 0.0,
+                    "text": " The crew had ripped the walls and put all liquor in the walls.",
+                    "tokens": [
+                        50364,
+                        440,
+                        7260,
+                        632,
+                        22780,
+                        264,
+                        7920,
+                        293,
+                        829,
+                        439,
+                        29162,
+                        294,
+                        264,
+                        7920,
+                        13,
+                        50664
+                    ]
+                },
+                {
+                    "id": 4,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 35.880001068115234,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 32.2599983215332,
+                    "temperature": 0.0,
+                    "text": " So we all had to get up at three o'clock in the morning.",
+                    "tokens": [
+                        50664,
+                        407,
+                        321,
+                        439,
+                        632,
+                        281,
+                        483,
+                        493,
+                        412,
+                        1045,
+                        277,
+                        6,
+                        9023,
+                        294,
+                        264,
+                        2446,
+                        13,
+                        50914
+                    ]
+                },
+                {
+                    "id": 5,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 41.540000915527344,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 37.040000915527344,
+                    "temperature": 0.0,
+                    "text": " And, oh, it was a scream. The men were coming down in their pajamas and bathrobes,",
+                    "tokens": [
+                        50914,
+                        400,
+                        11,
+                        1954,
+                        11,
+                        309,
+                        390,
+                        257,
+                        7291,
+                        13,
+                        440,
+                        1706,
+                        645,
+                        1348,
+                        760,
+                        294,
+                        641,
+                        43625,
+                        293,
+                        6079,
+                        340,
+                        6446,
+                        11,
+                        51164
+                    ]
+                },
+                {
+                    "id": 6,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 44.29999923706055,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 42.279998779296875,
+                    "temperature": 0.0,
+                    "text": " and they had bottles sticking all out all over.",
+                    "tokens": [
+                        51164,
+                        293,
+                        436,
+                        632,
+                        15923,
+                        13465,
+                        439,
+                        484,
+                        439,
+                        670,
+                        13,
+                        51314
+                    ]
+                },
+                {
+                    "id": 7,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 47.15999984741211,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 44.79999923706055,
+                    "temperature": 0.0,
+                    "text": " And anyone could see they had the bottles.",
+                    "tokens": [
+                        51314,
+                        400,
+                        2878,
+                        727,
+                        536,
+                        436,
+                        632,
+                        264,
+                        15923,
+                        13,
+                        51464
+                    ]
+                },
+                {
+                    "id": 8,
+                    "avg_logprob": -0.2586562931537628,
+                    "compression_ratio": 1.6490384340286255,
+                    "end": 52.060001373291016,
+                    "no_speech_prob": 0.024793453514575958,
+                    "seek": 2554,
+                    "start": 48.91999816894531,
+                    "temperature": 0.0,
+                    "text": " And, oh, the captain says, get rid of that stuff.",
+                    "tokens": [
+                        51464,
+                        400,
+                        11,
+                        1954,
+                        11,
+                        264,
+                        14871,
+                        1619,
+                        11,
+                        483,
+                        3973,
+                        295,
+                        300,
+                        1507,
+                        13,
+                        51664
+                    ]
+                },
+                {
+                    "id": 9,
+                    "avg_logprob": -0.39216622710227966,
+                    "compression_ratio": 1.0694444179534912,
+                    "end": 56.15999984741211,
+                    "no_speech_prob": 0.7421554923057556,
+                    "seek": 5206,
+                    "start": 52.060001373291016,
+                    "temperature": 0.0,
+                    "text": " They're searching the boats. They're downstairs ripping the wall apart.",
+                    "tokens": [
+                        50364,
+                        814,
+                        434,
+                        10808,
+                        264,
+                        17772,
+                        13,
+                        814,
+                        434,
+                        20148,
+                        38776,
+                        264,
+                        2929,
+                        4936,
+                        13,
+                        50614
+                    ]
+                },
+                {
+                    "id": 10,
+                    "avg_logprob": -0.39216622710227966,
+                    "compression_ratio": 1.0694444179534912,
+                    "end": 59.2599983215332,
+                    "no_speech_prob": 0.7421554923057556,
+                    "seek": 5206,
+                    "start": 58.41999816894531,
+                    "temperature": 0.0,
+                    "text": " So...",
+                    "tokens": [
+                        50614,
+                        407,
+                        485,
+                        50764
+                    ]
+                }
+            ],
+            "usage": {
+                "seconds": 60.0,
+                "type": "duration"
+            },
+            "words": [
+                {
+                    "end": 1.340000033378601,
+                    "start": 0.0,
+                    "word": "Oh"
+                },
+                {
+                    "end": 3.3399999141693115,
+                    "start": 2.6600000858306885,
+                    "word": "going"
+                },
+                {
+                    "end": 4.059999942779541,
+                    "start": 3.3399999141693115,
+                    "word": "to"
+                },
+                {
+                    "end": 4.059999942779541,
+                    "start": 4.059999942779541,
+                    "word": "Cuba"
+                },
+                {
+                    "end": 5.019999980926514,
+                    "start": 4.659999847412109,
+                    "word": "I"
+                },
+                {
+                    "end": 5.260000228881836,
+                    "start": 5.019999980926514,
+                    "word": "went"
+                },
+                {
+                    "end": 6.21999979019165,
+                    "start": 5.260000228881836,
+                    "word": "to"
+                },
+                {
+                    "end": 6.21999979019165,
+                    "start": 6.21999979019165,
+                    "word": "Cuba"
+                },
+                {
+                    "end": 7.559999942779541,
+                    "start": 6.21999979019165,
+                    "word": "on"
+                },
+                {
+                    "end": 7.659999847412109,
+                    "start": 7.559999942779541,
+                    "word": "Prohibition"
+                },
+                {
+                    "end": 8.180000305175781,
+                    "start": 7.659999847412109,
+                    "word": "time"
+                },
+                {
+                    "end": 8.920000076293945,
+                    "start": 8.180000305175781,
+                    "word": "too"
+                },
+                {
+                    "end": 10.779999732971191,
+                    "start": 9.079999923706055,
+                    "word": "and"
+                },
+                {
+                    "end": 12.0600004196167,
+                    "start": 10.779999732971191,
+                    "word": "I"
+                },
+                {
+                    "end": 12.140000343322754,
+                    "start": 12.0600004196167,
+                    "word": "bought"
+                },
+                {
+                    "end": 12.319999694824219,
+                    "start": 12.140000343322754,
+                    "word": "a"
+                },
+                {
+                    "end": 12.5,
+                    "start": 12.319999694824219,
+                    "word": "lot"
+                },
+                {
+                    "end": 13.260000228881836,
+                    "start": 12.5,
+                    "word": "of"
+                },
+                {
+                    "end": 13.260000228881836,
+                    "start": 13.260000228881836,
+                    "word": "fancy"
+                },
+                {
+                    "end": 13.720000267028809,
+                    "start": 13.260000228881836,
+                    "word": "bottles"
+                },
+                {
+                    "end": 14.960000038146973,
+                    "start": 14.180000305175781,
+                    "word": "like"
+                },
+                {
+                    "end": 15.260000228881836,
+                    "start": 14.960000038146973,
+                    "word": "one"
+                },
+                {
+                    "end": 15.680000305175781,
+                    "start": 15.260000228881836,
+                    "word": "drink"
+                },
+                {
+                    "end": 15.960000038146973,
+                    "start": 15.680000305175781,
+                    "word": "in"
+                },
+                {
+                    "end": 16.260000228881836,
+                    "start": 15.960000038146973,
+                    "word": "for"
+                },
+                {
+                    "end": 16.780000686645508,
+                    "start": 16.260000228881836,
+                    "word": "souvenirs"
+                },
+                {
+                    "end": 17.440000534057617,
+                    "start": 16.780000686645508,
+                    "word": "for"
+                },
+                {
+                    "end": 17.65999984741211,
+                    "start": 17.440000534057617,
+                    "word": "all"
+                },
+                {
+                    "end": 17.8799991607666,
+                    "start": 17.65999984741211,
+                    "word": "my"
+                },
+                {
+                    "end": 18.31999969482422,
+                    "start": 17.8799991607666,
+                    "word": "friends"
+                },
+                {
+                    "end": 20.559999465942383,
+                    "start": 19.780000686645508,
+                    "word": "Well"
+                },
+                {
+                    "end": 20.959999084472656,
+                    "start": 20.600000381469727,
+                    "word": "Atlantic"
+                },
+                {
+                    "end": 21.299999237060547,
+                    "start": 20.959999084472656,
+                    "word": "City"
+                },
+                {
+                    "end": 21.639999389648438,
+                    "start": 21.420000076293945,
+                    "word": "the"
+                },
+                {
+                    "end": 21.799999237060547,
+                    "start": 21.639999389648438,
+                    "word": "ship"
+                },
+                {
+                    "end": 22.260000228881836,
+                    "start": 21.799999237060547,
+                    "word": "was"
+                },
+                {
+                    "end": 22.68000030517578,
+                    "start": 22.260000228881836,
+                    "word": "stopped"
+                },
+                {
+                    "end": 23.200000762939453,
+                    "start": 22.84000015258789,
+                    "word": "It"
+                },
+                {
+                    "end": 23.239999771118164,
+                    "start": 23.200000762939453,
+                    "word": "was"
+                },
+                {
+                    "end": 23.559999465942383,
+                    "start": 23.239999771118164,
+                    "word": "all"
+                },
+                {
+                    "end": 23.700000762939453,
+                    "start": 23.559999465942383,
+                    "word": "in"
+                },
+                {
+                    "end": 24.100000381469727,
+                    "start": 23.700000762939453,
+                    "word": "the"
+                },
+                {
+                    "end": 24.440000534057617,
+                    "start": 24.100000381469727,
+                    "word": "newspapers"
+                },
+                {
+                    "end": 24.979999542236328,
+                    "start": 24.440000534057617,
+                    "word": "about"
+                },
+                {
+                    "end": 25.420000076293945,
+                    "start": 24.979999542236328,
+                    "word": "it"
+                },
+                {
+                    "end": 25.540000915527344,
+                    "start": 25.420000076293945,
+                    "word": "too"
+                },
+                {
+                    "end": 26.440000534057617,
+                    "start": 25.540000915527344,
+                    "word": "The"
+                },
+                {
+                    "end": 27.0,
+                    "start": 26.440000534057617,
+                    "word": "crew"
+                },
+                {
+                    "end": 27.739999771118164,
+                    "start": 27.0,
+                    "word": "had"
+                },
+                {
+                    "end": 28.799999237060547,
+                    "start": 27.739999771118164,
+                    "word": "ripped"
+                },
+                {
+                    "end": 29.559999465942383,
+                    "start": 28.799999237060547,
+                    "word": "the"
+                },
+                {
+                    "end": 29.559999465942383,
+                    "start": 29.559999465942383,
+                    "word": "walls"
+                },
+                {
+                    "end": 29.799999237060547,
+                    "start": 29.559999465942383,
+                    "word": "and"
+                },
+                {
+                    "end": 29.940000534057617,
+                    "start": 29.799999237060547,
+                    "word": "put"
+                },
+                {
+                    "end": 30.34000015258789,
+                    "start": 29.940000534057617,
+                    "word": "all"
+                },
+                {
+                    "end": 30.420000076293945,
+                    "start": 30.34000015258789,
+                    "word": "liquor"
+                },
+                {
+                    "end": 30.639999389648438,
+                    "start": 30.420000076293945,
+                    "word": "in"
+                },
+                {
+                    "end": 30.860000610351562,
+                    "start": 30.639999389648438,
+                    "word": "the"
+                },
+                {
+                    "end": 31.299999237060547,
+                    "start": 30.860000610351562,
+                    "word": "walls"
+                },
+                {
+                    "end": 32.540000915527344,
+                    "start": 32.2599983215332,
+                    "word": "So"
+                },
+                {
+                    "end": 32.720001220703125,
+                    "start": 32.540000915527344,
+                    "word": "we"
+                },
+                {
+                    "end": 33.0,
+                    "start": 32.720001220703125,
+                    "word": "all"
+                },
+                {
+                    "end": 33.099998474121094,
+                    "start": 33.0,
+                    "word": "had"
+                },
+                {
+                    "end": 33.2599983215332,
+                    "start": 33.099998474121094,
+                    "word": "to"
+                },
+                {
+                    "end": 33.5,
+                    "start": 33.2599983215332,
+                    "word": "get"
+                },
+                {
+                    "end": 33.81999969482422,
+                    "start": 33.5,
+                    "word": "up"
+                },
+                {
+                    "end": 34.439998626708984,
+                    "start": 33.81999969482422,
+                    "word": "at"
+                },
+                {
+                    "end": 34.720001220703125,
+                    "start": 34.439998626708984,
+                    "word": "three"
+                },
+                {
+                    "end": 35.040000915527344,
+                    "start": 34.720001220703125,
+                    "word": "o"
+                },
+                {
+                    "end": 35.040000915527344,
+                    "start": 35.040000915527344,
+                    "word": "clock"
+                },
+                {
+                    "end": 35.18000030517578,
+                    "start": 35.040000915527344,
+                    "word": "in"
+                },
+                {
+                    "end": 35.880001068115234,
+                    "start": 35.18000030517578,
+                    "word": "the"
+                },
+                {
+                    "end": 35.880001068115234,
+                    "start": 35.880001068115234,
+                    "word": "morning"
+                },
+                {
+                    "end": 37.119998931884766,
+                    "start": 37.040000915527344,
+                    "word": "And"
+                },
+                {
+                    "end": 37.5,
+                    "start": 37.5,
+                    "word": "oh"
+                },
+                {
+                    "end": 37.65999984741211,
+                    "start": 37.5,
+                    "word": "it"
+                },
+                {
+                    "end": 37.79999923706055,
+                    "start": 37.65999984741211,
+                    "word": "was"
+                },
+                {
+                    "end": 38.20000076293945,
+                    "start": 37.79999923706055,
+                    "word": "a"
+                },
+                {
+                    "end": 38.52000045776367,
+                    "start": 38.20000076293945,
+                    "word": "scream"
+                },
+                {
+                    "end": 38.880001068115234,
+                    "start": 38.68000030517578,
+                    "word": "The"
+                },
+                {
+                    "end": 38.959999084472656,
+                    "start": 38.880001068115234,
+                    "word": "men"
+                },
+                {
+                    "end": 39.47999954223633,
+                    "start": 38.959999084472656,
+                    "word": "were"
+                },
+                {
+                    "end": 40.13999938964844,
+                    "start": 39.47999954223633,
+                    "word": "coming"
+                },
+                {
+                    "end": 40.459999084472656,
+                    "start": 40.13999938964844,
+                    "word": "down"
+                },
+                {
+                    "end": 40.560001373291016,
+                    "start": 40.459999084472656,
+                    "word": "in"
+                },
+                {
+                    "end": 40.84000015258789,
+                    "start": 40.560001373291016,
+                    "word": "their"
+                },
+                {
+                    "end": 41.20000076293945,
+                    "start": 40.84000015258789,
+                    "word": "pajamas"
+                },
+                {
+                    "end": 41.459999084472656,
+                    "start": 41.20000076293945,
+                    "word": "and"
+                },
+                {
+                    "end": 41.7400016784668,
+                    "start": 41.459999084472656,
+                    "word": "bathrobes"
+                },
+                {
+                    "end": 42.31999969482422,
+                    "start": 42.279998779296875,
+                    "word": "and"
+                },
+                {
+                    "end": 42.459999084472656,
+                    "start": 42.31999969482422,
+                    "word": "they"
+                },
+                {
+                    "end": 42.720001220703125,
+                    "start": 42.459999084472656,
+                    "word": "had"
+                },
+                {
+                    "end": 42.97999954223633,
+                    "start": 42.720001220703125,
+                    "word": "bottles"
+                },
+                {
+                    "end": 43.31999969482422,
+                    "start": 42.97999954223633,
+                    "word": "sticking"
+                },
+                {
+                    "end": 43.65999984741211,
+                    "start": 43.31999969482422,
+                    "word": "all"
+                },
+                {
+                    "end": 43.900001525878906,
+                    "start": 43.65999984741211,
+                    "word": "out"
+                },
+                {
+                    "end": 44.18000030517578,
+                    "start": 43.900001525878906,
+                    "word": "all"
+                },
+                {
+                    "end": 44.29999923706055,
+                    "start": 44.18000030517578,
+                    "word": "over"
+                },
+                {
+                    "end": 45.36000061035156,
+                    "start": 44.79999923706055,
+                    "word": "And"
+                },
+                {
+                    "end": 45.560001373291016,
+                    "start": 45.36000061035156,
+                    "word": "anyone"
+                },
+                {
+                    "end": 45.86000061035156,
+                    "start": 45.560001373291016,
+                    "word": "could"
+                },
+                {
+                    "end": 46.099998474121094,
+                    "start": 45.86000061035156,
+                    "word": "see"
+                },
+                {
+                    "end": 46.31999969482422,
+                    "start": 46.099998474121094,
+                    "word": "they"
+                },
+                {
+                    "end": 46.5,
+                    "start": 46.31999969482422,
+                    "word": "had"
+                },
+                {
+                    "end": 47.15999984741211,
+                    "start": 46.5,
+                    "word": "the"
+                },
+                {
+                    "end": 47.15999984741211,
+                    "start": 47.15999984741211,
+                    "word": "bottles"
+                },
+                {
+                    "end": 49.47999954223633,
+                    "start": 48.91999816894531,
+                    "word": "And"
+                },
+                {
+                    "end": 50.040000915527344,
+                    "start": 49.47999954223633,
+                    "word": "oh"
+                },
+                {
+                    "end": 50.65999984741211,
+                    "start": 50.040000915527344,
+                    "word": "the"
+                },
+                {
+                    "end": 50.65999984741211,
+                    "start": 50.65999984741211,
+                    "word": "captain"
+                },
+                {
+                    "end": 50.959999084472656,
+                    "start": 50.65999984741211,
+                    "word": "says"
+                },
+                {
+                    "end": 51.099998474121094,
+                    "start": 51.02000045776367,
+                    "word": "get"
+                },
+                {
+                    "end": 51.36000061035156,
+                    "start": 51.099998474121094,
+                    "word": "rid"
+                },
+                {
+                    "end": 51.47999954223633,
+                    "start": 51.36000061035156,
+                    "word": "of"
+                },
+                {
+                    "end": 51.86000061035156,
+                    "start": 51.47999954223633,
+                    "word": "that"
+                },
+                {
+                    "end": 52.060001373291016,
+                    "start": 51.86000061035156,
+                    "word": "stuff"
+                },
+                {
+                    "end": 52.58000183105469,
+                    "start": 52.060001373291016,
+                    "word": "They're"
+                },
+                {
+                    "end": 52.65999984741211,
+                    "start": 52.58000183105469,
+                    "word": "searching"
+                },
+                {
+                    "end": 53.08000183105469,
+                    "start": 52.65999984741211,
+                    "word": "the"
+                },
+                {
+                    "end": 53.20000076293945,
+                    "start": 53.08000183105469,
+                    "word": "boats"
+                },
+                {
+                    "end": 53.720001220703125,
+                    "start": 53.31999969482422,
+                    "word": "They're"
+                },
+                {
+                    "end": 54.15999984741211,
+                    "start": 53.720001220703125,
+                    "word": "downstairs"
+                },
+                {
+                    "end": 54.459999084472656,
+                    "start": 54.15999984741211,
+                    "word": "ripping"
+                },
+                {
+                    "end": 55.2400016784668,
+                    "start": 54.459999084472656,
+                    "word": "the"
+                },
+                {
+                    "end": 55.58000183105469,
+                    "start": 55.2400016784668,
+                    "word": "wall"
+                },
+                {
+                    "end": 56.15999984741211,
+                    "start": 55.58000183105469,
+                    "word": "apart"
+                },
+                {
+                    "end": 59.2599983215332,
+                    "start": 58.41999816894531,
+                    "word": "So"
+                }
+            ],
+            "task": "transcribe"
+        }
+    },
+    {
+        "chunk": 2,
+        "offset_seconds": 60.0,
+        "response": {
+            "duration": 60.0,
+            "language": "english",
+            "text": "They looked us all over for liquor and for bringing things in from Cuba, and the girl in front of me, she had a bottle she was bringing in from her mother-in-law, and they found that bottle in her bag, so they found her $50 and threw it over the side of the boat. So then I got panicky, because I had about six little bottles, and I thought, I'll have to stay on boat and wash the dishes. I spent all my money down there, and I was coming home broke. So the doctors are not allowed to touch the women, they send you down to the matron. So when he went to examine me, he said, you're a very sick woman, you'd better go down to the matron.",
+            "segments": [
+                {
+                    "id": 0,
+                    "avg_logprob": -0.30220961570739746,
+                    "compression_ratio": 1.6134968996047974,
+                    "end": 12.760000228881836,
+                    "no_speech_prob": 0.02261965349316597,
+                    "seek": 0,
+                    "start": 0.8799999952316284,
+                    "temperature": 0.0,
+                    "text": " They looked us all over for liquor and for bringing things in from Cuba, and the girl",
+                    "tokens": [
+                        50364,
+                        814,
+                        2956,
+                        505,
+                        439,
+                        670,
+                        337,
+                        29162,
+                        293,
+                        337,
+                        5062,
+                        721,
+                        294,
+                        490,
+                        20604,
+                        11,
+                        293,
+                        264,
+                        2013,
+                        51000
+                    ]
+                },
+                {
+                    "id": 1,
+                    "avg_logprob": -0.30220961570739746,
+                    "compression_ratio": 1.6134968996047974,
+                    "end": 17.479999542236328,
+                    "no_speech_prob": 0.02261965349316597,
+                    "seek": 0,
+                    "start": 12.760000228881836,
+                    "temperature": 0.0,
+                    "text": " in front of me, she had a bottle she was bringing in from her mother-in-law, and they found",
+                    "tokens": [
+                        51000,
+                        294,
+                        1868,
+                        295,
+                        385,
+                        11,
+                        750,
+                        632,
+                        257,
+                        7817,
+                        750,
+                        390,
+                        5062,
+                        294,
+                        490,
+                        720,
+                        2895,
+                        12,
+                        259,
+                        12,
+                        5901,
+                        11,
+                        293,
+                        436,
+                        1352,
+                        51240
+                    ]
+                },
+                {
+                    "id": 2,
+                    "avg_logprob": -0.30220961570739746,
+                    "compression_ratio": 1.6134968996047974,
+                    "end": 24.760000228881836,
+                    "no_speech_prob": 0.02261965349316597,
+                    "seek": 0,
+                    "start": 17.520000457763672,
+                    "temperature": 0.0,
+                    "text": " that bottle in her bag, so they found her $50 and threw it over the side of the boat.",
+                    "tokens": [
+                        51240,
+                        300,
+                        7817,
+                        294,
+                        720,
+                        3411,
+                        11,
+                        370,
+                        436,
+                        1352,
+                        720,
+                        1848,
+                        2803,
+                        293,
+                        11918,
+                        309,
+                        670,
+                        264,
+                        1252,
+                        295,
+                        264,
+                        6582,
+                        13,
+                        51676
+                    ]
+                },
+                {
+                    "id": 3,
+                    "avg_logprob": -0.3510166108608246,
+                    "compression_ratio": 1.51396644115448,
+                    "end": 35.68000030517578,
+                    "no_speech_prob": 0.0002694730937946588,
+                    "seek": 2476,
+                    "start": 25.799999237060547,
+                    "temperature": 0.0,
+                    "text": " So then I got panicky, because I had about six little bottles, and I thought, I'll have",
+                    "tokens": [
+                        50414,
+                        407,
+                        550,
+                        286,
+                        658,
+                        2462,
+                        20539,
+                        11,
+                        570,
+                        286,
+                        632,
+                        466,
+                        2309,
+                        707,
+                        15923,
+                        11,
+                        293,
+                        286,
+                        1194,
+                        11,
+                        286,
+                        603,
+                        362,
+                        50904
+                    ]
+                },
+                {
+                    "id": 4,
+                    "avg_logprob": -0.3510166108608246,
+                    "compression_ratio": 1.51396644115448,
+                    "end": 37.959999084472656,
+                    "no_speech_prob": 0.0002694730937946588,
+                    "seek": 2476,
+                    "start": 35.68000030517578,
+                    "temperature": 0.0,
+                    "text": " to stay on boat and wash the dishes.",
+                    "tokens": [
+                        50904,
+                        281,
+                        1754,
+                        322,
+                        6582,
+                        293,
+                        5675,
+                        264,
+                        10814,
+                        13,
+                        51034
+                    ]
+                },
+                {
+                    "id": 5,
+                    "avg_logprob": -0.3510166108608246,
+                    "compression_ratio": 1.51396644115448,
+                    "end": 42.040000915527344,
+                    "no_speech_prob": 0.0002694730937946588,
+                    "seek": 2476,
+                    "start": 38.099998474121094,
+                    "temperature": 0.0,
+                    "text": " I spent all my money down there, and I was coming home broke.",
+                    "tokens": [
+                        51034,
+                        286,
+                        4418,
+                        439,
+                        452,
+                        1460,
+                        760,
+                        456,
+                        11,
+                        293,
+                        286,
+                        390,
+                        1348,
+                        1280,
+                        6902,
+                        13,
+                        51306
+                    ]
+                },
+                {
+                    "id": 6,
+                    "avg_logprob": -0.3510166108608246,
+                    "compression_ratio": 1.51396644115448,
+                    "end": 48.63999938964844,
+                    "no_speech_prob": 0.0002694730937946588,
+                    "seek": 2476,
+                    "start": 43.68000030517578,
+                    "temperature": 0.0,
+                    "text": " So the doctors are not allowed to touch the women, they send you down to the matron.",
+                    "tokens": [
+                        51306,
+                        407,
+                        264,
+                        8778,
+                        366,
+                        406,
+                        4350,
+                        281,
+                        2557,
+                        264,
+                        2266,
+                        11,
+                        436,
+                        2845,
+                        291,
+                        760,
+                        281,
+                        264,
+                        3803,
+                        2044,
+                        13,
+                        51644
+                    ]
+                },
+                {
+                    "id": 7,
+                    "avg_logprob": -0.3573685586452484,
+                    "compression_ratio": 1.1609195470809937,
+                    "end": 58.400001525878906,
+                    "no_speech_prob": 0.1480124294757843,
+                    "seek": 4864,
+                    "start": 50.040000915527344,
+                    "temperature": 0.0,
+                    "text": " So when he went to examine me, he said, you're a very sick woman, you'd better go down to",
+                    "tokens": [
+                        50364,
+                        407,
+                        562,
+                        415,
+                        1437,
+                        281,
+                        17496,
+                        385,
+                        11,
+                        415,
+                        848,
+                        11,
+                        291,
+                        434,
+                        257,
+                        588,
+                        4998,
+                        3059,
+                        11,
+                        291,
+                        1116,
+                        1101,
+                        352,
+                        760,
+                        281,
+                        50848
+                    ]
+                },
+                {
+                    "id": 8,
+                    "avg_logprob": -0.3573685586452484,
+                    "compression_ratio": 1.1609195470809937,
+                    "end": 58.939998626708984,
+                    "no_speech_prob": 0.1480124294757843,
+                    "seek": 4864,
+                    "start": 58.400001525878906,
+                    "temperature": 0.0,
+                    "text": " the matron.",
+                    "tokens": [
+                        50848,
+                        264,
+                        3803,
+                        2044,
+                        13,
+                        50932
+                    ]
+                }
+            ],
+            "usage": {
+                "seconds": 60.0,
+                "type": "duration"
+            },
+            "words": [
+                {
+                    "end": 1.4800000190734863,
+                    "start": 0.8799999952316284,
+                    "word": "They"
+                },
+                {
+                    "end": 2.0799999237060547,
+                    "start": 1.4800000190734863,
+                    "word": "looked"
+                },
+                {
+                    "end": 2.4200000762939453,
+                    "start": 2.0799999237060547,
+                    "word": "us"
+                },
+                {
+                    "end": 2.640000104904175,
+                    "start": 2.4200000762939453,
+                    "word": "all"
+                },
+                {
+                    "end": 3.0999999046325684,
+                    "start": 2.640000104904175,
+                    "word": "over"
+                },
+                {
+                    "end": 5.5,
+                    "start": 3.0999999046325684,
+                    "word": "for"
+                },
+                {
+                    "end": 5.800000190734863,
+                    "start": 5.5,
+                    "word": "liquor"
+                },
+                {
+                    "end": 6.21999979019165,
+                    "start": 5.800000190734863,
+                    "word": "and"
+                },
+                {
+                    "end": 8.319999694824219,
+                    "start": 6.21999979019165,
+                    "word": "for"
+                },
+                {
+                    "end": 8.319999694824219,
+                    "start": 8.319999694824219,
+                    "word": "bringing"
+                },
+                {
+                    "end": 8.739999771118164,
+                    "start": 8.319999694824219,
+                    "word": "things"
+                },
+                {
+                    "end": 9.039999961853027,
+                    "start": 8.739999771118164,
+                    "word": "in"
+                },
+                {
+                    "end": 9.739999771118164,
+                    "start": 9.039999961853027,
+                    "word": "from"
+                },
+                {
+                    "end": 9.739999771118164,
+                    "start": 9.739999771118164,
+                    "word": "Cuba"
+                },
+                {
+                    "end": 11.640000343322754,
+                    "start": 9.899999618530273,
+                    "word": "and"
+                },
+                {
+                    "end": 12.760000228881836,
+                    "start": 11.640000343322754,
+                    "word": "the"
+                },
+                {
+                    "end": 12.760000228881836,
+                    "start": 12.760000228881836,
+                    "word": "girl"
+                },
+                {
+                    "end": 13.260000228881836,
+                    "start": 12.760000228881836,
+                    "word": "in"
+                },
+                {
+                    "end": 13.260000228881836,
+                    "start": 13.260000228881836,
+                    "word": "front"
+                },
+                {
+                    "end": 13.4399995803833,
+                    "start": 13.260000228881836,
+                    "word": "of"
+                },
+                {
+                    "end": 13.65999984741211,
+                    "start": 13.4399995803833,
+                    "word": "me"
+                },
+                {
+                    "end": 13.859999656677246,
+                    "start": 13.699999809265137,
+                    "word": "she"
+                },
+                {
+                    "end": 14.039999961853027,
+                    "start": 13.859999656677246,
+                    "word": "had"
+                },
+                {
+                    "end": 14.34000015258789,
+                    "start": 14.039999961853027,
+                    "word": "a"
+                },
+                {
+                    "end": 14.539999961853027,
+                    "start": 14.34000015258789,
+                    "word": "bottle"
+                },
+                {
+                    "end": 14.800000190734863,
+                    "start": 14.539999961853027,
+                    "word": "she"
+                },
+                {
+                    "end": 15.119999885559082,
+                    "start": 14.800000190734863,
+                    "word": "was"
+                },
+                {
+                    "end": 15.119999885559082,
+                    "start": 15.119999885559082,
+                    "word": "bringing"
+                },
+                {
+                    "end": 15.4399995803833,
+                    "start": 15.119999885559082,
+                    "word": "in"
+                },
+                {
+                    "end": 15.5600004196167,
+                    "start": 15.4399995803833,
+                    "word": "from"
+                },
+                {
+                    "end": 15.960000038146973,
+                    "start": 15.5600004196167,
+                    "word": "her"
+                },
+                {
+                    "end": 16.200000762939453,
+                    "start": 15.960000038146973,
+                    "word": "mother"
+                },
+                {
+                    "end": 16.459999084472656,
+                    "start": 16.200000762939453,
+                    "word": "in"
+                },
+                {
+                    "end": 16.459999084472656,
+                    "start": 16.459999084472656,
+                    "word": "law"
+                },
+                {
+                    "end": 16.899999618530273,
+                    "start": 16.6200008392334,
+                    "word": "and"
+                },
+                {
+                    "end": 17.239999771118164,
+                    "start": 16.899999618530273,
+                    "word": "they"
+                },
+                {
+                    "end": 17.479999542236328,
+                    "start": 17.239999771118164,
+                    "word": "found"
+                },
+                {
+                    "end": 18.1200008392334,
+                    "start": 17.520000457763672,
+                    "word": "that"
+                },
+                {
+                    "end": 18.1200008392334,
+                    "start": 18.1200008392334,
+                    "word": "bottle"
+                },
+                {
+                    "end": 18.3799991607666,
+                    "start": 18.1200008392334,
+                    "word": "in"
+                },
+                {
+                    "end": 18.600000381469727,
+                    "start": 18.3799991607666,
+                    "word": "her"
+                },
+                {
+                    "end": 19.18000030517578,
+                    "start": 18.600000381469727,
+                    "word": "bag"
+                },
+                {
+                    "end": 20.540000915527344,
+                    "start": 19.6200008392334,
+                    "word": "so"
+                },
+                {
+                    "end": 21.219999313354492,
+                    "start": 20.540000915527344,
+                    "word": "they"
+                },
+                {
+                    "end": 21.68000030517578,
+                    "start": 21.219999313354492,
+                    "word": "found"
+                },
+                {
+                    "end": 21.920000076293945,
+                    "start": 21.68000030517578,
+                    "word": "her"
+                },
+                {
+                    "end": 22.260000228881836,
+                    "start": 21.920000076293945,
+                    "word": "50"
+                },
+                {
+                    "end": 23.1200008392334,
+                    "start": 22.260000228881836,
+                    "word": "and"
+                },
+                {
+                    "end": 23.299999237060547,
+                    "start": 23.1200008392334,
+                    "word": "threw"
+                },
+                {
+                    "end": 23.5,
+                    "start": 23.299999237060547,
+                    "word": "it"
+                },
+                {
+                    "end": 23.639999389648438,
+                    "start": 23.5,
+                    "word": "over"
+                },
+                {
+                    "end": 23.8799991607666,
+                    "start": 23.639999389648438,
+                    "word": "the"
+                },
+                {
+                    "end": 24.139999389648438,
+                    "start": 23.8799991607666,
+                    "word": "side"
+                },
+                {
+                    "end": 24.360000610351562,
+                    "start": 24.139999389648438,
+                    "word": "of"
+                },
+                {
+                    "end": 24.639999389648438,
+                    "start": 24.360000610351562,
+                    "word": "the"
+                },
+                {
+                    "end": 24.760000228881836,
+                    "start": 24.639999389648438,
+                    "word": "boat"
+                },
+                {
+                    "end": 26.360000610351562,
+                    "start": 25.799999237060547,
+                    "word": "So"
+                },
+                {
+                    "end": 26.81999969482422,
+                    "start": 26.360000610351562,
+                    "word": "then"
+                },
+                {
+                    "end": 27.8799991607666,
+                    "start": 26.81999969482422,
+                    "word": "I"
+                },
+                {
+                    "end": 29.059999465942383,
+                    "start": 27.8799991607666,
+                    "word": "got"
+                },
+                {
+                    "end": 29.639999389648438,
+                    "start": 29.059999465942383,
+                    "word": "panicky"
+                },
+                {
+                    "end": 31.020000457763672,
+                    "start": 29.860000610351562,
+                    "word": "because"
+                },
+                {
+                    "end": 31.299999237060547,
+                    "start": 31.020000457763672,
+                    "word": "I"
+                },
+                {
+                    "end": 31.540000915527344,
+                    "start": 31.299999237060547,
+                    "word": "had"
+                },
+                {
+                    "end": 32.119998931884766,
+                    "start": 31.540000915527344,
+                    "word": "about"
+                },
+                {
+                    "end": 32.5,
+                    "start": 32.119998931884766,
+                    "word": "six"
+                },
+                {
+                    "end": 33.15999984741211,
+                    "start": 32.5,
+                    "word": "little"
+                },
+                {
+                    "end": 33.41999816894531,
+                    "start": 33.15999984741211,
+                    "word": "bottles"
+                },
+                {
+                    "end": 34.439998626708984,
+                    "start": 33.7400016784668,
+                    "word": "and"
+                },
+                {
+                    "end": 34.720001220703125,
+                    "start": 34.439998626708984,
+                    "word": "I"
+                },
+                {
+                    "end": 35.099998474121094,
+                    "start": 34.720001220703125,
+                    "word": "thought"
+                },
+                {
+                    "end": 35.41999816894531,
+                    "start": 35.20000076293945,
+                    "word": "I'll"
+                },
+                {
+                    "end": 35.68000030517578,
+                    "start": 35.41999816894531,
+                    "word": "have"
+                },
+                {
+                    "end": 35.91999816894531,
+                    "start": 35.68000030517578,
+                    "word": "to"
+                },
+                {
+                    "end": 36.08000183105469,
+                    "start": 35.91999816894531,
+                    "word": "stay"
+                },
+                {
+                    "end": 36.400001525878906,
+                    "start": 36.08000183105469,
+                    "word": "on"
+                },
+                {
+                    "end": 36.68000030517578,
+                    "start": 36.400001525878906,
+                    "word": "boat"
+                },
+                {
+                    "end": 37.2599983215332,
+                    "start": 36.68000030517578,
+                    "word": "and"
+                },
+                {
+                    "end": 37.279998779296875,
+                    "start": 37.2599983215332,
+                    "word": "wash"
+                },
+                {
+                    "end": 37.959999084472656,
+                    "start": 37.279998779296875,
+                    "word": "the"
+                },
+                {
+                    "end": 37.959999084472656,
+                    "start": 37.959999084472656,
+                    "word": "dishes"
+                },
+                {
+                    "end": 38.5,
+                    "start": 38.099998474121094,
+                    "word": "I"
+                },
+                {
+                    "end": 38.619998931884766,
+                    "start": 38.5,
+                    "word": "spent"
+                },
+                {
+                    "end": 38.84000015258789,
+                    "start": 38.619998931884766,
+                    "word": "all"
+                },
+                {
+                    "end": 39.060001373291016,
+                    "start": 38.84000015258789,
+                    "word": "my"
+                },
+                {
+                    "end": 39.279998779296875,
+                    "start": 39.060001373291016,
+                    "word": "money"
+                },
+                {
+                    "end": 39.720001220703125,
+                    "start": 39.279998779296875,
+                    "word": "down"
+                },
+                {
+                    "end": 40.400001525878906,
+                    "start": 39.720001220703125,
+                    "word": "there"
+                },
+                {
+                    "end": 40.880001068115234,
+                    "start": 40.459999084472656,
+                    "word": "and"
+                },
+                {
+                    "end": 40.880001068115234,
+                    "start": 40.880001068115234,
+                    "word": "I"
+                },
+                {
+                    "end": 40.959999084472656,
+                    "start": 40.880001068115234,
+                    "word": "was"
+                },
+                {
+                    "end": 41.279998779296875,
+                    "start": 40.959999084472656,
+                    "word": "coming"
+                },
+                {
+                    "end": 41.63999938964844,
+                    "start": 41.279998779296875,
+                    "word": "home"
+                },
+                {
+                    "end": 42.040000915527344,
+                    "start": 41.63999938964844,
+                    "word": "broke"
+                },
+                {
+                    "end": 44.2400016784668,
+                    "start": 43.68000030517578,
+                    "word": "So"
+                },
+                {
+                    "end": 44.79999923706055,
+                    "start": 44.2400016784668,
+                    "word": "the"
+                },
+                {
+                    "end": 45.20000076293945,
+                    "start": 44.79999923706055,
+                    "word": "doctors"
+                },
+                {
+                    "end": 45.400001525878906,
+                    "start": 45.20000076293945,
+                    "word": "are"
+                },
+                {
+                    "end": 45.68000030517578,
+                    "start": 45.400001525878906,
+                    "word": "not"
+                },
+                {
+                    "end": 45.86000061035156,
+                    "start": 45.68000030517578,
+                    "word": "allowed"
+                },
+                {
+                    "end": 46.34000015258789,
+                    "start": 45.86000061035156,
+                    "word": "to"
+                },
+                {
+                    "end": 46.36000061035156,
+                    "start": 46.34000015258789,
+                    "word": "touch"
+                },
+                {
+                    "end": 46.65999984741211,
+                    "start": 46.36000061035156,
+                    "word": "the"
+                },
+                {
+                    "end": 46.900001525878906,
+                    "start": 46.65999984741211,
+                    "word": "women"
+                },
+                {
+                    "end": 47.220001220703125,
+                    "start": 46.939998626708984,
+                    "word": "they"
+                },
+                {
+                    "end": 47.41999816894531,
+                    "start": 47.220001220703125,
+                    "word": "send"
+                },
+                {
+                    "end": 47.599998474121094,
+                    "start": 47.41999816894531,
+                    "word": "you"
+                },
+                {
+                    "end": 47.84000015258789,
+                    "start": 47.599998474121094,
+                    "word": "down"
+                },
+                {
+                    "end": 48.02000045776367,
+                    "start": 47.84000015258789,
+                    "word": "to"
+                },
+                {
+                    "end": 48.459999084472656,
+                    "start": 48.02000045776367,
+                    "word": "the"
+                },
+                {
+                    "end": 48.63999938964844,
+                    "start": 48.459999084472656,
+                    "word": "matron"
+                },
+                {
+                    "end": 50.52000045776367,
+                    "start": 50.040000915527344,
+                    "word": "So"
+                },
+                {
+                    "end": 51.0,
+                    "start": 50.52000045776367,
+                    "word": "when"
+                },
+                {
+                    "end": 51.15999984741211,
+                    "start": 51.0,
+                    "word": "he"
+                },
+                {
+                    "end": 51.439998626708984,
+                    "start": 51.15999984741211,
+                    "word": "went"
+                },
+                {
+                    "end": 52.08000183105469,
+                    "start": 51.439998626708984,
+                    "word": "to"
+                },
+                {
+                    "end": 52.08000183105469,
+                    "start": 52.08000183105469,
+                    "word": "examine"
+                },
+                {
+                    "end": 52.68000030517578,
+                    "start": 52.08000183105469,
+                    "word": "me"
+                },
+                {
+                    "end": 54.220001220703125,
+                    "start": 53.97999954223633,
+                    "word": "he"
+                },
+                {
+                    "end": 54.70000076293945,
+                    "start": 54.220001220703125,
+                    "word": "said"
+                },
+                {
+                    "end": 56.599998474121094,
+                    "start": 54.79999923706055,
+                    "word": "you're"
+                },
+                {
+                    "end": 56.720001220703125,
+                    "start": 56.599998474121094,
+                    "word": "a"
+                },
+                {
+                    "end": 57.15999984741211,
+                    "start": 56.720001220703125,
+                    "word": "very"
+                },
+                {
+                    "end": 57.2599983215332,
+                    "start": 57.15999984741211,
+                    "word": "sick"
+                },
+                {
+                    "end": 57.47999954223633,
+                    "start": 57.2599983215332,
+                    "word": "woman"
+                },
+                {
+                    "end": 57.779998779296875,
+                    "start": 57.560001373291016,
+                    "word": "you'd"
+                },
+                {
+                    "end": 57.86000061035156,
+                    "start": 57.779998779296875,
+                    "word": "better"
+                },
+                {
+                    "end": 58.040000915527344,
+                    "start": 57.86000061035156,
+                    "word": "go"
+                },
+                {
+                    "end": 58.279998779296875,
+                    "start": 58.040000915527344,
+                    "word": "down"
+                },
+                {
+                    "end": 58.400001525878906,
+                    "start": 58.279998779296875,
+                    "word": "to"
+                },
+                {
+                    "end": 58.599998474121094,
+                    "start": 58.400001525878906,
+                    "word": "the"
+                },
+                {
+                    "end": 58.939998626708984,
+                    "start": 58.599998474121094,
+                    "word": "matron"
+                }
+            ],
+            "task": "transcribe"
+        }
+    },
+    {
+        "chunk": 3,
+        "offset_seconds": 120.0,
+        "response": {
+            "duration": 60.0,
+            "language": "english",
+            "text": "nervous and upset that my pulse was going so fast and I couldn't talk and I was holding my coat around my stomach see so they wouldn't and I guess he thought I was pregnant see because the bottles all start to move to the front so he says oh like a sick woman you better go down to the matron and all I kept thinking about was oh they ever find those bottles I'll have to stay on ship a month to pay up for if you could they find you $50 a bottle I think I had eight and I was broke because I went down there a month and I spent my money so what happened and she didn't examine me she said what's the matter I said I'm so nervous I said don't",
+            "segments": [
+                {
+                    "id": 0,
+                    "avg_logprob": -0.3297928273677826,
+                    "compression_ratio": 1.6502732038497925,
+                    "end": 9.800000190734863,
+                    "no_speech_prob": 0.11120148003101349,
+                    "seek": 0,
+                    "start": 0.0,
+                    "temperature": 0.0,
+                    "text": " nervous and upset that my pulse was going so fast and I couldn't talk and I",
+                    "tokens": [
+                        50364,
+                        6296,
+                        293,
+                        8340,
+                        300,
+                        452,
+                        17709,
+                        390,
+                        516,
+                        370,
+                        2370,
+                        293,
+                        286,
+                        2809,
+                        380,
+                        751,
+                        293,
+                        286,
+                        50850
+                    ]
+                },
+                {
+                    "id": 1,
+                    "avg_logprob": -0.3297928273677826,
+                    "compression_ratio": 1.6502732038497925,
+                    "end": 14.960000038146973,
+                    "no_speech_prob": 0.11120148003101349,
+                    "seek": 0,
+                    "start": 9.800000190734863,
+                    "temperature": 0.0,
+                    "text": " was holding my coat around my stomach see so they wouldn't and I guess he",
+                    "tokens": [
+                        50850,
+                        390,
+                        5061,
+                        452,
+                        10690,
+                        926,
+                        452,
+                        9665,
+                        536,
+                        370,
+                        436,
+                        2759,
+                        380,
+                        293,
+                        286,
+                        2041,
+                        415,
+                        51106
+                    ]
+                },
+                {
+                    "id": 2,
+                    "avg_logprob": -0.3297928273677826,
+                    "compression_ratio": 1.6502732038497925,
+                    "end": 20.8799991607666,
+                    "no_speech_prob": 0.11120148003101349,
+                    "seek": 0,
+                    "start": 14.960000038146973,
+                    "temperature": 0.0,
+                    "text": " thought I was pregnant see because the bottles all start to move to the front",
+                    "tokens": [
+                        51106,
+                        1194,
+                        286,
+                        390,
+                        10435,
+                        536,
+                        570,
+                        264,
+                        15923,
+                        439,
+                        722,
+                        281,
+                        1286,
+                        281,
+                        264,
+                        1868,
+                        51480
+                    ]
+                },
+                {
+                    "id": 3,
+                    "avg_logprob": -0.3297928273677826,
+                    "compression_ratio": 1.6502732038497925,
+                    "end": 27.860000610351562,
+                    "no_speech_prob": 0.11120148003101349,
+                    "seek": 0,
+                    "start": 23.040000915527344,
+                    "temperature": 0.0,
+                    "text": " so he says oh like a sick woman you better go down to the matron and all I",
+                    "tokens": [
+                        51488,
+                        370,
+                        415,
+                        1619,
+                        1954,
+                        411,
+                        257,
+                        4998,
+                        3059,
+                        291,
+                        1101,
+                        352,
+                        760,
+                        281,
+                        264,
+                        3803,
+                        2044,
+                        293,
+                        439,
+                        286,
+                        51746
+                    ]
+                },
+                {
+                    "id": 4,
+                    "avg_logprob": -0.42514657974243164,
+                    "compression_ratio": 1.3795620203018188,
+                    "end": 33.02000045776367,
+                    "no_speech_prob": 0.07471523433923721,
+                    "seek": 2786,
+                    "start": 27.860000610351562,
+                    "temperature": 0.0,
+                    "text": " kept thinking about was oh they ever find those bottles I'll have to stay on",
+                    "tokens": [
+                        50364,
+                        4305,
+                        1953,
+                        466,
+                        390,
+                        1954,
+                        436,
+                        1562,
+                        915,
+                        729,
+                        15923,
+                        286,
+                        603,
+                        362,
+                        281,
+                        1754,
+                        322,
+                        50614
+                    ]
+                },
+                {
+                    "id": 5,
+                    "avg_logprob": -0.42514657974243164,
+                    "compression_ratio": 1.3795620203018188,
+                    "end": 39.52000045776367,
+                    "no_speech_prob": 0.07471523433923721,
+                    "seek": 2786,
+                    "start": 33.02000045776367,
+                    "temperature": 0.0,
+                    "text": " ship a month to pay up for if you could they find you $50 a bottle I think I had",
+                    "tokens": [
+                        50614,
+                        5374,
+                        257,
+                        1618,
+                        281,
+                        1689,
+                        493,
+                        337,
+                        498,
+                        291,
+                        727,
+                        436,
+                        915,
+                        291,
+                        1848,
+                        2803,
+                        257,
+                        7817,
+                        286,
+                        519,
+                        286,
+                        276,
+                        345,
+                        50946
+                    ]
+                },
+                {
+                    "id": 6,
+                    "avg_logprob": -0.42514657974243164,
+                    "compression_ratio": 1.3795620203018188,
+                    "end": 42.58000183105469,
+                    "no_speech_prob": 0.07471523433923721,
+                    "seek": 2786,
+                    "start": 39.52000045776367,
+                    "temperature": 0.0,
+                    "text": " eight and I was broke because I",
+                    "tokens": [
+                        50946,
+                        3180,
+                        293,
+                        286,
+                        390,
+                        6902,
+                        570,
+                        286,
+                        51166
+                    ]
+                },
+                {
+                    "id": 7,
+                    "avg_logprob": -0.49080130457878113,
+                    "compression_ratio": 1.432692289352417,
+                    "end": 54.619998931884766,
+                    "no_speech_prob": 0.07150837033987045,
+                    "seek": 4258,
+                    "start": 42.58000183105469,
+                    "temperature": 0.0,
+                    "text": " went down there a month and I spent my money so what happened and she didn't",
+                    "tokens": [
+                        50364,
+                        1437,
+                        760,
+                        456,
+                        257,
+                        1618,
+                        293,
+                        286,
+                        4418,
+                        452,
+                        1460,
+                        370,
+                        437,
+                        2011,
+                        293,
+                        750,
+                        994,
+                        380,
+                        50962
+                    ]
+                },
+                {
+                    "id": 8,
+                    "avg_logprob": -0.49080130457878113,
+                    "compression_ratio": 1.432692289352417,
+                    "end": 59.97999954223633,
+                    "no_speech_prob": 0.07150837033987045,
+                    "seek": 4258,
+                    "start": 54.619998931884766,
+                    "temperature": 0.0,
+                    "text": " examine me she said what's the matter I said I'm so nervous I said don't",
+                    "tokens": [
+                        50962,
+                        17496,
+                        385,
+                        750,
+                        848,
+                        437,
+                        311,
+                        264,
+                        1871,
+                        286,
+                        848,
+                        286,
+                        478,
+                        370,
+                        297,
+                        1978,
+                        563,
+                        286,
+                        848,
+                        500,
+                        380,
+                        51346
+                    ]
+                }
+            ],
+            "usage": {
+                "seconds": 60.0,
+                "type": "duration"
+            },
+            "words": [
+                {
+                    "end": 0.46000000834465027,
+                    "start": 0.0,
+                    "word": "nervous"
+                },
+                {
+                    "end": 1.1200000047683716,
+                    "start": 0.46000000834465027,
+                    "word": "and"
+                },
+                {
+                    "end": 1.1200000047683716,
+                    "start": 1.1200000047683716,
+                    "word": "upset"
+                },
+                {
+                    "end": 1.399999976158142,
+                    "start": 1.1200000047683716,
+                    "word": "that"
+                },
+                {
+                    "end": 2.0199999809265137,
+                    "start": 1.399999976158142,
+                    "word": "my"
+                },
+                {
+                    "end": 2.0199999809265137,
+                    "start": 2.0199999809265137,
+                    "word": "pulse"
+                },
+                {
+                    "end": 2.299999952316284,
+                    "start": 2.0199999809265137,
+                    "word": "was"
+                },
+                {
+                    "end": 2.640000104904175,
+                    "start": 2.299999952316284,
+                    "word": "going"
+                },
+                {
+                    "end": 3.0999999046325684,
+                    "start": 2.640000104904175,
+                    "word": "so"
+                },
+                {
+                    "end": 3.6600000858306885,
+                    "start": 3.0999999046325684,
+                    "word": "fast"
+                },
+                {
+                    "end": 5.380000114440918,
+                    "start": 3.6600000858306885,
+                    "word": "and"
+                },
+                {
+                    "end": 6.300000190734863,
+                    "start": 5.380000114440918,
+                    "word": "I"
+                },
+                {
+                    "end": 6.5,
+                    "start": 6.300000190734863,
+                    "word": "couldn't"
+                },
+                {
+                    "end": 7.179999828338623,
+                    "start": 6.5,
+                    "word": "talk"
+                },
+                {
+                    "end": 9.579999923706055,
+                    "start": 7.179999828338623,
+                    "word": "and"
+                },
+                {
+                    "end": 9.800000190734863,
+                    "start": 9.579999923706055,
+                    "word": "I"
+                },
+                {
+                    "end": 10.039999961853027,
+                    "start": 9.800000190734863,
+                    "word": "was"
+                },
+                {
+                    "end": 10.399999618530273,
+                    "start": 10.039999961853027,
+                    "word": "holding"
+                },
+                {
+                    "end": 10.779999732971191,
+                    "start": 10.399999618530273,
+                    "word": "my"
+                },
+                {
+                    "end": 11.0600004196167,
+                    "start": 10.779999732971191,
+                    "word": "coat"
+                },
+                {
+                    "end": 11.5600004196167,
+                    "start": 11.0600004196167,
+                    "word": "around"
+                },
+                {
+                    "end": 12.380000114440918,
+                    "start": 11.5600004196167,
+                    "word": "my"
+                },
+                {
+                    "end": 12.380000114440918,
+                    "start": 12.380000114440918,
+                    "word": "stomach"
+                },
+                {
+                    "end": 12.84000015258789,
+                    "start": 12.380000114440918,
+                    "word": "see"
+                },
+                {
+                    "end": 13.180000305175781,
+                    "start": 12.84000015258789,
+                    "word": "so"
+                },
+                {
+                    "end": 13.600000381469727,
+                    "start": 13.180000305175781,
+                    "word": "they"
+                },
+                {
+                    "end": 13.859999656677246,
+                    "start": 13.600000381469727,
+                    "word": "wouldn't"
+                },
+                {
+                    "end": 14.359999656677246,
+                    "start": 13.859999656677246,
+                    "word": "and"
+                },
+                {
+                    "end": 14.579999923706055,
+                    "start": 14.359999656677246,
+                    "word": "I"
+                },
+                {
+                    "end": 14.739999771118164,
+                    "start": 14.579999923706055,
+                    "word": "guess"
+                },
+                {
+                    "end": 14.960000038146973,
+                    "start": 14.739999771118164,
+                    "word": "he"
+                },
+                {
+                    "end": 15.140000343322754,
+                    "start": 14.960000038146973,
+                    "word": "thought"
+                },
+                {
+                    "end": 15.300000190734863,
+                    "start": 15.140000343322754,
+                    "word": "I"
+                },
+                {
+                    "end": 15.539999961853027,
+                    "start": 15.300000190734863,
+                    "word": "was"
+                },
+                {
+                    "end": 15.960000038146973,
+                    "start": 15.539999961853027,
+                    "word": "pregnant"
+                },
+                {
+                    "end": 16.860000610351562,
+                    "start": 15.960000038146973,
+                    "word": "see"
+                },
+                {
+                    "end": 17.579999923706055,
+                    "start": 16.860000610351562,
+                    "word": "because"
+                },
+                {
+                    "end": 18.040000915527344,
+                    "start": 17.579999923706055,
+                    "word": "the"
+                },
+                {
+                    "end": 18.260000228881836,
+                    "start": 18.040000915527344,
+                    "word": "bottles"
+                },
+                {
+                    "end": 19.079999923706055,
+                    "start": 18.260000228881836,
+                    "word": "all"
+                },
+                {
+                    "end": 19.34000015258789,
+                    "start": 19.079999923706055,
+                    "word": "start"
+                },
+                {
+                    "end": 19.600000381469727,
+                    "start": 19.34000015258789,
+                    "word": "to"
+                },
+                {
+                    "end": 19.760000228881836,
+                    "start": 19.600000381469727,
+                    "word": "move"
+                },
+                {
+                    "end": 19.959999084472656,
+                    "start": 19.760000228881836,
+                    "word": "to"
+                },
+                {
+                    "end": 20.239999771118164,
+                    "start": 19.959999084472656,
+                    "word": "the"
+                },
+                {
+                    "end": 20.8799991607666,
+                    "start": 20.239999771118164,
+                    "word": "front"
+                },
+                {
+                    "end": 23.600000381469727,
+                    "start": 23.040000915527344,
+                    "word": "so"
+                },
+                {
+                    "end": 23.81999969482422,
+                    "start": 23.600000381469727,
+                    "word": "he"
+                },
+                {
+                    "end": 24.0,
+                    "start": 23.81999969482422,
+                    "word": "says"
+                },
+                {
+                    "end": 24.299999237060547,
+                    "start": 24.0,
+                    "word": "oh"
+                },
+                {
+                    "end": 24.979999542236328,
+                    "start": 24.299999237060547,
+                    "word": "like"
+                },
+                {
+                    "end": 25.200000762939453,
+                    "start": 24.979999542236328,
+                    "word": "a"
+                },
+                {
+                    "end": 25.399999618530273,
+                    "start": 25.200000762939453,
+                    "word": "sick"
+                },
+                {
+                    "end": 25.579999923706055,
+                    "start": 25.399999618530273,
+                    "word": "woman"
+                },
+                {
+                    "end": 25.81999969482422,
+                    "start": 25.579999923706055,
+                    "word": "you"
+                },
+                {
+                    "end": 25.8799991607666,
+                    "start": 25.81999969482422,
+                    "word": "better"
+                },
+                {
+                    "end": 26.079999923706055,
+                    "start": 25.8799991607666,
+                    "word": "go"
+                },
+                {
+                    "end": 26.299999237060547,
+                    "start": 26.079999923706055,
+                    "word": "down"
+                },
+                {
+                    "end": 26.420000076293945,
+                    "start": 26.299999237060547,
+                    "word": "to"
+                },
+                {
+                    "end": 26.799999237060547,
+                    "start": 26.420000076293945,
+                    "word": "the"
+                },
+                {
+                    "end": 26.8799991607666,
+                    "start": 26.799999237060547,
+                    "word": "matron"
+                },
+                {
+                    "end": 27.479999542236328,
+                    "start": 26.8799991607666,
+                    "word": "and"
+                },
+                {
+                    "end": 27.700000762939453,
+                    "start": 27.479999542236328,
+                    "word": "all"
+                },
+                {
+                    "end": 27.860000610351562,
+                    "start": 27.700000762939453,
+                    "word": "I"
+                },
+                {
+                    "end": 27.979999542236328,
+                    "start": 27.860000610351562,
+                    "word": "kept"
+                },
+                {
+                    "end": 28.299999237060547,
+                    "start": 27.979999542236328,
+                    "word": "thinking"
+                },
+                {
+                    "end": 28.719999313354492,
+                    "start": 28.299999237060547,
+                    "word": "about"
+                },
+                {
+                    "end": 29.239999771118164,
+                    "start": 28.719999313354492,
+                    "word": "was"
+                },
+                {
+                    "end": 29.84000015258789,
+                    "start": 29.239999771118164,
+                    "word": "oh"
+                },
+                {
+                    "end": 30.040000915527344,
+                    "start": 29.84000015258789,
+                    "word": "they"
+                },
+                {
+                    "end": 30.3799991607666,
+                    "start": 30.040000915527344,
+                    "word": "ever"
+                },
+                {
+                    "end": 30.6200008392334,
+                    "start": 30.3799991607666,
+                    "word": "find"
+                },
+                {
+                    "end": 31.420000076293945,
+                    "start": 30.6200008392334,
+                    "word": "those"
+                },
+                {
+                    "end": 31.420000076293945,
+                    "start": 31.420000076293945,
+                    "word": "bottles"
+                },
+                {
+                    "end": 32.2599983215332,
+                    "start": 31.420000076293945,
+                    "word": "I'll"
+                },
+                {
+                    "end": 32.400001525878906,
+                    "start": 32.2599983215332,
+                    "word": "have"
+                },
+                {
+                    "end": 32.720001220703125,
+                    "start": 32.400001525878906,
+                    "word": "to"
+                },
+                {
+                    "end": 32.7400016784668,
+                    "start": 32.720001220703125,
+                    "word": "stay"
+                },
+                {
+                    "end": 33.02000045776367,
+                    "start": 32.7400016784668,
+                    "word": "on"
+                },
+                {
+                    "end": 33.220001220703125,
+                    "start": 33.02000045776367,
+                    "word": "ship"
+                },
+                {
+                    "end": 33.70000076293945,
+                    "start": 33.220001220703125,
+                    "word": "a"
+                },
+                {
+                    "end": 33.70000076293945,
+                    "start": 33.70000076293945,
+                    "word": "month"
+                },
+                {
+                    "end": 33.959999084472656,
+                    "start": 33.70000076293945,
+                    "word": "to"
+                },
+                {
+                    "end": 34.099998474121094,
+                    "start": 33.959999084472656,
+                    "word": "pay"
+                },
+                {
+                    "end": 34.41999816894531,
+                    "start": 34.099998474121094,
+                    "word": "up"
+                },
+                {
+                    "end": 34.86000061035156,
+                    "start": 34.41999816894531,
+                    "word": "for"
+                },
+                {
+                    "end": 35.2400016784668,
+                    "start": 34.86000061035156,
+                    "word": "if"
+                },
+                {
+                    "end": 35.47999954223633,
+                    "start": 35.2400016784668,
+                    "word": "you"
+                },
+                {
+                    "end": 35.63999938964844,
+                    "start": 35.47999954223633,
+                    "word": "could"
+                },
+                {
+                    "end": 35.900001525878906,
+                    "start": 35.63999938964844,
+                    "word": "they"
+                },
+                {
+                    "end": 36.18000030517578,
+                    "start": 35.900001525878906,
+                    "word": "find"
+                },
+                {
+                    "end": 36.34000015258789,
+                    "start": 36.18000030517578,
+                    "word": "you"
+                },
+                {
+                    "end": 36.63999938964844,
+                    "start": 36.34000015258789,
+                    "word": "50"
+                },
+                {
+                    "end": 37.5,
+                    "start": 36.63999938964844,
+                    "word": "a"
+                },
+                {
+                    "end": 37.5,
+                    "start": 37.5,
+                    "word": "bottle"
+                },
+                {
+                    "end": 38.97999954223633,
+                    "start": 37.5,
+                    "word": "I"
+                },
+                {
+                    "end": 39.13999938964844,
+                    "start": 38.97999954223633,
+                    "word": "think"
+                },
+                {
+                    "end": 39.380001068115234,
+                    "start": 39.13999938964844,
+                    "word": "I"
+                },
+                {
+                    "end": 39.52000045776367,
+                    "start": 39.380001068115234,
+                    "word": "had"
+                },
+                {
+                    "end": 39.86000061035156,
+                    "start": 39.52000045776367,
+                    "word": "eight"
+                },
+                {
+                    "end": 40.65999984741211,
+                    "start": 39.86000061035156,
+                    "word": "and"
+                },
+                {
+                    "end": 40.79999923706055,
+                    "start": 40.65999984741211,
+                    "word": "I"
+                },
+                {
+                    "end": 41.040000915527344,
+                    "start": 40.79999923706055,
+                    "word": "was"
+                },
+                {
+                    "end": 41.34000015258789,
+                    "start": 41.040000915527344,
+                    "word": "broke"
+                },
+                {
+                    "end": 41.7599983215332,
+                    "start": 41.34000015258789,
+                    "word": "because"
+                },
+                {
+                    "end": 42.58000183105469,
+                    "start": 41.7599983215332,
+                    "word": "I"
+                },
+                {
+                    "end": 43.31999969482422,
+                    "start": 42.58000183105469,
+                    "word": "went"
+                },
+                {
+                    "end": 43.79999923706055,
+                    "start": 43.31999969482422,
+                    "word": "down"
+                },
+                {
+                    "end": 44.099998474121094,
+                    "start": 43.79999923706055,
+                    "word": "there"
+                },
+                {
+                    "end": 44.5,
+                    "start": 44.099998474121094,
+                    "word": "a"
+                },
+                {
+                    "end": 44.540000915527344,
+                    "start": 44.5,
+                    "word": "month"
+                },
+                {
+                    "end": 44.70000076293945,
+                    "start": 44.540000915527344,
+                    "word": "and"
+                },
+                {
+                    "end": 45.0,
+                    "start": 44.70000076293945,
+                    "word": "I"
+                },
+                {
+                    "end": 45.099998474121094,
+                    "start": 45.0,
+                    "word": "spent"
+                },
+                {
+                    "end": 45.36000061035156,
+                    "start": 45.099998474121094,
+                    "word": "my"
+                },
+                {
+                    "end": 45.7400016784668,
+                    "start": 45.36000061035156,
+                    "word": "money"
+                },
+                {
+                    "end": 47.0,
+                    "start": 45.7400016784668,
+                    "word": "so"
+                },
+                {
+                    "end": 50.5,
+                    "start": 47.0,
+                    "word": "what"
+                },
+                {
+                    "end": 50.91999816894531,
+                    "start": 50.5,
+                    "word": "happened"
+                },
+                {
+                    "end": 52.540000915527344,
+                    "start": 50.91999816894531,
+                    "word": "and"
+                },
+                {
+                    "end": 54.18000030517578,
+                    "start": 52.540000915527344,
+                    "word": "she"
+                },
+                {
+                    "end": 54.619998931884766,
+                    "start": 54.18000030517578,
+                    "word": "didn't"
+                },
+                {
+                    "end": 55.18000030517578,
+                    "start": 54.619998931884766,
+                    "word": "examine"
+                },
+                {
+                    "end": 55.70000076293945,
+                    "start": 55.18000030517578,
+                    "word": "me"
+                },
+                {
+                    "end": 56.7400016784668,
+                    "start": 55.70000076293945,
+                    "word": "she"
+                },
+                {
+                    "end": 57.29999923706055,
+                    "start": 56.7400016784668,
+                    "word": "said"
+                },
+                {
+                    "end": 58.08000183105469,
+                    "start": 57.29999923706055,
+                    "word": "what's"
+                },
+                {
+                    "end": 58.13999938964844,
+                    "start": 58.08000183105469,
+                    "word": "the"
+                },
+                {
+                    "end": 58.29999923706055,
+                    "start": 58.13999938964844,
+                    "word": "matter"
+                },
+                {
+                    "end": 58.619998931884766,
+                    "start": 58.29999923706055,
+                    "word": "I"
+                },
+                {
+                    "end": 58.7400016784668,
+                    "start": 58.619998931884766,
+                    "word": "said"
+                },
+                {
+                    "end": 58.900001525878906,
+                    "start": 58.7400016784668,
+                    "word": "I'm"
+                },
+                {
+                    "end": 59.2400016784668,
+                    "start": 58.900001525878906,
+                    "word": "so"
+                },
+                {
+                    "end": 59.52000045776367,
+                    "start": 59.2400016784668,
+                    "word": "nervous"
+                },
+                {
+                    "end": 59.84000015258789,
+                    "start": 59.52000045776367,
+                    "word": "I"
+                },
+                {
+                    "end": 59.939998626708984,
+                    "start": 59.84000015258789,
+                    "word": "said"
+                },
+                {
+                    "end": 59.97999954223633,
+                    "start": 59.939998626708984,
+                    "word": "don't"
+                }
+            ],
+            "task": "transcribe"
+        }
+    },
+    {
+        "chunk": 4,
+        "offset_seconds": 180.0,
+        "response": {
+            "duration": 23.6200008392334,
+            "language": "english",
+            "text": "doctors they're fooling around I said my friend in front they threw the bottle overboard and I got all nervous and upset and she says well I'll give you a pill and you calm down but I would never bring liquor in again after that I wouldn't go through that again for no souvenirs",
+            "segments": [
+                {
+                    "id": 0,
+                    "avg_logprob": -0.30457669496536255,
+                    "compression_ratio": 1.5977011919021606,
+                    "end": 5.940000057220459,
+                    "no_speech_prob": 0.035620685666799545,
+                    "seek": 0,
+                    "start": 0.0,
+                    "temperature": 0.0,
+                    "text": " doctors they're fooling around I said my friend in front they threw the bottle",
+                    "tokens": [
+                        50364,
+                        8778,
+                        436,
+                        434,
+                        7979,
+                        278,
+                        926,
+                        286,
+                        848,
+                        452,
+                        1277,
+                        294,
+                        1868,
+                        436,
+                        11918,
+                        264,
+                        7817,
+                        50661
+                    ]
+                },
+                {
+                    "id": 1,
+                    "avg_logprob": -0.30457669496536255,
+                    "compression_ratio": 1.5977011919021606,
+                    "end": 11.880000114440918,
+                    "no_speech_prob": 0.035620685666799545,
+                    "seek": 0,
+                    "start": 5.980000019073486,
+                    "temperature": 0.0,
+                    "text": " overboard and I got all nervous and upset and she says well I'll give you a",
+                    "tokens": [
+                        50661,
+                        49480,
+                        293,
+                        286,
+                        658,
+                        439,
+                        6296,
+                        293,
+                        8340,
+                        293,
+                        750,
+                        1619,
+                        731,
+                        286,
+                        603,
+                        976,
+                        291,
+                        257,
+                        50937
+                    ]
+                },
+                {
+                    "id": 2,
+                    "avg_logprob": -0.30457669496536255,
+                    "compression_ratio": 1.5977011919021606,
+                    "end": 19.3799991607666,
+                    "no_speech_prob": 0.035620685666799545,
+                    "seek": 0,
+                    "start": 11.880000114440918,
+                    "temperature": 0.0,
+                    "text": " pill and you calm down but I would never bring liquor in again after that I",
+                    "tokens": [
+                        50937,
+                        8100,
+                        293,
+                        291,
+                        7151,
+                        760,
+                        457,
+                        286,
+                        576,
+                        1128,
+                        1565,
+                        29162,
+                        294,
+                        797,
+                        934,
+                        300,
+                        286,
+                        51324
+                    ]
+                },
+                {
+                    "id": 3,
+                    "avg_logprob": -0.30457669496536255,
+                    "compression_ratio": 1.5977011919021606,
+                    "end": 22.139999389648438,
+                    "no_speech_prob": 0.035620685666799545,
+                    "seek": 0,
+                    "start": 19.3799991607666,
+                    "temperature": 0.0,
+                    "text": " wouldn't go through that again for no souvenirs",
+                    "tokens": [
+                        51324,
+                        2759,
+                        380,
+                        352,
+                        807,
+                        300,
+                        797,
+                        337,
+                        572,
+                        46509,
+                        12983,
+                        51565
+                    ]
+                }
+            ],
+            "usage": {
+                "seconds": 24.0,
+                "type": "duration"
+            },
+            "words": [
+                {
+                    "end": 0.9800000190734863,
+                    "start": 0.0,
+                    "word": "doctors"
+                },
+                {
+                    "end": 1.6799999475479126,
+                    "start": 0.9800000190734863,
+                    "word": "they're"
+                },
+                {
+                    "end": 1.8600000143051147,
+                    "start": 1.6799999475479126,
+                    "word": "fooling"
+                },
+                {
+                    "end": 2.180000066757202,
+                    "start": 1.8600000143051147,
+                    "word": "around"
+                },
+                {
+                    "end": 2.4600000381469727,
+                    "start": 2.180000066757202,
+                    "word": "I"
+                },
+                {
+                    "end": 2.700000047683716,
+                    "start": 2.4600000381469727,
+                    "word": "said"
+                },
+                {
+                    "end": 3.299999952316284,
+                    "start": 2.700000047683716,
+                    "word": "my"
+                },
+                {
+                    "end": 3.740000009536743,
+                    "start": 3.299999952316284,
+                    "word": "friend"
+                },
+                {
+                    "end": 4.119999885559082,
+                    "start": 3.740000009536743,
+                    "word": "in"
+                },
+                {
+                    "end": 4.340000152587891,
+                    "start": 4.119999885559082,
+                    "word": "front"
+                },
+                {
+                    "end": 5.260000228881836,
+                    "start": 4.340000152587891,
+                    "word": "they"
+                },
+                {
+                    "end": 5.400000095367432,
+                    "start": 5.260000228881836,
+                    "word": "threw"
+                },
+                {
+                    "end": 5.940000057220459,
+                    "start": 5.400000095367432,
+                    "word": "the"
+                },
+                {
+                    "end": 5.940000057220459,
+                    "start": 5.940000057220459,
+                    "word": "bottle"
+                },
+                {
+                    "end": 6.579999923706055,
+                    "start": 5.980000019073486,
+                    "word": "overboard"
+                },
+                {
+                    "end": 6.820000171661377,
+                    "start": 6.579999923706055,
+                    "word": "and"
+                },
+                {
+                    "end": 6.960000038146973,
+                    "start": 6.820000171661377,
+                    "word": "I"
+                },
+                {
+                    "end": 7.099999904632568,
+                    "start": 6.960000038146973,
+                    "word": "got"
+                },
+                {
+                    "end": 7.420000076293945,
+                    "start": 7.099999904632568,
+                    "word": "all"
+                },
+                {
+                    "end": 7.699999809265137,
+                    "start": 7.420000076293945,
+                    "word": "nervous"
+                },
+                {
+                    "end": 8.4399995803833,
+                    "start": 7.699999809265137,
+                    "word": "and"
+                },
+                {
+                    "end": 8.4399995803833,
+                    "start": 8.4399995803833,
+                    "word": "upset"
+                },
+                {
+                    "end": 9.739999771118164,
+                    "start": 8.4399995803833,
+                    "word": "and"
+                },
+                {
+                    "end": 10.039999961853027,
+                    "start": 9.739999771118164,
+                    "word": "she"
+                },
+                {
+                    "end": 10.260000228881836,
+                    "start": 10.039999961853027,
+                    "word": "says"
+                },
+                {
+                    "end": 10.579999923706055,
+                    "start": 10.260000228881836,
+                    "word": "well"
+                },
+                {
+                    "end": 11.15999984741211,
+                    "start": 10.579999923706055,
+                    "word": "I'll"
+                },
+                {
+                    "end": 11.319999694824219,
+                    "start": 11.15999984741211,
+                    "word": "give"
+                },
+                {
+                    "end": 11.460000038146973,
+                    "start": 11.319999694824219,
+                    "word": "you"
+                },
+                {
+                    "end": 11.880000114440918,
+                    "start": 11.460000038146973,
+                    "word": "a"
+                },
+                {
+                    "end": 11.880000114440918,
+                    "start": 11.880000114440918,
+                    "word": "pill"
+                },
+                {
+                    "end": 12.119999885559082,
+                    "start": 11.880000114440918,
+                    "word": "and"
+                },
+                {
+                    "end": 12.34000015258789,
+                    "start": 12.119999885559082,
+                    "word": "you"
+                },
+                {
+                    "end": 12.65999984741211,
+                    "start": 12.34000015258789,
+                    "word": "calm"
+                },
+                {
+                    "end": 13.279999732971191,
+                    "start": 12.65999984741211,
+                    "word": "down"
+                },
+                {
+                    "end": 16.780000686645508,
+                    "start": 13.279999732971191,
+                    "word": "but"
+                },
+                {
+                    "end": 16.860000610351562,
+                    "start": 16.780000686645508,
+                    "word": "I"
+                },
+                {
+                    "end": 17.059999465942383,
+                    "start": 16.860000610351562,
+                    "word": "would"
+                },
+                {
+                    "end": 17.239999771118164,
+                    "start": 17.059999465942383,
+                    "word": "never"
+                },
+                {
+                    "end": 17.559999465942383,
+                    "start": 17.239999771118164,
+                    "word": "bring"
+                },
+                {
+                    "end": 17.84000015258789,
+                    "start": 17.559999465942383,
+                    "word": "liquor"
+                },
+                {
+                    "end": 18.100000381469727,
+                    "start": 17.84000015258789,
+                    "word": "in"
+                },
+                {
+                    "end": 18.360000610351562,
+                    "start": 18.100000381469727,
+                    "word": "again"
+                },
+                {
+                    "end": 18.719999313354492,
+                    "start": 18.360000610351562,
+                    "word": "after"
+                },
+                {
+                    "end": 19.15999984741211,
+                    "start": 18.719999313354492,
+                    "word": "that"
+                },
+                {
+                    "end": 19.3799991607666,
+                    "start": 19.15999984741211,
+                    "word": "I"
+                },
+                {
+                    "end": 19.520000457763672,
+                    "start": 19.3799991607666,
+                    "word": "wouldn't"
+                },
+                {
+                    "end": 19.780000686645508,
+                    "start": 19.520000457763672,
+                    "word": "go"
+                },
+                {
+                    "end": 19.940000534057617,
+                    "start": 19.780000686645508,
+                    "word": "through"
+                },
+                {
+                    "end": 20.239999771118164,
+                    "start": 19.940000534057617,
+                    "word": "that"
+                },
+                {
+                    "end": 20.639999389648438,
+                    "start": 20.239999771118164,
+                    "word": "again"
+                },
+                {
+                    "end": 21.18000030517578,
+                    "start": 20.639999389648438,
+                    "word": "for"
+                },
+                {
+                    "end": 21.459999084472656,
+                    "start": 21.18000030517578,
+                    "word": "no"
+                },
+                {
+                    "end": 22.139999389648438,
+                    "start": 21.459999084472656,
+                    "word": "souvenirs"
+                }
+            ],
+            "task": "transcribe"
+        }
+    }
+]

@@ -1,0 +1,18 @@
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Local source recordings and reference material
+/audio/
+/reference/
+
+# Intermediate notebook copies
+/stt_original.ipynb
+/whisper_stt_public.ipynb

@@ -1,0 +1,5 @@
+Validation group,Checks,Passed,Failed
+Audio chunking,8,8,0
+Segment-level timestamps,5,5,0
+Word-level timestamps,5,5,0
+Multi-format exports,13,13,0
