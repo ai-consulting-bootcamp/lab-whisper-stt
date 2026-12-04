@@ -5,7 +5,7 @@ Workflow: audio file → (chunks) → Whisper API → transcript with timestamps
 
 - Notebook with all code and observations: [whisper_stt.ipynb](./whisper_stt.ipynb)
 - Screenshots of each run: [proof_images/](./proof_images/)
-- Audio source: (add the link or file name; the audio itself is not in git)
+- Audio source: `NY045.mp3`, "New York: smuggling liquor" from the DARE audio samples: https://dare.wisc.edu/audio/new-york-smuggling-liquor/ (the audio itself is not in git; the page also has the story text that I use as a reference transcript)
 - Exports: (add links to the `.txt`, `.srt` and `.json` files in `outputs/` when they exist)
 
 ## 1. Lab goal and file changed
@@ -19,11 +19,42 @@ Result: `shutil.which("ffmpeg")` printed the path to `ffmpeg.exe`, and the folde
 
 ![Step 1 output: ffmpeg found and folders created](proof_images/step1_setup.png)
 
-Run: Step 2 code cell in `whisper_stt.ipynb`. I loaded `audio/NY045.mp3`, a sample recording from the DARE audio page (https://dare.wisc.edu/audio/), with `AudioSegment.from_file`, and printed its properties. The audio file itself is not in git (`audio/` is in `.gitignore`). This step makes no API call, so it cost nothing.
+Run: Step 2 code cell in `whisper_stt.ipynb`. I loaded `audio/NY045.mp3`, the DARE sample "New York: smuggling liquor" (https://dare.wisc.edu/audio/new-york-smuggling-liquor/), with `AudioSegment.from_file`, and printed its properties. The audio file itself is not in git (`audio/` is in `.gitignore`). This step makes no API call, so it cost nothing.
 
 Result: the file exists and loads without an error. It is 203.624 seconds long (about 3 min 24 s), has 2 channels and a frame rate of 44,100 Hz, and its size is 3.107 MB. Whisper accepts files up to 25 MB, so this file does not need chunking for a basic transcription. It is also too short for the lab's 10-minute chunks, so in Step 6 I will use a smaller chunk length.
 
 ![Step 2 output: audio properties](proof_images/step2_audio.png)
+
+Run: Step 3 code cell in `whisper_stt.ipynb`. I cut the first 30 seconds of `NY045.mp3` with `audio[:30_000]`, exported them as `chunks/sample_30s.mp3`, and sent that file to `client.audio.transcriptions.create(model="whisper-1", file=f)` without a prompt. I ran the paid call once, on the 30-second slice only, to keep the cost low. Then I printed `result.text` and `result`.
+
+Result: the call worked and returned a transcript of the speaker, who talks about a trip to Cuba during Prohibition, a ship that was stopped in Atlantic City, and a crew that had ripped the walls. The response is a `Transcription` object with `text`, `usage=UsageDuration(seconds=30.0)`, and `languages` and `logprobs` as `None`. Whisper bills by audio duration, so 30 seconds cost about 0.3 cents at about $0.006 per minute. The default response has no timestamps, only plain text. The text ends in the middle of a sentence ("The crew had ripped the walls and put all..."), because my slice stops at exactly 30 seconds.
+
+![Step 3 output: transcript of the first 30 seconds](proof_images/step3_transcription.png)
+
+Run: Step 4 code cell in `whisper_stt.ipynb`. I transcribed the same 30-second slice (`chunks/sample_30s.mp3`) with the same model (`whisper-1`) and changed only one thing: `prompt="Cuba, Prohibition, Atlantic City, goin’, Oh-oh, uh"`. I took the words from what I hear in the first 30 seconds, including the dialect spelling `goin’` and the filler `uh`, to push Whisper towards the style of the human reference transcript from the DARE page. I ran the paid call once (about 0.3 cents). The text is saved in [outputs/step4_prompted.txt](outputs/step4_prompted.txt).
+
+Result: the prompt changed one thing for the better and one for the worse. Whisper wrote `goin’ to Cuba`, like the reference, and not `going to Cuba` as in Step 3. But the "Oh" at the start is gone, although `Oh-oh` was in my prompt. Everything else is the same as without the prompt: "on Prohibition time" (the reference has "in"), "a little" (the reference has "little"), "for all my friends" (the reference has "for all of my friends"), and both "uh" are still missing.
+
+![Step 4 output: transcript with a prompt](proof_images/step4_prompted.png)
+
+Run: Step 5 code cell in `whisper_stt.ipynb`. I transcribed the same slice again without `prompt=` and stored the result in a new variable (`result_unprompted`), so that it does not overwrite the Step 4 result. The text is saved in [outputs/step5_unprompted_rerun.txt](outputs/step5_unprompted_rerun.txt). The first unprompted text from Step 3 is in [outputs/step3_unprompted.txt](outputs/step3_unprompted.txt).
+
+Result: the Step 5 text is identical to the Step 3 text, so in two unprompted runs Whisper gave the same result for this slice. This means that the differences in Step 4 come from the prompt and not from chance. Two runs is a small test.
+
+Comparison with the DARE reference text for the same 30 seconds (I ignored capital letters and punctuation, and counted each missing, added or changed word as one edit):
+
+| Position | Reference (human) | No prompt (Steps 3 and 5) | With prompt (Step 4) |
+|---|---|---|---|
+| start | Oh-oh, goin’ to | Oh, going to | goin’ to |
+| in / on | in | on | on |
+| "uh" (2 times) | uh | dropped | dropped |
+| a little | little | a little | a little |
+| all of my | all of my | all my | all my |
+| edit distance | | 7 of 60 words (about 11.7%) | 7 of 60 words (about 11.7%) |
+
+Both versions have the same edit distance, so in this test the prompt changed the style a little and did not improve the accuracy. Whisper writes clean, standard text and leaves out fillers, while the human reference keeps them, so some of the "errors" are a different transcription style and not mistakes. The text ends at "put all" because my slice ends at exactly 30 seconds; the reference continues with "liquor in the walls".
+
+![Step 5 output: transcript without a prompt](proof_images/step5_unprompted.png)
 
 
 ## 3. Final output
