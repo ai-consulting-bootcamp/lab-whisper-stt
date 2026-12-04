@@ -72,6 +72,17 @@ Once upon a time there was a young rat who couldn't make up his mind.
 - **Prompt side effect:** the guided run produced fewer, longer segments (70 vs. 105; 19 lines over 150 characters). That is better for reading, but too long for subtitles. For SRT I would split long segments or use `timestamp_granularities=["word"]`.
 - **Remaining errors that a prompt doesn't fix:** "CEDAS has entered customs" (unclear proper noun), "an old-fashioned art farm" (probably "barn"). Old field recordings with regional accents remain hard.
 
+## Extra (voluntary): local Whisper vs. API
+
+I ran `whisper-large-v3-turbo` locally on a MacBook Pro M2 using `mlx-whisper`. I scored it and the API against human reference transcripts with word error rate (WER):
+
+- 73 LibriSpeech clips (clean read speech): API 3.1 %, local 3.5 %.
+- 3 DARE interviews (old, accented, spontaneous speech): API 11.7 %, local 11.2 %.
+
+**Result:** the two are equally accurate at this sample size, and the local model is about 1.5–2× faster and free. With `temperature=0` only, the local model fell into repetition loops on long files; the temperature fallback fixes this.
+
+Details: [`quality_comparison.md`](./quality_comparison.md) (code in [`wer_evaluation.ipynb`](./wer_evaluation.ipynb) and [`local_vs_api.ipynb`](./local_vs_api.ipynb)).
+
 ## 6. Reusable rule for the next lab
 
 **Change one variable at a time, and save every intermediate output to a file.** Saving the transcripts is how I spotted the "which/witch" problem and the duplicated audio. Neither would have been visible from a single printed result.
