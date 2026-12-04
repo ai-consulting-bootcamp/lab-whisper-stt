@@ -1,0 +1,222 @@
+{
+  "audio_file": "arthur_the_rat.mp3",
+  "chunk_duration_seconds": 60,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.5,
+      "text": "The story of Arthur the Rat. Once upon a time, there was a young rat who couldn't make up his mind.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 7.5,
+      "end": 13.0,
+      "text": "Whenever the other rats asked him if he would like to come out hunting with them,",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 13.0,
+      "end": 16.5,
+      "text": "he would answer in a hoarse voice, I don't know.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 16.5,
+      "end": 24.0,
+      "text": "And when they said, would you rather stay inside, he would say yes or no either.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 24.0,
+      "end": 28.0,
+      "text": "He'd always shake making a choice.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 29.0,
+      "end": 32.0,
+      "text": "One fine day, his Aunt Josephine said to him,",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 32.0,
+      "end": 37.0,
+      "text": "now look here, no one will ever care for you if you carry on like this.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 37.0,
+      "end": 41.0,
+      "text": "You have no more mind of your own than a greasy old blade of grass.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 41.0,
+      "end": 44.0,
+      "text": "The young rat coughed and looked quiet as usual, but said nothing.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 44.0,
+      "end": 49.0,
+      "text": "Don't you think so, said his aunt, stamping her foot,",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 49.0,
+      "end": 54.0,
+      "text": "for she couldn't bear to see the young rat so cold-blooded.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 54.0,
+      "end": 60.0,
+      "text": "I don't know, was all he ever answered, and then he walked off to think.",
+      "source_chunk": "chunk_000.mp3"
+    },
+    {
+      "start": 60.0,
+      "end": 69.0,
+      "text": "for an hour or more. Rather, he would stay in his hole in the ground or go out into the loft.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 69.0,
+      "end": 78.0,
+      "text": "One night the rats heard a loud noise in the loft. It was a very dreary old place. The roof let the rain come down,",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 78.0,
+      "end": 86.0,
+      "text": "come washing in. The beams and the rafters had all rotted through, so the whole thing was quite unsafe.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 86.0,
+      "end": 95.0,
+      "text": "At last, one of the joists gave way, and the beams fell with one edge on the floor.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 95.0,
+      "end": 105.0,
+      "text": "The walls shook, the cupola fell off, and all the rats' hair stood on end with fear and horror.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 105.0,
+      "end": 114.0,
+      "text": "This won't do, said the leader. We can't stay cooped up here any longer, so they sent out scouts to search for a new home.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 114.0,
+      "end": 120.0,
+      "text": "A little later on that evening, the scouts came back and said they had found an old-fashioned horse barn.",
+      "source_chunk": "chunk_001.mp3"
+    },
+    {
+      "start": 120.0,
+      "end": 125.0,
+      "text": "where there would be room for all of them. The leader gave the order at once,",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 125.0,
+      "end": 131.0,
+      "text": "come you fallen in, and the rats crawled out of the hole right away and stood on the floor in a long line.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 131.0,
+      "end": 137.0,
+      "text": "Just then the old rat caught sight of young Arthur. That was the name of the shaker.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 137.0,
+      "end": 144.0,
+      "text": "He wasn't in the line, and he wasn't exactly outside it. He stood just by it.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 144.0,
+      "end": 152.0,
+      "text": "Come on, get in line, growled the old rat coarsely. Of course you're coming too.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 152.0,
+      "end": 161.0,
+      "text": "I don't know, said Arthur calmly. Why the idea of it. You don't think it's safe here anymore, do you?",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 161.0,
+      "end": 168.0,
+      "text": "I'm not certain, said Arthur undaunted. The roof may not fall down yet.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 168.0,
+      "end": 173.0,
+      "text": "Well, said the old rat, you can't wait for you to join us.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 173.0,
+      "end": 177.0,
+      "text": "Then he turned to the other and shot it right about the face, marked.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 177.0,
+      "end": 180.0,
+      "text": "And the long line marched out.",
+      "source_chunk": "chunk_002.mp3"
+    },
+    {
+      "start": 180.0,
+      "end": 186.24,
+      "text": "born while a young rat watched him. I think I'll go tomorrow, he said to himself, but then again",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 186.24,
+      "end": 194.56,
+      "text": "perhaps I won't. It's so nice and snug here. I guess I'll go back to my hole under the log for a while",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 195.36,
+      "end": 202.56,
+      "text": "just to make up my mind. But during the night there is a big crash. Down came beams, rafters,",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 202.56,
+      "end": 209.36,
+      "text": "joists, the whole business. Next morning it was a foggy day. Some men came to look over the damage.",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 209.84,
+      "end": 215.04,
+      "text": "It seemed odd to them that the old building was not haunted by rats. But at last one of them",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 215.04,
+      "end": 220.72,
+      "text": "happened to move aboard and he caught sight of a young rat, quite dead, half in and half",
+      "source_chunk": "chunk_003.mp3"
+    },
+    {
+      "start": 220.72,
+      "end": 228.08,
+      "text": "out of his hole. Thus the shirker got his due and there was no mourning for him.",
+      "source_chunk": "chunk_003.mp3"
+    }
+  ]
+}
