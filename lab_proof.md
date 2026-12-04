@@ -6,7 +6,7 @@ Workflow: audio file → (chunks) → Whisper API → transcript with timestamps
 - Notebook with all code and observations: [whisper_stt.ipynb](./whisper_stt.ipynb)
 - Screenshots of each run: [proof_images/](./proof_images/)
 - Audio source: `NY045.mp3`, "New York: smuggling liquor" from the DARE audio samples: https://dare.wisc.edu/audio/new-york-smuggling-liquor/ (the audio itself is not in git; the page also has the story text that I use as a reference transcript, kept only locally in `reference/`, which is in `.gitignore`)
-- Exports: (add links to the `.txt`, `.srt` and `.json` files in `outputs/` when they exist)
+- Exports: [outputs/transcript.txt](outputs/transcript.txt), [outputs/transcript.srt](outputs/transcript.srt), [outputs/transcript.json](outputs/transcript.json) (made from the chunked transcript of Step 7; the segments are also in [outputs/segments.json](outputs/segments.json))
 
 ## 1. Lab goal and file changed
 Goal: transcribe meeting audio with the OpenAI Whisper API: with and without a prompt, with chunking for long recordings, with timestamps, and exported to text, SRT and JSON.
@@ -87,12 +87,31 @@ Result: the test on `chunks[1]` returned `duration: 60.0` and 9 segments, for ex
 
 ![Step 7: edit distance of the chunked text and the segments at the borders](proof_images/step7_borders.png)
 
+Run: Step 8 code cell in `whisper_stt.ipynb`. I wrote a function `srt_time(seconds)` that turns seconds into the SRT time format `HH:MM:SS,mmm` (with `divmod`), and tested it with `srt_time(65.5)`. Then I exported the 30 segments and the joined text from Step 7 into three files: [outputs/transcript.txt](outputs/transcript.txt) (plain text), [outputs/transcript.srt](outputs/transcript.srt) (subtitles: number, times, text, empty line) and [outputs/transcript.json](outputs/transcript.json) (the segments with start, end and text, plus the source file, the model and the chunk length). I printed the first 500 characters of the SRT file to check the format. This step makes no API call, so it cost nothing.
+
+Result: `srt_time(65.5)` printed `00:01:05,500`. The SRT file has 30 blocks, one for each segment, for example `00:00:00,000 --> 00:00:14,000` for the first one, and the last block ends at `00:03:24,020`, a little after the end of the audio (203.624 s), because Whisper's times can run past the chunk end. The JSON file loads without an error and holds 30 segments. All three files come from the chunked transcript, which had 67 edits (14.3%) against the reference in Step 7, so the exports have the same word errors and the same missing words at the chunk borders. The SRT times are only as exact as Whisper's segment times, which are rough (many are whole seconds).
+
+![Step 8 output: SRT time test and the start of the SRT file](proof_images/step8_exports.png)
+
 
 ## 3. Final output
+The audio `NY045.mp3` (203.624 s, DARE sample "New York: smuggling liquor") was transcribed with `whisper-1` in 4 chunks of 60 seconds, with segment timestamps shifted by the start time of each chunk. The result is 30 segments and 438 words, exported as [`transcript.txt`](outputs/transcript.txt), [`transcript.srt`](outputs/transcript.srt) and [`transcript.json`](outputs/transcript.json). For example, the first SRT block is `00:00:00,000 --> 00:00:14,000` with the text "Oh, going to Cuba. I went to Cuba on Prohibition time, too, and I bought a lot of fancy bottles,". All API calls together cost about 8 cents: three 30-second runs (about 0.3 cents each), the two full-file runs (about 2 cents each), the test on one chunk (about 0.6 cents) and the chunked run (about 2 cents).
 
+Quality against the human reference (469 words, word edit distance, capital letters and punctuation ignored):
+
+| Version | Edits | Share of 469 words |
+|---|---|---|
+| Single call, with prompt | 41 | 8.7% |
+| Single call, without prompt | 52 | 11.1% |
+| Chunked, 60 s, without prompt (the exported version) | 67 | 14.3% |
 
 ## 4. One failure or limitation
+Limitation: the chunked transcript is worse than the single call. Chunking at fixed 60-second cuts lost words at the borders: at 60 s a sentence is cut ("...ripping the wall upon. So, and..."), and at 120 s the words before "nervous and upset..." are missing (the reference has "see I was so"). Whisper also dropped words inside the chunks and most fillers ("uh", "oh"), so the borders explain only a part of the 438 words against 469 in the reference. The segment times of `whisper-1` are rough (many are whole seconds, and the last one ends at 204.02 s, after the end of the audio), so the SRT file is only as exact as these times. The exported files are the chunked version, with these errors. This is one file, one chunk length and one run. My file is only 3 minutes long and fits in one request (limit 25 MB), so in this lab chunking was not needed; it matters for long recordings.
 
+Problem: my first edit counts for the single-call texts (43 and 56) were wrong, because my `words` helper removed all digits, and the `$50` in the unprompted text counted as a missing "fifty dollars". The `difflib` list showed it ("delete | reference: fifty dollars | chunked:"). I fixed the helper and counted again (41 and 52).
 
 ## 5. One reusable rule for my next lab
+Before I trust a comparison number, I print the list of differences (for example with `difflib`) and read a few of them, and I test the cleaning function on a known case such as `$50`. If a "missing" item looks suspicious, it may be a mistake in my own cleaning code and not in the model.
+
+For API work, I test with one short file or chunk first, because Whisper bills by audio seconds, and I save every result to a file right away (`outputs/`), so that I never need to pay for the same run again.
 
