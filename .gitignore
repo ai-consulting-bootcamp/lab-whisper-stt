@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# audio files: large, and not ours to republish (JSON outputs stay)
+*.mp3
+
+# system / notebook clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

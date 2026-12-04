@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "start_ms": 0,
+    "end_ms": 29993,
+    "path": "chunks/chunk_000.mp3",
+    "size_mb": 0.23
+  },
+  {
+    "index": 1,
+    "start_ms": 29993,
+    "end_ms": 60553,
+    "path": "chunks/chunk_001.mp3",
+    "size_mb": 0.23
+  },
+  {
+    "index": 2,
+    "start_ms": 60553,
+    "end_ms": 90138,
+    "path": "chunks/chunk_002.mp3",
+    "size_mb": 0.23
+  },
+  {
+    "index": 3,
+    "start_ms": 90138,
+    "end_ms": 101964,
+    "path": "chunks/chunk_003.mp3",
+    "size_mb": 0.09
+  }
+]
