@@ -1,0 +1,72 @@
+{
+  "prompt": "Interview recorded in 1967 in Honolulu, Hawaii, by Frederic G. Cassidy for the Dictionary of American Regional English. Cassidy asks a local fisherman about the hukilau: the lau, the net, the rope, the floats, dried coconut, lead sinkers. Uh, um, mm-hmm, uh-huh, yeah.",
+  "metrics": {
+    "Unguided (no prompt)": {
+      "words": 146,
+      "fillers": 1,
+      "wer": 0.269
+    },
+    "Guided (prompt)": {
+      "words": 157,
+      "fillers": 4,
+      "wer": 0.269
+    },
+    "Human transcript": {
+      "words": 167,
+      "fillers": 12,
+      "wer": 0.0
+    }
+  },
+  "changes": [
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "uh"
+    },
+    {
+      "op": "replace",
+      "unguided": "lay",
+      "guided": "have laid"
+    },
+    {
+      "op": "replace",
+      "unguided": "the",
+      "guided": "that"
+    },
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "uh"
+    },
+    {
+      "op": "replace",
+      "unguided": "dry",
+      "guided": "dried"
+    },
+    {
+      "op": "replace",
+      "unguided": "dry",
+      "guided": "dried"
+    },
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "yeah"
+    },
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "uh"
+    },
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "yeah lau is a leaf"
+    },
+    {
+      "op": "insert",
+      "unguided": "",
+      "guided": "the"
+    }
+  ]
+}

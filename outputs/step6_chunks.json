@@ -1,0 +1,26 @@
+[
+  {
+    "index": 0,
+    "path": "audio/chunks/chunk_000.mp3",
+    "start_s": 0.0,
+    "end_s": 57.829,
+    "duration_s": 57.829,
+    "size_mb": 0.44
+  },
+  {
+    "index": 1,
+    "path": "audio/chunks/chunk_001.mp3",
+    "start_s": 57.829,
+    "end_s": 117.594,
+    "duration_s": 59.765,
+    "size_mb": 0.46
+  },
+  {
+    "index": 2,
+    "path": "audio/chunks/chunk_002.mp3",
+    "start_s": 117.594,
+    "end_s": 181.534,
+    "duration_s": 63.94,
+    "size_mb": 0.49
+  }
+]
