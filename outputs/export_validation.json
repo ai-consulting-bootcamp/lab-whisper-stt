@@ -1,0 +1,15 @@
+{
+    "TXT file exists and is readable": true,
+    "TXT content matches original export": true,
+    "TXT contains all segment timestamps": true,
+    "SRT file exists and is readable": true,
+    "SRT timestamp structure valid": true,
+    "SRT sequence numbering valid": true,
+    "SRT subtitle count matches segments": true,
+    "SRT transcription content preserved": true,
+    "JSON file exists and is readable": true,
+    "JSON metadata consistent": true,
+    "JSON segment records preserved": true,
+    "JSON word records preserved": true,
+    "JSON complete transcription preserved": true
+}

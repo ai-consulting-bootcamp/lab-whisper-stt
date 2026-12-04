@@ -1,0 +1,5 @@
+Evaluation mode,Approach,Reference words,Correct words,Substitutions,Deletions,Insertions,Total errors,WER (%)
+Verbatim,Unguided,468,438,11,19,7,37,7.906
+Verbatim,Guided,468,438,10,20,6,36,7.6923
+Content-focused,Unguided,459,438,10,11,8,29,6.3181
+Content-focused,Guided,459,438,9,12,7,28,6.1002

@@ -1,0 +1,18 @@
+{
+    "segment_validation": {
+        "Valid start and end positions": true,
+        "Chronological order": true,
+        "Within recording boundaries": true,
+        "Start offsets correct": true,
+        "End offsets correct": true,
+        "Overlapping intervals": 0
+    },
+    "word_validation": {
+        "Valid start and end positions": true,
+        "Chronological order": true,
+        "Within recording boundaries": true,
+        "Start offsets correct": true,
+        "End offsets correct": true,
+        "Overlapping intervals": 0
+    }
+}

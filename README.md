@@ -19,3 +19,10 @@ This repository contains everything you need for this lab.
 - Keep this repository scoped to this lab only — no unrelated projects or personal files.
 - Use clear, descriptive filenames.
 - Remove secrets, API keys, and tokens before committing.
+
+## Lab Submission
+
+- [Implementation Notebook](whisper_stt.ipynb)
+- [Lab Proof and Execution Evidence](lab_proof.md)
+- [Python Dependencies](requirements.txt)
+
