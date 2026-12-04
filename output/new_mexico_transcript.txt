@@ -1,0 +1,21 @@
+Transcript: audio/new_mexico.mp3
+Duration: 02:29.76 | Chunks: 5 x 30 s | Model: whisper-1
+
+[00:00.00 - 00:06.60] And you are never supposed to eat on the chuck box lid.
+[00:06.60 - 00:18.08] We have a lid, a box where the cook keeps all of his dishes and his cooking utensils.
+[00:18.08 - 00:26.44] With the fire about ten feet behind that wagon, the chuck box is laid down and you are never
+[00:26.44 - 00:29.88] supposed to walk between that chuck box and that fire.
+[00:30.00 - 00:40.00] because that part of the ground belongs to the cook, and you're never supposed to eat on or under the chuck box lid.
+[00:40.00 - 00:50.00] The beds are thrown off at noontime for the boys to sit on and rest on, and they sit down on the ground and put their plate right on the ground.
+[00:50.00 - 01:00.00] When we're through eating, there's two big wash tubs right close to the fire.
+[01:00.00 - 01:07.00] Every man is supposed to clean out his plate, throw it away, and take it and put it over in the tub.
+[01:07.00 - 01:11.00] That's what we call racking them, rack the dishes.
+[01:11.00 - 01:18.00] Sometimes they'll stand 20 feet in front of you so you can rack them with them.
+[01:18.00 - 01:25.00] That's a non-written law that belongs in the wagon.
+[01:25.00 - 01:30.00] And you are never supposed to ride up to the wagon.
+[01:30.00 - 01:39.00] from the side the wind's coming from, because your horse and the dust and the hairs off your horse will fry into your cooking, you tell me.
+[01:39.00 - 01:47.00] You're supposed to ride facing the wind, coming with the wagon, and never get too close.
+[01:47.00 - 01:50.00] Do they have any other unwritten laws like that?
+[01:50.00 - 02:00.00] There's a lot of unwritten laws that they have, and it just takes too long to tell them, and some of them are a little funny.
+[02:00.00 - 02:16.00] Might run into something that wouldn't be pleasing to the ladies. We had the ladies come and go to the coffee pot, or to the pot rack, and they would ask the cook,
+[02:16.00 - 02:28.00] Cook, how do you get the coffee out of the pot? Cook would say, oh just like these boys do, wrap your tail around the rack and dolly them.
