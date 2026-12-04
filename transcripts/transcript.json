@@ -1,0 +1,186 @@
+{
+  "audio_file": "audio/NY045.mp3",
+  "model": "whisper-1",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.0,
+      "text": "Oh, going to Cuba. I went to Cuba on Prohibition time, too, and I bought a lot of fancy bottles,",
+      "chunk": 0
+    },
+    {
+      "start": 14.0,
+      "end": 21.48,
+      "text": "a little, like one drink in for souvenirs for all my friends. Well, Atlantic City, the",
+      "chunk": 0
+    },
+    {
+      "start": 21.48,
+      "end": 29.56,
+      "text": "ship was stopped. It was all in the newspapers about it, too. The crew had ripped the walls",
+      "chunk": 0
+    },
+    {
+      "start": 29.56,
+      "end": 37.08,
+      "text": "and put all liquor in the walls. So we all had to get up at three o'clock in the morning,",
+      "chunk": 0
+    },
+    {
+      "start": 37.08,
+      "end": 42.4,
+      "text": "and oh, it was a scream. The men were coming down in their pajamas and bathrobes, and they",
+      "chunk": 0
+    },
+    {
+      "start": 42.4,
+      "end": 48.76,
+      "text": "had bottles sticking all out all over, and anyone could see they had the bottles. And",
+      "chunk": 0
+    },
+    {
+      "start": 48.76,
+      "end": 54.12,
+      "text": "oh, the captain says, Get rid of that stuff. They're searching the boats. They're downstairs",
+      "chunk": 0
+    },
+    {
+      "start": 54.12,
+      "end": 59.96,
+      "text": "ripping the wall upon. So, and...",
+      "chunk": 0
+    },
+    {
+      "start": 60.0,
+      "end": 70.0,
+      "text": "They looked us all over for liquor and for bringing things in from Cuba,",
+      "chunk": 1
+    },
+    {
+      "start": 70.0,
+      "end": 76.0,
+      "text": "and the girl in front of me, she had a bottle she was bringing in from her mother-in-law,",
+      "chunk": 1
+    },
+    {
+      "start": 76.0,
+      "end": 85.0,
+      "text": "and they found that bottle in her bag, so they found her $50 and threw it over the side of the boat.",
+      "chunk": 1
+    },
+    {
+      "start": 86.0,
+      "end": 94.0,
+      "text": "So then I got panicky because I had about six little bottles,",
+      "chunk": 1
+    },
+    {
+      "start": 94.0,
+      "end": 98.0,
+      "text": "and I thought, I'll have to stay on boat and wash the dishes.",
+      "chunk": 1
+    },
+    {
+      "start": 98.0,
+      "end": 103.0,
+      "text": "I spent all my money down there. I was coming home broke.",
+      "chunk": 1
+    },
+    {
+      "start": 103.0,
+      "end": 110.0,
+      "text": "So the doctors are not allowed to touch the women. They send you down to the matron.",
+      "chunk": 1
+    },
+    {
+      "start": 110.0,
+      "end": 116.0,
+      "text": "So when he went to examine me, he said,",
+      "chunk": 1
+    },
+    {
+      "start": 116.0,
+      "end": 119.0,
+      "text": "You're a very sick woman. You better go down to the matron.",
+      "chunk": 1
+    },
+    {
+      "start": 120.0,
+      "end": 129.72,
+      "text": "nervous and upset that my pulse was going so fast and I couldn't talk and I",
+      "chunk": 2
+    },
+    {
+      "start": 129.72,
+      "end": 134.84,
+      "text": "was holding my coat around my stomach see so they wouldn't and I guess he",
+      "chunk": 2
+    },
+    {
+      "start": 134.84,
+      "end": 142.32,
+      "text": "thought I was pregnant see because the bottles all start to move to the front",
+      "chunk": 2
+    },
+    {
+      "start": 142.48,
+      "end": 147.64,
+      "text": "so he says oh like a sick woman you better go down to the matron and all I",
+      "chunk": 2
+    },
+    {
+      "start": 147.64,
+      "end": 152.84,
+      "text": "kept thinking about was oh they ever find those bottles I'll have to stay on",
+      "chunk": 2
+    },
+    {
+      "start": 152.84,
+      "end": 159.48,
+      "text": "ship a month to pay up for if you could they find you $50 a bottle I think I had",
+      "chunk": 2
+    },
+    {
+      "start": 159.48,
+      "end": 163.88,
+      "text": "eight and I was broke because I",
+      "chunk": 2
+    },
+    {
+      "start": 163.88,
+      "end": 179.04,
+      "text": "spent my money and she didn't examine me she said what's the matter I said I'm so",
+      "chunk": 2
+    },
+    {
+      "start": 179.04,
+      "end": 182.0,
+      "text": "nervous I said",
+      "chunk": 2
+    },
+    {
+      "start": 180.0,
+      "end": 185.94,
+      "text": "doctors, they're fooling around. I said, my friend in front, they threw the bottle",
+      "chunk": 3
+    },
+    {
+      "start": 185.94,
+      "end": 191.46,
+      "text": "overboard and I got all nervous and upset. And she says, well I'll give you a",
+      "chunk": 3
+    },
+    {
+      "start": 191.46,
+      "end": 199.2,
+      "text": "pill and you calm down. But I would never bring liquor in again after that. I",
+      "chunk": 3
+    },
+    {
+      "start": 199.2,
+      "end": 204.02,
+      "text": "wouldn't go through that again, for no souvenirs.",
+      "chunk": 3
+    }
+  ]
+}
