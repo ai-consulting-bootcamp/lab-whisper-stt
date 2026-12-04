@@ -1,0 +1,56 @@
+Transcript: Hawaii, Hukilau (DARE audio archive, 1967 interview)
+Source: https://dare.wisc.edu/wp-content/uploads/sites/946/2017/08/HI009clip.mp3
+Duration: 03:01.5 | Model: whisper-1 | Chunks: 3 x ~60 s | Created: 2026-12-04
+Note: machine transcript, no speaker labels; timestamps are accurate to about 1 s.
+
+[00:01.0 - 00:07.0] I hear that there's a Hawaiian custom of something called a hukilau.
+[00:08.0 - 00:13.0] Hukilau, hukilau is they have a rope, end of the rope they have a net there.
+[00:14.0 - 00:18.0] They surround that certain place and they drag the net.
+[00:19.0 - 00:21.0] They surround it, you mean they carry the net out?
+[00:21.0 - 00:22.0] Carry the net, uh-huh.
+[00:23.0 - 00:26.0] Uh, how do they, is there something to keep the net floating?
+[00:26.0 - 00:29.0] Yeah, some have those floaters floating.
+[00:30.0 - 00:33.0] Some they have laid down on the bottom and they drag that net in.
+[00:34.0 - 00:37.0] What do the floats, what are the floats made of?
+[00:37.0 - 00:43.0] The float made of those, uh, some coconut, dried coconut, I guess.
+[00:43.0 - 00:44.0] Oh, dried coconut.
+[00:44.0 - 00:45.0] Yeah.
+[00:45.0 - 00:46.0] That's a rooster coconut.
+[00:47.0 - 00:49.0] Uh, and that floats the top of the net?
+[00:49.0 - 00:50.0] Top of the net.
+[00:50.0 - 00:53.0] Now, the word lau means leaf, doesn't it?
+[00:53.0 - 00:55.0] Hukilau, lau is a leaf.
+[00:55.0 - 00:56.0] Yeah, lau is a leaf.
+[00:56.0 - 00:57.0] All right.
+[00:57.0 - 00:57.8] Hukilau, the...
+[00:58.8 - 01:00.8] Where does the leaf come in in this hukilau?
+[01:00.8 - 01:04.8] Hukilau, the leaves, you know, they sit on the top, top of the rope.
+[01:04.8 - 01:09.8] So that when they pull, the fish is going to not jump over that rope.
+[01:09.8 - 01:13.8] The ropes, the leaves keep the fish from jumping over?
+[01:13.8 - 01:14.8] They scare them away.
+[01:14.8 - 01:15.8] They scare them away.
+[01:15.8 - 01:17.8] They want to go under in the water.
+[01:17.8 - 01:21.8] The moment you go under in the water, they will go to the net.
+[01:21.8 - 01:23.8] They have a pocket on the net.
+[01:23.8 - 01:25.8] They have a pocket on the net.
+[01:25.8 - 01:28.8] Bottom of the net, they have a pocket.
+[01:28.8 - 01:31.8] The water must have some kind of things to make it sink.
+[01:31.8 - 01:33.8] Sink is a lid, they have a lid.
+[01:33.8 - 01:35.8] Oh, they have lid on it, I see.
+[01:35.8 - 01:40.8] Then, uh, somebody goes out and puts the net out around.
+[01:40.8 - 01:42.8] Yeah, they throw it with a boat.
+[01:42.8 - 01:43.8] With a boat.
+[01:43.8 - 01:47.8] Two boats, it goes out, throw it all around.
+[01:47.8 - 01:50.8] And then, uh, who pulls it in?
+[01:50.8 - 01:56.8] They have a lot of, uh, on the show, about 40-50 guys, they pull that rope up.
+[01:58.6 - 02:02.6] And, uh, they must have a pretty big school of fish there.
+[02:06.6 - 02:12.6] And then, uh, they pull them all in and the fish don't, are scared to jump out, so they get caught.
+[02:16.6 - 02:23.6] I suppose the top of the net comes in sooner than the bottom, so they, if they do try to go out, they're not pocketed.
+[02:27.6 - 02:30.6] They're swimming around the net to watch how the fish are going.
+[02:30.6 - 02:31.6] Oh, I see.
+[02:31.6 - 02:33.6] They're chasing at the hole.
+[02:36.6 - 02:40.6] Well, about how much fish do they get out of a good haul of those?
+[02:40.6 - 02:47.6] Once I saw a white male, they caught about, about a ton, I guess, those Akule.
+[02:48.6 - 02:50.6] Oh, they have a nice crew up there.
+[02:50.6 - 02:51.6] What's Akule?
+[02:51.6 - 03:00.6] Hmm, that Akule, some kind of, you know, the Hawaiian fish called Akule, Akule, the Japanese call it Aji.
