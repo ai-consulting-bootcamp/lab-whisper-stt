@@ -1,0 +1,117 @@
+{
+  "file": "audio/new_mexico.mp3",
+  "model": "whisper-1",
+  "duration_sec": 149.76,
+  "chunk_length_sec": 30,
+  "segments": [
+    {
+      "chunk": 0,
+      "start": 0.0,
+      "end": 6.599999904632568,
+      "text": "And you are never supposed to eat on the chuck box lid."
+    },
+    {
+      "chunk": 0,
+      "start": 6.599999904632568,
+      "end": 18.079999923706055,
+      "text": "We have a lid, a box where the cook keeps all of his dishes and his cooking utensils."
+    },
+    {
+      "chunk": 0,
+      "start": 18.079999923706055,
+      "end": 26.440000534057617,
+      "text": "With the fire about ten feet behind that wagon, the chuck box is laid down and you are never"
+    },
+    {
+      "chunk": 0,
+      "start": 26.440000534057617,
+      "end": 29.8799991607666,
+      "text": "supposed to walk between that chuck box and that fire."
+    },
+    {
+      "chunk": 1,
+      "start": 30.0,
+      "end": 40.0,
+      "text": "because that part of the ground belongs to the cook, and you're never supposed to eat on or under the chuck box lid."
+    },
+    {
+      "chunk": 1,
+      "start": 40.0,
+      "end": 50.0,
+      "text": "The beds are thrown off at noontime for the boys to sit on and rest on, and they sit down on the ground and put their plate right on the ground."
+    },
+    {
+      "chunk": 1,
+      "start": 50.0,
+      "end": 60.0,
+      "text": "When we're through eating, there's two big wash tubs right close to the fire."
+    },
+    {
+      "chunk": 2,
+      "start": 60.0,
+      "end": 67.0,
+      "text": "Every man is supposed to clean out his plate, throw it away, and take it and put it over in the tub."
+    },
+    {
+      "chunk": 2,
+      "start": 67.0,
+      "end": 71.0,
+      "text": "That's what we call racking them, rack the dishes."
+    },
+    {
+      "chunk": 2,
+      "start": 71.0,
+      "end": 78.0,
+      "text": "Sometimes they'll stand 20 feet in front of you so you can rack them with them."
+    },
+    {
+      "chunk": 2,
+      "start": 78.0,
+      "end": 85.0,
+      "text": "That's a non-written law that belongs in the wagon."
+    },
+    {
+      "chunk": 2,
+      "start": 85.0,
+      "end": 90.0,
+      "text": "And you are never supposed to ride up to the wagon."
+    },
+    {
+      "chunk": 3,
+      "start": 90.0,
+      "end": 99.0,
+      "text": "from the side the wind's coming from, because your horse and the dust and the hairs off your horse will fry into your cooking, you tell me."
+    },
+    {
+      "chunk": 3,
+      "start": 99.0,
+      "end": 107.0,
+      "text": "You're supposed to ride facing the wind, coming with the wagon, and never get too close."
+    },
+    {
+      "chunk": 3,
+      "start": 107.0,
+      "end": 110.0,
+      "text": "Do they have any other unwritten laws like that?"
+    },
+    {
+      "chunk": 3,
+      "start": 110.0,
+      "end": 120.0,
+      "text": "There's a lot of unwritten laws that they have, and it just takes too long to tell them, and some of them are a little funny."
+    },
+    {
+      "chunk": 4,
+      "start": 120.0,
+      "end": 136.0,
+      "text": "Might run into something that wouldn't be pleasing to the ladies. We had the ladies come and go to the coffee pot, or to the pot rack, and they would ask the cook,"
+    },
+    {
+      "chunk": 4,
+      "start": 136.0,
+      "end": 148.0,
+      "text": "Cook, how do you get the coffee out of the pot? Cook would say, oh just like these boys do, wrap your tail around the rack and dolly them."
+    }
+  ],
+  "full_text": "And you are never supposed to eat on the chuck box lid. We have a lid, a box where the cook keeps all of his dishes and his cooking utensils. With the fire about ten feet behind that wagon, the chuck box is laid down and you are never supposed to walk between that chuck box and that fire. because that part of the ground belongs to the cook, and you're never supposed to eat on or under the chuck box lid. The beds are thrown off at noontime for the boys to sit on and rest on, and they sit down on the ground and put their plate right on the ground. When we're through eating, there's two big wash tubs right close to the fire. Every man is supposed to clean out his plate, throw it away, and take it and put it over in the tub. That's what we call racking them, rack the dishes. Sometimes they'll stand 20 feet in front of you so you can rack them with them. That's a non-written law that belongs in the wagon. And you are never supposed to ride up to the wagon. from the side the wind's coming from, because your horse and the dust and the hairs off your horse will fry into your cooking, you tell me. You're supposed to ride facing the wind, coming with the wagon, and never get too close. Do they have any other unwritten laws like that? There's a lot of unwritten laws that they have, and it just takes too long to tell them, and some of them are a little funny. Might run into something that wouldn't be pleasing to the ladies. We had the ladies come and go to the coffee pot, or to the pot rack, and they would ask the cook, Cook, how do you get the coffee out of the pot? Cook would say, oh just like these boys do, wrap your tail around the rack and dolly them."
+}
