@@ -1,0 +1,44 @@
+{
+  "duration": 11.819999694824219,
+  "language": "english",
+  "text": "Forty, about forty-seven, forty-seven or forty-eight.",
+  "segments": [
+    {
+      "id": 0,
+      "avg_logprob": -0.4490925073623657,
+      "compression_ratio": 1.2325581312179565,
+      "end": 10.399999618530273,
+      "no_speech_prob": 0.008843032643198967,
+      "seek": 0,
+      "start": 0.0,
+      "temperature": 0.0,
+      "text": " Forty, about forty-seven, forty-seven or forty-eight.",
+      "tokens": [
+        50364,
+        11002,
+        88,
+        11,
+        466,
+        15815,
+        12,
+        44476,
+        11,
+        15815,
+        12,
+        44476,
+        420,
+        15815,
+        12,
+        36309,
+        13,
+        50884
+      ]
+    }
+  ],
+  "usage": {
+    "seconds": 12.0,
+    "type": "duration"
+  },
+  "words": null,
+  "task": "transcribe"
+}
