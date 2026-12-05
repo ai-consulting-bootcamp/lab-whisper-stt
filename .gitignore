@@ -1,0 +1,8 @@
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+
+# Python bytecode
+__pycache__/
+*.py[cod]
