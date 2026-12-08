@@ -1,0 +1,236 @@
+[
+  {
+    "cache_key": "NY045_chunk_000.mp3|40646d839cd6fb0c080ffd4c1017989daa061295e7e641efae7b8064b9789902|whisper-1|segment|The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "chunk_file": "outputs/chunks/NY045_chunk_000.mp3",
+    "source_start_seconds": 0.0,
+    "model": "whisper-1",
+    "language": "en",
+    "prompt": "The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "segments": [
+      {
+        "start": 1.0,
+        "end": 9.0,
+        "text": " Oh, going to Cuba. I went to Cuba on Prohibition time, too."
+      },
+      {
+        "start": 10.0,
+        "end": 19.0,
+        "text": " And I bought a lot of fancy bottles, like one drink in for souvenirs for all my friends."
+      },
+      {
+        "start": 20.0,
+        "end": 26.0,
+        "text": " Well, Atlantic City, the ship was stopped. It was all in the newspapers about it, too."
+      },
+      {
+        "start": 26.0,
+        "end": 31.0,
+        "text": " The crew had ripped the walls and put all liquor in the walls."
+      },
+      {
+        "start": 32.0,
+        "end": 36.0,
+        "text": " So we all had to get up at three o'clock in the morning."
+      },
+      {
+        "start": 37.0,
+        "end": 44.0,
+        "text": " Oh, it was a scream. The men were coming down in their pajamas and bathrobes, and they had bottles sticking all out all over."
+      },
+      {
+        "start": 45.0,
+        "end": 47.0,
+        "text": " And anyone could see they had the bottles."
+      },
+      {
+        "start": 47.0,
+        "end": 56.0,
+        "text": " And, oh, the captain says, get rid of that stuff. They're searching the boats. They're downstairs ripping the wall apart."
+      }
+    ],
+    "audio_sha256": "40646d839cd6fb0c080ffd4c1017989daa061295e7e641efae7b8064b9789902"
+  },
+  {
+    "cache_key": "NY045_chunk_001.mp3|94542d32f694659bd9a71a316eca557c256811c12a883490b587ce5ac1f19c15|whisper-1|segment|The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "chunk_file": "outputs/chunks/NY045_chunk_001.mp3",
+    "source_start_seconds": 60.0,
+    "model": "whisper-1",
+    "language": "en",
+    "prompt": "The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "segments": [
+      {
+        "start": 1.0,
+        "end": 10.0,
+        "text": " They looked us all over for liquor and for bringing things in from Cuba."
+      },
+      {
+        "start": 11.0,
+        "end": 16.0,
+        "text": " And the girl in front of me, she had a bottle she was bringing in from her mother-in-law,"
+      },
+      {
+        "start": 16.0,
+        "end": 19.0,
+        "text": " and they found that bottle in her bag."
+      },
+      {
+        "start": 20.0,
+        "end": 25.0,
+        "text": " So they found her $50 and threw it over the side of the boat."
+      },
+      {
+        "start": 26.0,
+        "end": 30.0,
+        "text": " So then I got panicky."
+      },
+      {
+        "start": 31.0,
+        "end": 35.0,
+        "text": " I had about six little bottles, and I thought,"
+      },
+      {
+        "start": 35.0,
+        "end": 38.0,
+        "text": " I'll have to stay on boat and wash the dishes."
+      },
+      {
+        "start": 38.0,
+        "end": 40.0,
+        "text": " I spent all my money down there."
+      },
+      {
+        "start": 40.0,
+        "end": 42.0,
+        "text": " I was coming home broke."
+      },
+      {
+        "start": 43.0,
+        "end": 47.0,
+        "text": " So the doctors are not allowed to touch the women."
+      },
+      {
+        "start": 47.0,
+        "end": 49.0,
+        "text": " They send you down to the matron."
+      },
+      {
+        "start": 50.0,
+        "end": 53.0,
+        "text": " So when he went to examine me,"
+      },
+      {
+        "start": 54.0,
+        "end": 55.0,
+        "text": " he said,"
+      },
+      {
+        "start": 56.0,
+        "end": 59.0,
+        "text": " You're a very sick woman. You better go down to the matron."
+      }
+    ],
+    "audio_sha256": "94542d32f694659bd9a71a316eca557c256811c12a883490b587ce5ac1f19c15"
+  },
+  {
+    "cache_key": "NY045_chunk_002.mp3|bb4e193f8b8b5ef82fbd8f86341489059573ab4c126aadfff7d0d315a738933a|whisper-1|segment|The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "chunk_file": "outputs/chunks/NY045_chunk_002.mp3",
+    "source_start_seconds": 120.0,
+    "model": "whisper-1",
+    "language": "en",
+    "prompt": "The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "segments": [
+      {
+        "start": 1.0,
+        "end": 7.0,
+        "text": " that my pulse was going so fast, and I couldn't talk."
+      },
+      {
+        "start": 9.0,
+        "end": 14.0,
+        "text": " And I was holding my coat around my stomach, see, so they wouldn't..."
+      },
+      {
+        "start": 14.0,
+        "end": 21.0,
+        "text": " And I guess he thought I was pregnant, see, because the bottles all started to move to the front."
+      },
+      {
+        "start": 23.0,
+        "end": 27.0,
+        "text": " So he says, oh, you look like a sick woman, you better go down to the matron."
+      },
+      {
+        "start": 27.0,
+        "end": 32.0,
+        "text": " And all I kept thinking about was, oh, if they ever find those bottles,"
+      },
+      {
+        "start": 32.0,
+        "end": 35.0,
+        "text": " I'll have to stay on ship a month to pay up for it."
+      },
+      {
+        "start": 35.0,
+        "end": 38.0,
+        "text": " If they find you $50 a bottle."
+      },
+      {
+        "start": 38.0,
+        "end": 40.0,
+        "text": " I think I had eight."
+      },
+      {
+        "start": 40.0,
+        "end": 46.0,
+        "text": " And I was broke because I'd been down there a month and I'd spent my money."
+      },
+      {
+        "start": 50.0,
+        "end": 52.0,
+        "text": " So what happened?"
+      },
+      {
+        "start": 52.0,
+        "end": 56.0,
+        "text": " And she didn't examine me."
+      },
+      {
+        "start": 56.0,
+        "end": 58.0,
+        "text": " She said, what's the matter?"
+      },
+      {
+        "start": 58.0,
+        "end": 60.0,
+        "text": " I said, I'm so nervous."
+      }
+    ],
+    "audio_sha256": "bb4e193f8b8b5ef82fbd8f86341489059573ab4c126aadfff7d0d315a738933a"
+  },
+  {
+    "cache_key": "NY045_chunk_003.mp3|28aebe69dbce0a0f58cf8893b33e8bb9b316bc76681f149812cd839958807cc2|whisper-1|segment|The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "chunk_file": "outputs/chunks/NY045_chunk_003.mp3",
+    "source_start_seconds": 180.0,
+    "model": "whisper-1",
+    "language": "en",
+    "prompt": "The recording may contain regional American English, local place names, and dialect vocabulary. Preserve the speaker's wording and use context only to clarify likely spellings.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 9.0,
+        "text": " Those doctors, they're fooling around, I said, my friend in front, they threw the bottle overboard and I got all nervous and upset."
+      },
+      {
+        "start": 9.0,
+        "end": 16.0,
+        "text": " And she says, well, I'll give you a pill and you calm down."
+      },
+      {
+        "start": 16.0,
+        "end": 23.0,
+        "text": " But I would never bring liquor in again after that. I wouldn't go through that again. For no souvenirs."
+      }
+    ],
+    "audio_sha256": "28aebe69dbce0a0f58cf8893b33e8bb9b316bc76681f149812cd839958807cc2"
+  }
+]

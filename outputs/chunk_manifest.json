@@ -1,0 +1,38 @@
+{
+  "source_file": "audio/NY045.mp3",
+  "chunk_seconds": 60,
+  "chunks": [
+    {
+      "index": 0,
+      "file": "NY045_chunk_000.mp3",
+      "relative_path": "outputs/chunks/NY045_chunk_000.mp3",
+      "start_seconds": 0.0,
+      "duration_seconds": 60.0,
+      "size_bytes": 960932
+    },
+    {
+      "index": 1,
+      "file": "NY045_chunk_001.mp3",
+      "relative_path": "outputs/chunks/NY045_chunk_001.mp3",
+      "start_seconds": 60.0,
+      "duration_seconds": 60.0,
+      "size_bytes": 960932
+    },
+    {
+      "index": 2,
+      "file": "NY045_chunk_002.mp3",
+      "relative_path": "outputs/chunks/NY045_chunk_002.mp3",
+      "start_seconds": 120.0,
+      "duration_seconds": 60.0,
+      "size_bytes": 960932
+    },
+    {
+      "index": 3,
+      "file": "NY045_chunk_003.mp3",
+      "relative_path": "outputs/chunks/NY045_chunk_003.mp3",
+      "start_seconds": 180.0,
+      "duration_seconds": 23.624,
+      "size_bytes": 379133
+    }
+  ]
+}

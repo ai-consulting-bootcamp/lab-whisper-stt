@@ -1,0 +1,238 @@
+{
+  "source_file": "audio/NY045.mp3",
+  "model": "whisper-1",
+  "language": "en",
+  "chunk_seconds": 60,
+  "timestamp_basis": "source_audio_seconds",
+  "segment_count": 38,
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 9.0,
+      "text": " Oh, going to Cuba. I went to Cuba on Prohibition time, too.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 10.0,
+      "end": 19.0,
+      "text": " And I bought a lot of fancy bottles, like one drink in for souvenirs for all my friends.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 20.0,
+      "end": 26.0,
+      "text": " Well, Atlantic City, the ship was stopped. It was all in the newspapers about it, too.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 26.0,
+      "end": 31.0,
+      "text": " The crew had ripped the walls and put all liquor in the walls.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 32.0,
+      "end": 36.0,
+      "text": " So we all had to get up at three o'clock in the morning.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 37.0,
+      "end": 44.0,
+      "text": " Oh, it was a scream. The men were coming down in their pajamas and bathrobes, and they had bottles sticking all out all over.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 45.0,
+      "end": 47.0,
+      "text": " And anyone could see they had the bottles.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 47.0,
+      "end": 56.0,
+      "text": " And, oh, the captain says, get rid of that stuff. They're searching the boats. They're downstairs ripping the wall apart.",
+      "chunk_file": "NY045_chunk_000.mp3"
+    },
+    {
+      "start": 61.0,
+      "end": 70.0,
+      "text": " They looked us all over for liquor and for bringing things in from Cuba.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 71.0,
+      "end": 76.0,
+      "text": " And the girl in front of me, she had a bottle she was bringing in from her mother-in-law,",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 76.0,
+      "end": 79.0,
+      "text": " and they found that bottle in her bag.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 80.0,
+      "end": 85.0,
+      "text": " So they found her $50 and threw it over the side of the boat.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 86.0,
+      "end": 90.0,
+      "text": " So then I got panicky.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 91.0,
+      "end": 95.0,
+      "text": " I had about six little bottles, and I thought,",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 95.0,
+      "end": 98.0,
+      "text": " I'll have to stay on boat and wash the dishes.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 98.0,
+      "end": 100.0,
+      "text": " I spent all my money down there.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 100.0,
+      "end": 102.0,
+      "text": " I was coming home broke.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 103.0,
+      "end": 107.0,
+      "text": " So the doctors are not allowed to touch the women.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 107.0,
+      "end": 109.0,
+      "text": " They send you down to the matron.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 110.0,
+      "end": 113.0,
+      "text": " So when he went to examine me,",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 114.0,
+      "end": 115.0,
+      "text": " he said,",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 116.0,
+      "end": 119.0,
+      "text": " You're a very sick woman. You better go down to the matron.",
+      "chunk_file": "NY045_chunk_001.mp3"
+    },
+    {
+      "start": 121.0,
+      "end": 127.0,
+      "text": " that my pulse was going so fast, and I couldn't talk.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 129.0,
+      "end": 134.0,
+      "text": " And I was holding my coat around my stomach, see, so they wouldn't...",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 134.0,
+      "end": 141.0,
+      "text": " And I guess he thought I was pregnant, see, because the bottles all started to move to the front.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 143.0,
+      "end": 147.0,
+      "text": " So he says, oh, you look like a sick woman, you better go down to the matron.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 147.0,
+      "end": 152.0,
+      "text": " And all I kept thinking about was, oh, if they ever find those bottles,",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 152.0,
+      "end": 155.0,
+      "text": " I'll have to stay on ship a month to pay up for it.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 155.0,
+      "end": 158.0,
+      "text": " If they find you $50 a bottle.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 158.0,
+      "end": 160.0,
+      "text": " I think I had eight.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 160.0,
+      "end": 166.0,
+      "text": " And I was broke because I'd been down there a month and I'd spent my money.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 170.0,
+      "end": 172.0,
+      "text": " So what happened?",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 172.0,
+      "end": 176.0,
+      "text": " And she didn't examine me.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 176.0,
+      "end": 178.0,
+      "text": " She said, what's the matter?",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 178.0,
+      "end": 180.0,
+      "text": " I said, I'm so nervous.",
+      "chunk_file": "NY045_chunk_002.mp3"
+    },
+    {
+      "start": 180.0,
+      "end": 189.0,
+      "text": " Those doctors, they're fooling around, I said, my friend in front, they threw the bottle overboard and I got all nervous and upset.",
+      "chunk_file": "NY045_chunk_003.mp3"
+    },
+    {
+      "start": 189.0,
+      "end": 196.0,
+      "text": " And she says, well, I'll give you a pill and you calm down.",
+      "chunk_file": "NY045_chunk_003.mp3"
+    },
+    {
+      "start": 196.0,
+      "end": 203.0,
+      "text": " But I would never bring liquor in again after that. I wouldn't go through that again. For no souvenirs.",
+      "chunk_file": "NY045_chunk_003.mp3"
+    }
+  ]
+}
