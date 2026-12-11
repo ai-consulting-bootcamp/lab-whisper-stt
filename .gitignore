@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+
+# Large / third-party audio (Whisper input and chunks) - not needed in the PR
+audio/
+chunks/
+recordings/
+*.wav
+*.mp3
+*.m4a
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

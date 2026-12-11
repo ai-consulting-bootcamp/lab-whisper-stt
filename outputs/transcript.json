@@ -1,0 +1,268 @@
+{
+  "source": "DARE - Hawai'i, Hukilau (1967), https://dare.wisc.edu/audio/hawaii-hukilau/",
+  "model": "whisper-1",
+  "prompt": "Uh, this is a 1967 DARE dialect interview in Honolulu, Hawaii. Fieldworker Frederic Cassidy, um, talks with a local fisherman about the hukilau, the lau leaves on the rope, coconut floats, and fish like akule. Polynesian and Japanese names for fish come up, uh, too.",
+  "chunk_seconds": 60,
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 7.0,
+      "text": "Uh, I hear that there's a Hawaiian custom of something called a hukilau."
+    },
+    {
+      "start": 8.0,
+      "end": 13.0,
+      "text": "Hukilau, hukilau is, uh, they have a rope, end of the rope they have a net there."
+    },
+    {
+      "start": 14.0,
+      "end": 18.0,
+      "text": "They surround that, uh, certain place and they drag the net."
+    },
+    {
+      "start": 19.0,
+      "end": 21.0,
+      "text": "They surround it, you mean they carry the net out?"
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "Carry the net, uh-huh."
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "text": "Uh, how do they, is there something to keep the net floating?"
+    },
+    {
+      "start": 26.0,
+      "end": 29.0,
+      "text": "Yeah, some have those floaters, uh, floating."
+    },
+    {
+      "start": 30.0,
+      "end": 33.0,
+      "text": "Some they lay down on the bottom and they drag the net in."
+    },
+    {
+      "start": 34.0,
+      "end": 37.0,
+      "text": "What do the floats, what are the floats made of?"
+    },
+    {
+      "start": 37.0,
+      "end": 43.0,
+      "text": "The float made of those, uh, some coconut, uh, dried coconut, I guess."
+    },
+    {
+      "start": 43.0,
+      "end": 44.0,
+      "text": "Oh, dried coconut."
+    },
+    {
+      "start": 44.0,
+      "end": 45.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "text": "That's a roaster coconut."
+    },
+    {
+      "start": 47.0,
+      "end": 49.0,
+      "text": "Uh, and that floats the top of the net?"
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "Top of the net."
+    },
+    {
+      "start": 50.0,
+      "end": 53.0,
+      "text": "Now, the word lau means leaf, doesn't it?"
+    },
+    {
+      "start": 53.0,
+      "end": 55.0,
+      "text": "Hukilau, lau is a leaf."
+    },
+    {
+      "start": 55.0,
+      "end": 56.0,
+      "text": "Yeah, lau is a leaf."
+    },
+    {
+      "start": 56.0,
+      "end": 60.0,
+      "text": "All right, lau, the, the, where does the leaf come in in this word?"
+    },
+    {
+      "start": 60.0,
+      "end": 69.0,
+      "text": "Hukilau. Hukilau, the leaves, you know, they sit on the top, top of the rope, so that when they pull, the fish are going to not jump over the rope."
+    },
+    {
+      "start": 69.0,
+      "end": 74.0,
+      "text": "The ropes, the, the, uh, the leaves keep the fish from jumping over?"
+    },
+    {
+      "start": 74.0,
+      "end": 78.0,
+      "text": "They scare them away. They scare them away because they want to go under the water, see."
+    },
+    {
+      "start": 78.0,
+      "end": 83.0,
+      "text": "The moment you go under the water, they will go to the net. They have a pocket on the net."
+    },
+    {
+      "start": 83.0,
+      "end": 85.0,
+      "text": "They have a pocket on the net."
+    },
+    {
+      "start": 85.0,
+      "end": 86.0,
+      "text": "Then the bottom of the net, then..."
+    },
+    {
+      "start": 86.0,
+      "end": 88.0,
+      "text": "Bottom of the net, they have a pocket."
+    },
+    {
+      "start": 89.0,
+      "end": 92.0,
+      "text": "The water must have some kind of things to make it sink."
+    },
+    {
+      "start": 92.0,
+      "end": 93.0,
+      "text": "Sink, it's a lid, they have a lid."
+    },
+    {
+      "start": 93.0,
+      "end": 95.0,
+      "text": "Oh, they have lid on it, I see."
+    },
+    {
+      "start": 95.0,
+      "end": 100.0,
+      "text": "Then, uh, uh, somebody goes out and puts the net out around."
+    },
+    {
+      "start": 100.0,
+      "end": 102.0,
+      "text": "Yeah, they throw it with a boat."
+    },
+    {
+      "start": 102.0,
+      "end": 103.0,
+      "text": "With a boat."
+    },
+    {
+      "start": 103.0,
+      "end": 107.0,
+      "text": "Yeah, two boats they go with, uh, throw it all around."
+    },
+    {
+      "start": 107.0,
+      "end": 110.0,
+      "text": "And then, uh, who pulls it in?"
+    },
+    {
+      "start": 110.0,
+      "end": 117.0,
+      "text": "Well, they have a lot of, uh, on the shows, about 40, 50 guys, they pull that rope up."
+    },
+    {
+      "start": 117.0,
+      "end": 119.0,
+      "text": "Ah, I see."
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "text": "Yeah."
+    },
+    {
+      "start": 120.0,
+      "end": 123.0,
+      "text": "But, uh, they must have a pretty big school of fish there."
+    },
+    {
+      "start": 123.0,
+      "end": 127.0,
+      "text": "Yeah, once in a while they have a nice school, right."
+    },
+    {
+      "start": 127.0,
+      "end": 133.0,
+      "text": "And then, uh, they pull them all in and the fish don't, are scared to jump out, so they get caught."
+    },
+    {
+      "start": 133.0,
+      "end": 136.0,
+      "text": "No, they are all in a, on a net already."
+    },
+    {
+      "start": 136.0,
+      "end": 137.0,
+      "text": "They get caught in a net."
+    },
+    {
+      "start": 137.0,
+      "end": 144.0,
+      "text": "I suppose the top of the net comes in sooner than the bottom, so they, if they do try to go out, they're not pocketed."
+    },
+    {
+      "start": 144.0,
+      "end": 151.0,
+      "text": "Yeah, they have to take on a, you know, about six or seven guys swimming on that, around the net to, to watch in the, how the fish going."
+    },
+    {
+      "start": 151.0,
+      "end": 152.0,
+      "text": "Oh, I see."
+    },
+    {
+      "start": 152.0,
+      "end": 154.0,
+      "text": "And then chasing at the hole."
+    },
+    {
+      "start": 154.0,
+      "end": 155.0,
+      "text": "Uh-huh."
+    },
+    {
+      "start": 156.0,
+      "end": 161.0,
+      "text": "Well, about how much fish do they get out of a good haul of those?"
+    },
+    {
+      "start": 161.0,
+      "end": 168.0,
+      "text": "Once I saw up Waimea, they caught about, about a ton, I guess, of those akule."
+    },
+    {
+      "start": 168.0,
+      "end": 171.0,
+      "text": "Oh, they have a nice crew up there."
+    },
+    {
+      "start": 171.0,
+      "end": 172.0,
+      "text": "What's akule?"
+    },
+    {
+      "start": 172.0,
+      "end": 181.0,
+      "text": "Um, the akule, some kind of, you know, the, how I used to call akule, I call it, Japanese call it aji."
+    }
+  ]
+}
