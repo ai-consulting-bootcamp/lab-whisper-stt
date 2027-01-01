@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+audio/
+chunks/
+
+# Local development files
+.vscode/
+stt.ipynb
+
+# Local transcription outputs
+outputs/*
+!outputs/healthcare_test_result.json

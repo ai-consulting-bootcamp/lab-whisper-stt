@@ -1,0 +1,7 @@
+{
+    "model": "whisper-1",
+    "audio_file": "healthcare_test.wav",
+    "reference_text": "The patient is scheduled for a total hip replacement. The surgical team has completed the preoperative safety checklist.",
+    "transcription": "The patient is scheduled for a total hip replacement. The surgical team has completed the preoperative safety checklist.",
+    "normalized_exact_match": true
+}

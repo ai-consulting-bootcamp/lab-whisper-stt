@@ -1,0 +1,20 @@
+[
+  {
+    "chunk_id": 1,
+    "start_seconds": 0.0,
+    "end_seconds": 2.5,
+    "text": "The patient is scheduled for a total hip replacement."
+  },
+  {
+    "chunk_id": 1,
+    "start_seconds": 3.0,
+    "end_seconds": 5.75,
+    "text": "The surgical team has completed the preoperative safety checklist."
+  },
+  {
+    "chunk_id": 2,
+    "start_seconds": 6.0,
+    "end_seconds": 9.125,
+    "text": "All surgical instruments have been checked."
+  }
+]

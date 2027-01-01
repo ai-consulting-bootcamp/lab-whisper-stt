@@ -1,0 +1,17 @@
+{
+  "unguided_word_count": 7,
+  "guided_word_count": 7,
+  "normalized_exact_match": false,
+  "differences": [
+    "  The",
+    "  patient",
+    "  requires",
+    "  a",
+    "  total",
+    "- knee",
+    "+ hip",
+    "  replacement."
+  ],
+  "unguided_wer_percent": 14.29,
+  "guided_wer_percent": 0.0
+}
